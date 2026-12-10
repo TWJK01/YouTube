@@ -526,69 +526,169 @@ def extract_best_title(v_title, nickname):
     return f"【{brand}】{landmark if landmark else clean_title[:15]}"
 
 # ==========================================
-# 3. 核心抓取邏輯 (多路徑重試機制)
+# 3. 核心抓取邏輯 (只抓正在直播 + 以影片 ID 去重)
 # ==========================================
+VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+
+
+def extract_video_id_from_url(url):
+    """從 watch / live / youtu.be 網址取出影片 ID，供手動連結去重。"""
+    match = re.search(r"(?:[?&]v=|/live/|youtu\.be/)([A-Za-z0-9_-]{11})", url or "")
+    return match.group(1) if match else None
+
+
+def normalize_channel_base(url):
+    """去掉頻道網址尾端的分頁路徑，避免變成 /streams/streams。"""
+    base = (url or "").split("?")[0].rstrip("/")
+    for suffix in ("/streams", "/videos", "/featured", "/live"):
+        if base.endswith(suffix):
+            base = base[: -len(suffix)]
+            break
+    return base
+
+
+def channel_search_paths(base_url):
+    base = normalize_channel_base(base_url)
+    if "youtube.com" in base:
+        # /streams 列出該頻道目前與過去的直播；失敗時才退回 /live 與首頁
+        return [f"{base}/streams", f"{base}/live", base]
+    return [base_url]
+
+
+def iter_entries(info):
+    """攤平 yt-dlp 回傳的 entries（含巢狀清單）。"""
+    if not isinstance(info, dict):
+        return
+    entries = info.get("entries")
+    if entries:
+        for entry in entries:
+            yield from iter_entries(entry)
+    elif info.get("id"):
+        yield info
+
+
+def is_confirmed_live(entry, verify_ydl, verified_cache):
+    """
+    只認 live_status == "is_live"（正在直播）。
+    is_upcoming（預告）、was_live / post_live（已結束）一律排除。
+    狀態不明但 is_live 為真時，逐支開啟影片頁再驗證一次。
+    """
+    live_status = entry.get("live_status")
+    if live_status == "is_live":
+        return True
+    if live_status in ("is_upcoming", "was_live", "post_live", "not_live"):
+        return False
+    if entry.get("is_live") is not True:
+        return False
+
+    video_id = entry.get("id")
+    if video_id in verified_cache:
+        return verified_cache[video_id]
+    confirmed = False
+    try:
+        info = verify_ydl.extract_info(
+            f"https://www.youtube.com/watch?v={video_id}", download=False
+        )
+        confirmed = bool(info) and info.get("live_status") == "is_live"
+    except Exception:
+        confirmed = False
+    verified_cache[video_id] = confirmed
+    return confirmed
+
+
 def get_live_info():
-    ydl_opts = {
+    common_opts = {
         'quiet': True,
-        'extract_flat': True,
         'skip_download': True,
-        'playlist_items': '1-10',
         'ignoreerrors': True,  # 報錯不中斷
         'no_warnings': True,
+        'socket_timeout': 15,
         'extra_headers': {
             'Accept-Language': 'zh-TW,zh;q=0.9',
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
         }
     }
-    
+    ydl_opts = {
+        **common_opts,
+        'extract_flat': True,
+        'playlist_items': '1-20',
+    }
+    verify_opts = {
+        **common_opts,
+        'extract_flat': False,
+    }
+
     final_output = []
+    all_seen_video_ids = set()
     all_seen_urls = set()
+    auto_live_count = 0
+    verified_cache = {}
 
-    for genre, channels in CATEGORIES.items():
-        genre_list = []
-        
-        # A. 加入手動保底連結
-        if genre in MANUAL_LINKS:
-            for item in MANUAL_LINKS[genre]:
-                url = item.split(',')[-1].strip()
-                genre_list.append(item)
-                all_seen_urls.add(url)
+    with yt_dlp.YoutubeDL(ydl_opts) as ydl, yt_dlp.YoutubeDL(verify_opts) as verify_ydl:
+        for genre, channels in CATEGORIES.items():
+            genre_list = []
 
-        # B. 自動抓取 YouTube 直播
-        print(f">>> 正在掃描分類: {genre}")
-        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+            # A. 加入手動保底連結（以影片 ID 去重，同一支只留一條）
+            if genre in MANUAL_LINKS:
+                for item in MANUAL_LINKS[genre]:
+                    url = item.split(',')[-1].strip()
+                    video_id = extract_video_id_from_url(url)
+                    if video_id:
+                        if video_id in all_seen_video_ids:
+                            continue
+                        all_seen_video_ids.add(video_id)
+                    elif url in all_seen_urls:
+                        continue
+                    all_seen_urls.add(url)
+                    genre_list.append(item)
+
+            # B. 自動抓取正在直播的 watch 連結
+            print(f">>> 正在掃描分類: {genre}")
             for nickname, base_url in channels.items():
-                # 採用多路徑嘗試：1. Streams 分頁 2. 首頁 3. Embed API
-                search_paths = [f"{base_url}/streams", base_url] if "@" in base_url else [base_url]
-                
-                success = False
-                for path in search_paths:
+                for path in channel_search_paths(base_url):
                     try:
                         info = ydl.extract_info(path, download=False)
-                        if not info: continue
-                        
-                        entries = info.get('entries', []) or ([info] if info.get('live_status') == 'is_live' else [])
-                        
-                        for entry in entries:
-                            if entry and (entry.get('live_status') == 'is_live' or entry.get('is_live')):
-                                v_id = entry.get('id')
-                                v_url = f"https://www.youtube.com/watch?v={v_id}"
-                                if v_url not in all_seen_urls:
-                                    final_title = extract_best_title(entry.get('title', ''), nickname)
-                                    genre_list.append(f"{final_title},{v_url}")
-                                    all_seen_urls.add(v_url)
-                                    success = True
-                        if success: break
-                    except:
+                    except Exception as exc:
+                        print(f"    略過 {nickname}（{path}）：{exc}")
                         continue
-        
-        if genre_list:
-            final_output.append(genre)
-            final_output.extend(genre_list)
-            final_output.append("") 
-                
+                    if not info:
+                        continue
+
+                    entries = list(iter_entries(info))
+                    if not entries:
+                        continue
+
+                    for entry in entries:
+                        video_id = entry.get('id')
+                        if not video_id or not VIDEO_ID_RE.match(str(video_id)):
+                            continue
+                        if video_id in all_seen_video_ids:
+                            continue
+                        if not is_confirmed_live(entry, verify_ydl, verified_cache):
+                            continue
+
+                        video_url = f"https://www.youtube.com/watch?v={video_id}"
+                        final_title = extract_best_title(entry.get('title', ''), nickname)
+                        final_title = " ".join(final_title.replace(",", "").split())
+                        genre_list.append(f"{final_title},{video_url}")
+                        all_seen_video_ids.add(video_id)
+                        all_seen_urls.add(video_url)
+                        auto_live_count += 1
+
+                    # /streams 已成功讀取就不再試其他路徑，避免重複與誤抓
+                    break
+
+            if genre_list:
+                final_output.append(genre)
+                final_output.extend(genre_list)
+                final_output.append("")
+
+    if auto_live_count == 0:
+        raise SystemExit("沒有抓到任何正在直播的影片，保留舊的 live_list.txt，不覆寫。")
+
+    print(f"共抓到 {auto_live_count} 條正在直播的連結（已去重）。")
     return final_output
+
 
 if __name__ == "__main__":
     results = get_live_info()
