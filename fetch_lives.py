@@ -513,10 +513,8 @@ MANUAL_LINKS = {
         "【getwin_sport】爆米花棒球聯盟臺中台壽霸龍vs桃園市,https://www.youtube.com/watch?v=rMHs_dntQkc",
         "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY",
         "【智林體育台】高中棒球聯賽北科附工vs北市大附中,https://www.youtube.com/watch?v=UO1-oY9mnyM",
-        "【智林體育台】高中棒球聯賽善化高中vs南港高工,https://www.youtube.com/watch?v=7w90BkFdUgc",
         "【煜清棒球直播】高中棒球聯賽彰化藝中vs秀峰高中,https://www.youtube.com/watch?v=7O_XXksmDaY",
-        "【緯來體育台】NBA Podcast金塊vs勇士,https://www.youtube.com/watch?v=3Cmr8DWANqQ",
-        "【緯來體育台】NBA Podcast爵士vs湖人,https://www.youtube.com/watch?v=0_oSRCyBBLQ"
+        "【World Table Tennis】WTT Finals Hong Kong Day 3 Session 1,https://www.youtube.com/watch?v=x-PZaYlDdCs"
     ]
 }
 
