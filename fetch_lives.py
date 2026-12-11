@@ -511,8 +511,7 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【getwin_sport】爆米花棒球聯盟臺中台壽霸龍vs桃園市,https://www.youtube.com/watch?v=rMHs_dntQkc",
-        "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY",
-        "【World Table Tennis】WTT Finals Hong Kong Day 3 Session 1,https://www.youtube.com/watch?v=x-PZaYlDdCs"
+        "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY"
     ]
 }
 
