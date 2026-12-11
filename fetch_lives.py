@@ -484,6 +484,10 @@ MANUAL_LINKS = {
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk"
+    ],
+    "影劇,#genre#": [
+        "【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE",
+        "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY"
     ]
 }
 
