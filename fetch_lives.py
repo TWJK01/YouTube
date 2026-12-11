@@ -451,7 +451,8 @@ MANUAL_LINKS = {
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY"
     ],
     "綜藝,#genre#": [
-        "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4"
+        "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4",
+        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=22_GI39Y-e0"
     ],
     "政論,#genre#": [
         "【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ",
@@ -469,6 +470,7 @@ MANUAL_LINKS = {
 		"【環球音樂】六、七年級生最愛回憶殺24小時循環播放,https://www.youtube.com/watch?v=WPTL0FfSvgM",		
 		"【Michael Jackson】The Station,https://www.youtube.com/watch?v=-OfA04BD4GA",		
 		"【滾石唱片】ROCK Radio,https://www.youtube.com/watch?v=inNs_XHIOo8",
+        "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
 		"【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A",		
 		"【2000s華語金曲電台!】,https://www.youtube.com/watch?v=WPTL0FfSvgM",
 		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8",		
@@ -504,7 +506,10 @@ MANUAL_LINKS = {
         "【龍華電視】小娘惹之翡翠山,https://www.youtube.com/watch?v=0i2f4pILi58",
         "【中天快點看劇】錦繡南歌,https://www.youtube.com/watch?v=lD5Jb6E4t-8",
         "【中天快點看劇】這一秒過火,https://www.youtube.com/watch?v=3hA7x5jVj0Q",
-        "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/watch?v=x5B5LrK9gWQ"
+        "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/watch?v=x5B5LrK9gWQ",
+        "【中天快點看劇】錦繡南歌2,https://www.youtube.com/watch?v=lLJdt9I2JEA",
+        "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
+        "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
         "【智林體育台】高中棒球聯賽立德,https://www.youtube.com/watch?v=aSHDQyguuYM",
@@ -514,7 +519,11 @@ MANUAL_LINKS = {
         "【智林體育台】中正盃柔道4-6場地,https://www.youtube.com/watch?v=cah_fWDYR6M",
         "【getwin_sport】爆米花棒球聯盟合作金庫vs台灣電力,https://www.youtube.com/watch?v=fdkdxExzHMs",
         "【運動部】中正盃柔道錦標賽,https://www.youtube.com/watch?v=JdF_7KA_Bd8",
-        "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY"
+        "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY",
+        "【智林體育台】高中棒球聯賽立德1100,https://www.youtube.com/watch?v=BsBZLgmMx0I",
+        "【智林體育台】高中棒球聯賽頂庄1100,https://www.youtube.com/watch?v=v5oRaZ2dJEs",
+        "【緯來體育台】NBA Podcast金塊vs勇士,https://www.youtube.com/watch?v=3Cmr8DWANqQ",
+        "【緯來體育台】NBA Podcast爵士vs湖人,https://www.youtube.com/watch?v=0_oSRCyBBLQ"
     ]
 }
 
