@@ -512,7 +512,8 @@ def extract_best_title(v_title, nickname):
     
     # 嘗試從標題提取中文核心
     chinese_parts = "".join(re.findall(r'[\u4e00-\u9fa5]+', clean_title))
-    for n in ["即時影像", "直播", "官方", "桃園", "台北", "高雄", "新北", brand]:
+    # 只移除品牌本身與贅字；城市名若不是品牌要保留（例如非凡大探索的台北/高雄美食篇）
+    for n in ["即時影像", "直播", "官方", brand]:
         chinese_parts = chinese_parts.replace(n, "")
         
     landmark = chinese_parts if len(chinese_parts) >= 2 else ""
