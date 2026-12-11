@@ -534,6 +534,12 @@ def extract_best_title(v_title, nickname):
     for b in ["高雄", "台北", "桃園", "新北", "阿里山", "東部海岸", "MangoTV"]:
         if b in nickname: brand = b; break
 
+    # 地區版別（美洲/亞洲/歐洲等）要保留，否則同頻道多條直播標題會撞名
+    region = ""
+    m = re.search(r'[（(](美洲|亞洲|亚洲|歐洲|欧洲|非洲|大洋洲|北美|南美)[）)]', v_title)
+    if m:
+        region = m.group(1).replace("亚洲", "亞洲").replace("欧洲", "歐洲")
+
     # 清理地標名稱
     clean_title = re.sub(r'[【\[\(].*?[】\]\)]', '', v_title).strip()
     
@@ -550,7 +556,7 @@ def extract_best_title(v_title, nickname):
         for eng, chi in LANDMARK_MAP.items():
             if eng.lower() in v_title.lower(): landmark = chi; break
             
-    return f"【{brand}】{landmark if landmark else clean_title[:15]}"
+    return f"【{brand}】{region}{landmark if landmark else clean_title[:15]}"
 
 # ==========================================
 # 3. 核心抓取邏輯 (只抓正在直播 + 以影片 ID 去重)
