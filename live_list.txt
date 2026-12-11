@@ -1,9 +1,12 @@
 台灣,#genre#
 【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
+【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8
+【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY
 【台灣地震監視】台灣地震監視,https://www.youtube.com/watch?v=KyT4qSK8lJo
 【台灣颱風論壇】花蓮吉安即時天氣影像台湾花蓮県吉安駅付近,https://www.youtube.com/watch?v=LEfBhU54pI4
 【台灣颱風論壇】台灣天氣即時監測,https://www.youtube.com/watch?v=SgRKSTXk5cc
 【台灣颱風論壇】花蓮萬里溪堰塞湖,https://www.youtube.com/watch?v=_-25RVVJANI
+【台視新聞】賴總統出席沙崙智慧創新算力中心動土典禮,https://www.youtube.com/watch?v=1Ievp9yHhE8
 【台視新聞】收抖內議題續燒沈伯洋最新時事回應,https://www.youtube.com/watch?v=6KfY5IJg_ac
 【台視新聞】蔣萬安出席大巨蛋拾光祭,https://www.youtube.com/watch?v=8Q23_uT0h_o
 【台視新聞】卓榮泰立院施政報告備詢,https://www.youtube.com/watch?v=tYji8F30fDQ
@@ -29,6 +32,7 @@
 【東森新聞】頻道小時線上台湾時間放送,https://www.youtube.com/watch?v=E0zhe2gkXBs
 【三立iNEWS】台股開盤跌逾點台積電跌元至元,https://www.youtube.com/watch?v=Vl3RHZel8ww
 【三立iNEWS】三立財經台灣財經新聞生放送三立財經,https://www.youtube.com/watch?v=pF507BLtbqU
+【三立LIVE新聞】傳徵召王義川補選台南立委賴清德仁德開農宮參香沙崙動土三立新聞,https://www.youtube.com/watch?v=ZWSP26fPF1g
 【三立LIVE新聞】台北大巨蛋全園區開幕蔣萬安味全龍蔣少宏參與啟動儀式三立新聞,https://www.youtube.com/watch?v=irx2_kMlqoU
 【三立LIVE新聞】拍板修法刪非核家園卓榮泰赴立院備詢三立新聞,https://www.youtube.com/watch?v=BT_2QF3q08A
 【三立LIVE新聞】國會第一現場立法院麥克風開放中幫沈伯洋證清白徐巧芯認抖內不算政治獻金蕭敬嚴字酸爆,https://www.youtube.com/watch?v=ZiuiKeL9CNM
@@ -36,6 +40,7 @@
 【三立LIVE新聞】三立新聞頻道小時即時新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立LIVE新聞】三立新聞海外版放送,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞CtiNews】政黨支持度藍綠差距破阻妃系接棒台南王義川突襲花蓮爭議票數超過勝負差距爆幽靈簽名張峻記者會喊卡林佩潔譚若誼報新聞中天新聞,https://www.youtube.com/watch?v=UW1ZAnXZPso
+【中天電視CtiTv】直擊地面動態展示直升機飛行表演解鎖陸空戰力中天新聞,https://www.youtube.com/watch?v=kswlbNQv7Iw
 【中天電視CtiTv】周末北部東部防大雨下周東北季風再增強下探度中天新聞,https://www.youtube.com/watch?v=-OTejcazDTg
 【中天電視CtiTv】致電網紅挨轟早知藍色天空蔣萬安出席聚光啟動儀式中天新聞,https://www.youtube.com/watch?v=Ql578sjO0zE
 【中天電視CtiTv】拍板修法刪除非核家園卓榮泰赴立法院備詢中天新聞,https://www.youtube.com/watch?v=Zs6qqJ6agx8
@@ -43,7 +48,6 @@
 【中天電視CtiTv】主播攝影棚楚門秀會員專屬視角中天電視,https://www.youtube.com/watch?v=MZhMxKNtOnA
 【中天電視CtiTv】中天新聞小時新聞台湾放送中天電視,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS NEWS】大巨蛋拾光祭開幕蔣萬安主持聚光啟動儀式,https://www.youtube.com/watch?v=YdPKbIJ8tEE
-【TVBS NEWS】全民特助時代來臨個人助理登台,https://www.youtube.com/watch?v=c7S2Ffb6ieY
 【TVBS NEWS】網路獨家新聞小時台湾世界中時間配信中台,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS NEWS】新聞台小時台湾世界中時間配信中,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】萬點大關前多空攤牌台積電能否領軍突圍全球股市線上盤前盤中直擊王慧文邱子玲應佳臻邱筱茜財經,https://www.youtube.com/watch?v=wqg-8R7wZOw
@@ -63,6 +67,7 @@
 【東森財經股市】東森財經新聞小時線上台湾金融,https://www.youtube.com/watch?v=1I2iq41Akmo
 【東森財經股市】小時台湾金融時間放送,https://www.youtube.com/watch?v=AEBeWMM1atA
 【寰宇財經新聞】寰宇新聞財經台小時線上台湾時間配信中,https://www.youtube.com/watch?v=yAUQQ0DhPxI
+【非凡電視】賴總統出席沙崙智慧創新算力中心動土典禮,https://www.youtube.com/watch?v=pQKrnUJl8S0
 【非凡電視】非凡財經節目新聞小時台股盤中即時分析股市現場全球財經世界報導,https://www.youtube.com/watch?v=eA6Aczd3FZM
 【非凡商業台】非凡財經節目新聞小時台股盤中即時分析股市現場全球財經世界報導,https://www.youtube.com/watch?v=xLqt2p6Dowo
 【運通財經台】「運通財經台」直播,https://www.youtube.com/watch?v=KB_unQmF_YI
@@ -74,6 +79,7 @@
 【HOY 資訊台 × 有線新聞】有線新聞時事角度即時新聞港聞兩岸國際資訊,https://www.youtube.com/watch?v=38vcwyWFf8Y
 
 綜藝,#genre#
+【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
 【大陸尋奇】跨越五千年的歷史遺跡尋遍大陸各地奇風異俗人文軼事小時不斷電,https://www.youtube.com/watch?v=5H0bJf3gcH8
 【中視經典綜藝】豬哥亮陳亞蘭萬秀豬王爆笑劇場小時馬拉松不間斷豬哥亮陳亞蘭呂雪鳳,https://www.youtube.com/watch?v=ADDSmXoPDY8
 【綜藝一級棒】小時歡樂不停播讓一級棒陪伴你的每時每刻,https://www.youtube.com/watch?v=9gx5EIyHmsw
@@ -103,6 +109,11 @@
 影劇,#genre#
 【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE
 【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY
+【八大劇樂部】步步驚心,https://www.youtube.com/watch?v=qIczNIvPNK0
+【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ
+【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0
+【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw
+【龍華電視】小娘惹之翡翠山,https://www.youtube.com/watch?v=0i2f4pILi58
 【台視時光機】從街頭到教授流氓教授真實改編熱血人生小時精彩,https://www.youtube.com/watch?v=3b8sGv_vcGg
 【台視時光機】陳亞蘭經典神話鉅作降妖伏魔慈悲救世精彩全集馬拉松,https://www.youtube.com/watch?v=IANprWnVoaM
 【台視時光機】高清重現神機妙算劉伯溫全集馬拉松震撼登場,https://www.youtube.com/watch?v=sGdUaM5pJ9Y
@@ -205,6 +216,14 @@
 【Disney Channel】🔴LIVE 24/7! Wiz,https://www.youtube.com/watch?v=s1Ylmj87gXY
 
 體育,#genre#
+【智林體育台】高中棒球聯賽立德,https://www.youtube.com/watch?v=aSHDQyguuYM
+【智林體育台】高中棒球聯賽頂庄,https://www.youtube.com/watch?v=I6odv51r8P8
+【智林體育台】中正盃柔道第一場地,https://www.youtube.com/watch?v=skqCnnTYmSE
+【智林體育台】中正盃柔道1-3場地,https://www.youtube.com/watch?v=zgQePPSI05Q
+【智林體育台】中正盃柔道4-6場地,https://www.youtube.com/watch?v=cah_fWDYR6M
+【getwin_sport】爆米花棒球聯盟合作金庫vs台灣電力,https://www.youtube.com/watch?v=fdkdxExzHMs
+【運動部】中正盃柔道錦標賽,https://www.youtube.com/watch?v=JdF_7KA_Bd8
+【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY
 【緯來體育台】克里夫蘭騎士邁阿密熱火賽季鎖定緯來電視網沒有畫面只有聲音,https://www.youtube.com/watch?v=-k9UiOQR1y4
 【博斯體育台】大亞集團女子公開賽最終回合,https://www.youtube.com/watch?v=KLi0Wa4ek9o
 【WCW】LIVE: WCW Watch,https://www.youtube.com/watch?v=27jKyxEDr1k
@@ -302,7 +321,7 @@
 【연합뉴스TV】이스라엘 아이젠코트 정권교,https://www.youtube.com/watch?v=31xDexMxqzM
 【연합뉴스TV】24시간 현장을 전합니다 /,https://www.youtube.com/watch?v=6QZ_qc75ihU
 【JTBC News】이재명 대통령 '하블리첵',https://www.youtube.com/watch?v=sB-4VnAkUcc
-【JTBC News】국민의힘 '조정식 국회의장,https://www.youtube.com/watch?v=HuJexaA5QPU
+【JTBC News】국민의힘 조정식 국회의장 항,https://www.youtube.com/watch?v=HuJexaA5QPU
 【JTBC News】네타냐후 "나라 팔아넘겨!",https://www.youtube.com/watch?v=AY6Sp25W1eo
 【JTBC News】헌재 오늘 오후 3시 조희,https://www.youtube.com/watch?v=kG9hOjDsgWQ
 【JTBC News】강유정 문체부 장관 후보자,https://www.youtube.com/watch?v=cKUGwn7neN0
@@ -313,10 +332,14 @@
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=x3WAHLiuXso
 
 政論,#genre#
+【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ
+【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
 【壹電視NEXT TV】蔣萬安出席拾光祭聚光大巨蛋五大主體到位串聯逾家東區店家共創商圈榮景,https://www.youtube.com/watch?v=SE_rtgsVV3o
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=eEvMO8zGIeI
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
+【全球大視野】直擊地面動態展示直升機飛行表演解鎖陸空戰力,https://www.youtube.com/watch?v=XvdcH2HO4wc
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
+【94要客訴】傳徵召王義川補選台南立委賴清德仁德開農宮參香沙崙動土三立新聞網,https://www.youtube.com/watch?v=a0e2P6mEAP4
 【94要客訴】台北大巨蛋全園區開幕蔣萬安味全龍蔣少宏參與啟動儀式三立新聞網,https://www.youtube.com/watch?v=ryMRgZujVCE
 【94要客訴】花蓮縣長驗票最快今完成張峻今中午記者會突喊卡三立新聞網,https://www.youtube.com/watch?v=5XoBqyi4aOE
 【94要客訴】拍板修法刪非核家園卓榮泰赴立院備詢三立新聞網,https://www.youtube.com/watch?v=Do6BY-UwT5A
