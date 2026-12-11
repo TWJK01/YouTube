@@ -446,7 +446,16 @@ CATEGORIES = {
 # 若某些頻道在美國伺服器 100% 報 404，請在此手動填入連結保底
 MANUAL_LINKS = {
     "台灣,#genre#": [
-        "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD"
+        "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
+        "【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8",
+        "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY"
+    ],
+    "綜藝,#genre#": [
+        "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4"
+    ],
+    "政論,#genre#": [
+        "【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ",
+        "【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw"
     ],
 	"音樂,#genre#": [
         "【周杰倫】音樂時光機,https://www.youtube.com/watch?v=q8hw5oKCDp4",
@@ -487,7 +496,22 @@ MANUAL_LINKS = {
     ],
     "影劇,#genre#": [
         "【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE",
-        "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY"
+        "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY",
+        "【八大劇樂部】步步驚心,https://www.youtube.com/watch?v=qIczNIvPNK0",
+        "【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ",
+        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0",
+        "【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw",
+        "【龍華電視】小娘惹之翡翠山,https://www.youtube.com/watch?v=0i2f4pILi58"
+    ],
+    "體育,#genre#": [
+        "【智林體育台】高中棒球聯賽立德,https://www.youtube.com/watch?v=aSHDQyguuYM",
+        "【智林體育台】高中棒球聯賽頂庄,https://www.youtube.com/watch?v=I6odv51r8P8",
+        "【智林體育台】中正盃柔道第一場地,https://www.youtube.com/watch?v=skqCnnTYmSE",
+        "【智林體育台】中正盃柔道1-3場地,https://www.youtube.com/watch?v=zgQePPSI05Q",
+        "【智林體育台】中正盃柔道4-6場地,https://www.youtube.com/watch?v=cah_fWDYR6M",
+        "【getwin_sport】爆米花棒球聯盟合作金庫vs台灣電力,https://www.youtube.com/watch?v=fdkdxExzHMs",
+        "【運動部】中正盃柔道錦標賽,https://www.youtube.com/watch?v=JdF_7KA_Bd8",
+        "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY"
     ]
 }
 
