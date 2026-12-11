@@ -501,7 +501,10 @@ MANUAL_LINKS = {
         "【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ",
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0",
         "【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw",
-        "【龍華電視】小娘惹之翡翠山,https://www.youtube.com/watch?v=0i2f4pILi58"
+        "【龍華電視】小娘惹之翡翠山,https://www.youtube.com/watch?v=0i2f4pILi58",
+        "【中天快點看劇】錦繡南歌,https://www.youtube.com/watch?v=lD5Jb6E4t-8",
+        "【中天快點看劇】這一秒過火,https://www.youtube.com/watch?v=3hA7x5jVj0Q",
+        "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/watch?v=x5B5LrK9gWQ"
     ],
     "體育,#genre#": [
         "【智林體育台】高中棒球聯賽立德,https://www.youtube.com/watch?v=aSHDQyguuYM",
