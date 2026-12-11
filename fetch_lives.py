@@ -510,15 +510,8 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【智林體育台】高中棒球聯賽立德,https://www.youtube.com/watch?v=aSHDQyguuYM",
-        "【智林體育台】高中棒球聯賽頂庄,https://www.youtube.com/watch?v=I6odv51r8P8",
-        "【智林體育台】中正盃柔道第一場地,https://www.youtube.com/watch?v=skqCnnTYmSE",
-        "【智林體育台】中正盃柔道1-3場地,https://www.youtube.com/watch?v=zgQePPSI05Q",
-        "【智林體育台】中正盃柔道4-6場地,https://www.youtube.com/watch?v=cah_fWDYR6M",
         "【getwin_sport】爆米花棒球聯盟合作金庫vs台灣電力,https://www.youtube.com/watch?v=fdkdxExzHMs",
-        "【運動部】中正盃柔道錦標賽,https://www.youtube.com/watch?v=JdF_7KA_Bd8",
         "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY",
-        "【智林體育台】高中棒球聯賽立德1100,https://www.youtube.com/watch?v=BsBZLgmMx0I",
         "【智林體育台】高中棒球聯賽頂庄1100,https://www.youtube.com/watch?v=v5oRaZ2dJEs",
         "【緯來體育台】NBA Podcast金塊vs勇士,https://www.youtube.com/watch?v=3Cmr8DWANqQ",
         "【緯來體育台】NBA Podcast爵士vs湖人,https://www.youtube.com/watch?v=0_oSRCyBBLQ"
