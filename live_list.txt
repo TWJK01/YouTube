@@ -13,8 +13,8 @@
 【華視新聞】#LIVE: CTS News,https://www.youtube.com/watch?v=wM0g8EoUZ_E
 【民視新聞網】民視新聞小時新聞台湾,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞網】公視新聞小時線上台湾最新時間配信中,https://www.youtube.com/watch?v=hg4nYb3jE9A
-【大愛電視】大愛一臺全球現正播映生活地球村,https://www.youtube.com/watch?v=pM-1ytfQhos
-【大愛電視】大愛二臺全球現正播映行動現場,https://www.youtube.com/watch?v=QDxRJP-wfeI
+【大愛電視】大愛一臺全球現正播映大愛早安新聞,https://www.youtube.com/watch?v=pM-1ytfQhos
+【大愛電視】大愛二臺全球現正播映證嚴上人說故事,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】線上看小時新聞台湾時間放送,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】頻道小時台湾時間放送,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】頻道小時線上台湾時間放送,https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -22,6 +22,7 @@
 【三立LIVE新聞】全台灣地震即時監測台湾地震速報,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立LIVE新聞】三立新聞頻道小時即時新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立LIVE新聞】三立新聞海外版放送,https://www.youtube.com/watch?v=hGJkDZDchYI
+【中天新聞CtiNews】核能爭議中央又不同調台南補選賴清德出招卡妃花蓮驗票沒翻盤張峻喊提選舉無效之訴死因曝光孫怡琳林佩潔報新聞中天新聞,https://www.youtube.com/watch?v=LOof1MAEM8k
 【中天電視CtiTv】主播攝影棚楚門秀會員專屬視角中天電視,https://www.youtube.com/watch?v=MZhMxKNtOnA
 【中天電視CtiTv】中天新聞小時新聞台湾放送中天電視,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS NEWS】網路獨家新聞小時台湾世界中時間配信中台,https://www.youtube.com/watch?v=m_dhMSvUCIc
@@ -47,7 +48,6 @@
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視PhoenixTV】習近平將赴美出席領導人峰會中方促日本停止加劇地區緊張和軍事對立特朗普簽政令促未成年重犯按成年人起訴小时间鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
-【HOY 資訊台 × 有線新聞】有線新聞晨早新聞報道即時新聞港聞兩岸國際資訊,https://www.youtube.com/watch?v=gm18jVu1-BY
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -266,9 +266,9 @@
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=2f9NOSw-FqM
+【YTN】"경제 대공황 상태" 이란,https://www.youtube.com/watch?v=AXVpjNjf2kU
 【YTN】미국 핵우산 못 믿는다...,https://www.youtube.com/watch?v=zpJ9NqckmXM
 【YTN】상식 벗어난 12월 날씨..,https://www.youtube.com/watch?v=rlPhwjnNVh0
-【YTN】"한국서 이례적 사태 벌어져,https://www.youtube.com/watch?v=bzZV5u7gOI4
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
 【연합뉴스TV】청문회 보고 끝내 돌아섰다…,https://www.youtube.com/watch?v=okiyezl6hY4
 【연합뉴스TV】젠슨 황 나락 실시간 지켜보,https://www.youtube.com/watch?v=OY1DoTgK5Y8
@@ -291,6 +291,7 @@
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=eEvMO8zGIeI
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
+【全球大視野】威斯康辛州伊斯蘭宣教中心槍擊疑白人至上主義犯案槍手重傷,https://www.youtube.com/watch?v=RBY8oY0qvrw
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
@@ -299,7 +300,7 @@
 
 購物,#genre#
 【海豚多媒體】海豚綜合台線上,https://www.youtube.com/watch?v=3RRR02WOoSY
-【寶島文化台】寶島文化電視台現場,https://www.youtube.com/watch?v=7XzdomXBBWM
+【寶島文化台】寶島文化電視台現場,https://www.youtube.com/watch?v=WSOGrG1XYWg
 【三聖電視台】三聖台灣民俗布袋戲網路節目,https://www.youtube.com/watch?v=UT3aKhdPlyI
 【桐瑛台中電視臺】蓁鑽台中電視臺,https://www.youtube.com/watch?v=7PKLg3eOMS8
 【桐瑛虎尾電視臺】「桐瑛虎尾電視臺」直播,https://www.youtube.com/watch?v=OYtcb8Wv71E
