@@ -510,8 +510,8 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【getwin_sport】爆米花棒球聯盟臺中台壽霸龍vs桃園市,https://www.youtube.com/watch?v=rMHs_dntQkc",
-        "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY"
+        "【運動部】北科附工盃籃球邀請賽,https://www.youtube.com/watch?v=Ss_BCeqLiqY",
+        "【World Table Tennis】WTT Finals Hong Kong Day 3 Session 2,https://www.youtube.com/watch?v=Hzc8Ni6-4C8"
     ]
 }
 
