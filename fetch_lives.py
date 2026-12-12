@@ -156,7 +156,7 @@ CATEGORIES = {
         "华录百納熱播劇場": "https://www.youtube.com/@Baination/streams",
         "iQIYI TW": "https://www.youtube.com/@iQIYITW/streams",			
         "iQIYI 爱奇艺": "https://www.youtube.com/@iQIYIofficial/streams",
-        "iQIYI Show Giải Trí Vietnam": "https://www.youtube.com/@iQIYI_ShowGi%E1%BA%A3iTr%C3%ADVietnam/videos",		
+        "iQIYI Vietnam": "https://www.youtube.com/@iQIYIVietnam/streams",		
         "iQIYI Indonesia": "https://www.youtube.com/@iQIYIIndonesia/streams",
         "爱奇艺大电影": "https://www.youtube.com/@iQIYIMOVIETHEATER/streams",
         "iQIYI 慢綜藝": "https://www.youtube.com/@iQIYILifeShow/streams",		
@@ -182,7 +182,7 @@ CATEGORIES = {
         "中国东方卫视官方频道": "https://www.youtube.com/@SMGDragonTV/streams",
         "北京广播电视台官方频道": "https://www.youtube.com/@Brtvofficialchannel/streams",
         "贵州卫视官方频道": "https://www.youtube.com/@gztvofficial/streams",
-        "喜剧大联盟": "https://www.youtube.com/@SuperComedyLeague/streams",
+        "笑点爆炸机": "https://www.youtube.com/@ComedyBlast-c7e/streams",
         "China Zone 古裝劇場": "https://www.youtube.com/@ChinaZoneCostume/streams",
         "China Zone 剧乐部": "https://www.youtube.com/@ChinaZoneDrama/streams",
         "China Zone 流金岁月": "https://www.youtube.com/@ChinaZone-ClassicDrama/streams",
@@ -243,7 +243,7 @@ CATEGORIES = {
         "博斯體育台": "https://www.youtube.com/@Sportcasttw/streams",	
         "HOP Sports": "https://www.youtube.com/@HOPSports/streams",
         "DAZN 台灣": "https://www.youtube.com/@DAZNTaiwanDAZN/streams",	
-        "動滋Sports": "https://www.youtube.com/@Sport_sa_taiwan/streams",
+        "運動部Taiwan sports 2台": "https://www.youtube.com/@%E9%81%8B%E5%8B%95%E9%83%A8taiwansports2/streams",
         "GoHoops": "https://www.youtube.com/@GoHoops/streams",
         "P LEAGUE+": "https://www.youtube.com/@PLEAGUEofficial/streams",
         "TPBL": "https://www.youtube.com/@TPBL.Basketball/streams",		
@@ -352,7 +352,7 @@ CATEGORIES = {
         "品觀點": "https://www.youtube.com/@pinviewmedia/streams",
         "52新聞聚樂部 ": "https://www.youtube.com/@52newsclub/streams",		
         "觀點": "https://www.youtube.com/@%E8%A7%80%E9%BB%9E/streams",		
-        "金臨天下": "https://www.youtube.com/@tvbsmoney/streams"		
+        "TVBS財經": "https://www.youtube.com/@TVBSFinanceLive/streams"		
     },	
 	"購物,#genre#": {
         "海豚多媒體": "https://www.youtube.com/@24811001/streams",
