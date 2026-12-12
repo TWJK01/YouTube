@@ -518,9 +518,6 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【World Table Tennis】WTT Finals Hong Kong Day 4 Session 1,https://www.youtube.com/watch?v=ysLNRVkVYzE",
-        "【運動部】港都盃全國撞球錦標賽,https://www.youtube.com/watch?v=tE8_BR2xk4A",
-        "【HOP Sports】港都盃全國撞球錦標賽預賽,https://www.youtube.com/watch?v=cuHykArQq_0",
         "【運動部】北科附工盃新南向籃球邀請賽,https://www.youtube.com/watch?v=3Ta-40EpQ_4",
         "【運動部】聖誕盃足球邀請賽,https://www.youtube.com/watch?v=BFybWptwXLQ",
         "【HOP Sports】企業排球聯賽G36新竹可利工程師vs屏東台電,https://www.youtube.com/watch?v=-eypTJit2Xg",
