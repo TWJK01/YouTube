@@ -517,7 +517,12 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
-    "體育,#genre#": []
+    "體育,#genre#": [
+        "【World Table Tennis】WTT Finals Hong Kong Day 4 Session 1,https://www.youtube.com/watch?v=ysLNRVkVYzE",
+        "【運動部】港都盃全國撞球錦標賽,https://www.youtube.com/watch?v=tE8_BR2xk4A",
+        "【HOP Sports】港都盃全國撞球錦標賽預賽,https://www.youtube.com/watch?v=cuHykArQq_0",
+        "【運動部】北科附工盃新南向籃球邀請賽,https://www.youtube.com/watch?v=3Ta-40EpQ_4",
+    ]
 }
 
 # ==========================================
