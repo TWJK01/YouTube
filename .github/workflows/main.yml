@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: youtube-live-scraper
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -38,6 +42,7 @@ jobs:
           # 檢查是否有內容變動才進行 Commit
           if [ -n "$(git status --porcelain)" ]; then
             git commit -m "Auto update: $(date +'%Y-%m-%d %H:%M') [UTC]"
+            git pull --rebase origin main || true
             git push
           else
             echo "沒有偵測到變動，跳過 Commit。"
