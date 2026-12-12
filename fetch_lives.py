@@ -447,7 +447,8 @@ MANUAL_LINKS = {
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
         "【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8",
-        "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY"
+        "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
+        "【台視台語台】楊麗花歌仔戲,https://www.youtube.com/watch?v=HEYnMz9zGhY"
     ],
     "綜藝,#genre#": [
         "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4",
@@ -472,14 +473,12 @@ MANUAL_LINKS = {
         "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
 		"【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A",		
 		"【2000s華語金曲電台!】,https://www.youtube.com/watch?v=WPTL0FfSvgM",
-		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8",		
-		"【SEKAI NO OWARI】SPECIAL LIVE ARCHIVE,https://www.youtube.com/watch?v=DQYMmd10FHg"		
+		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8"
     ],
     "少兒,#genre#": [
         "【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE",
         "【Muse木棉花】家庭教師,https://www.youtube.com/watch?v=IOANZL3Srmg",
         "【Muse木棉花】無職轉生,https://www.youtube.com/watch?v=RB-xxTf9Oxw",
-        "【Muse木棉花】鑽石王牌,https://www.youtube.com/watch?v=goZHUIHGGmc",
         "【Muse木棉花】葬送的芙莉蓮,https://www.youtube.com/watch?v=8bEMj5DOujQ",
         "【Muse木棉花】異世界流浪美食家,https://www.youtube.com/watch?v=VVbBKvZEBOI",
         "【Muse木棉花】膽大黨,https://www.youtube.com/watch?v=iph2WPcUuxg",
@@ -488,9 +487,11 @@ MANUAL_LINKS = {
         "【Muse木棉花】蠟筆小新TV版,https://www.youtube.com/watch?v=kle4Kb3avS4",
         "【Muse木棉花】中華一番,https://www.youtube.com/watch?v=M9NCwwyUPpQ",
         "【Muse木棉花】我們這一家,https://www.youtube.com/watch?v=g4pN3pK1XvY",
+        "【Muse木棉花】熊熊勇闖異世界,https://www.youtube.com/watch?v=qgPQSlYrAyE",
         "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=R2A_UNPQz4Y",
         "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=u35HWCV5Huc",
         "【Ani-One】BLEACH死神,https://www.youtube.com/watch?v=vSaQZzKXu0Q",
+        "【Ani-One】遊戲人生,https://www.youtube.com/watch?v=102Krakp6Q8",
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk"
@@ -499,9 +500,16 @@ MANUAL_LINKS = {
         "【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE",
         "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY",
         "【八大劇樂部】步步驚心,https://www.youtube.com/watch?v=qIczNIvPNK0",
+        "【八大劇樂部】琅琊榜,https://www.youtube.com/watch?v=18ypxNBbMYY",
+        "【八大劇樂部】知否知否應是綠肥紅瘦,https://www.youtube.com/watch?v=dgnnYeyqbRU",
         "【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ",
+        "【愛爾達綜合台】這一秒過火,https://www.youtube.com/watch?v=vDy8_g0rmnE",
+        "【愛爾達綜合台】神鵰俠侶,https://www.youtube.com/watch?v=OyTd6lXP32Y",
+        "【愛爾達綜合台】光芒,https://www.youtube.com/watch?v=Wsz2YuQ422g",
+        "【愛爾達綜合台】九重紫,https://www.youtube.com/watch?v=ESCvRS78MBk",
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0",
         "【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw",
+        "【四季線上4gTV】夜市人生,https://www.youtube.com/watch?v=CUmdyNBtuCw",
         "【龍華電視】小娘惹之翡翠山,https://www.youtube.com/watch?v=0i2f4pILi58",
         "【中天快點看劇】錦繡南歌,https://www.youtube.com/live/lLJdt9I2JEA",
         "【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI",
@@ -509,9 +517,7 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
-    "體育,#genre#": [
-        "【World Table Tennis】WTT Finals Hong Kong Day 3 Session 2,https://www.youtube.com/watch?v=Hzc8Ni6-4C8"
-    ]
+    "體育,#genre#": []
 }
 
 # ==========================================
