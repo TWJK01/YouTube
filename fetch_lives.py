@@ -519,10 +519,9 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【TPBL】例行賽高雄全家海神vs新北中信特攻,https://www.youtube.com/watch?v=riobPDnLPlE",
         "【HOP Sports】企業排球聯賽G40屏東台電vs新竹可利工程師,https://www.youtube.com/watch?v=jCvglYyyk6k",
-        "【getwin_sport】U18棒球G8新北白vs東京,https://www.youtube.com/watch?v=ag0NauaUgyI",
-        "【getwin_sport】U18棒球G7維多利亞vs首爾藍,https://www.youtube.com/watch?v=nY7gKjbHtYY",
+        "【P.LEAGUE+】桃園璞園領航猿VS洋基工程方舟,https://www.youtube.com/watch?v=TBcJpeGRLbY",
+        "【P.LEAGUE+】Taoyuan Pauian Pilots VS Yankey ARK,https://www.youtube.com/watch?v=bKy3BU74eWI",
     ]
 }
 
