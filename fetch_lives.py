@@ -519,7 +519,6 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【HOP Sports】企業排球聯賽G40屏東台電vs新竹可利工程師,https://www.youtube.com/watch?v=jCvglYyyk6k",
         "【P.LEAGUE+】桃園璞園領航猿VS洋基工程方舟,https://www.youtube.com/watch?v=TBcJpeGRLbY",
         "【P.LEAGUE+】Taoyuan Pauian Pilots VS Yankey ARK,https://www.youtube.com/watch?v=bKy3BU74eWI",
     ]
