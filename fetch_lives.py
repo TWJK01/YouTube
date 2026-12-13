@@ -520,6 +520,10 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【運動部】聖誕盃足球邀請賽,https://www.youtube.com/watch?v=E81htNI6tIQ",
+		"【智林體育台】高中棒球八強普門vs北市大附中,https://www.youtube.com/watch?v=PdGwAlTRh7E",
+		"【getwin_sport】U18棒球G1臺南vs臺東,https://www.youtube.com/watch?v=6xpR7sE2Fjw",
+		"【getwin_sport】U18棒球G2神奈川vs京畿道,https://www.youtube.com/watch?v=ANO2oEG0zCI",
+		"【緯來體育台】NBA魔術vs七六人,https://www.youtube.com/watch?v=_AFvwnkRbVM",
     ]
 }
 
