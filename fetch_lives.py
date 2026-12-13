@@ -452,7 +452,7 @@ MANUAL_LINKS = {
     ],
     "綜藝,#genre#": [
         "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4",
-        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=22_GI39Y-e0"
+        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=Kih47sYfIPk"
     ],
     "政論,#genre#": [
         "【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ",
@@ -467,7 +467,9 @@ MANUAL_LINKS = {
 		"【張國榮】聽哥哥經典金曲,https://www.youtube.com/watch?v=gxlQnxI_6Vs",
 		"【頑童MJ116】音樂電台,https://www.youtube.com/watch?v=Frv79U8_pn0",		
 		"【寰亞音樂】精選歌單,https://www.youtube.com/watch?v=xjZqJrMwIvE",
-		"【環球音樂】六、七年級生最愛回憶殺24小時循環播放,https://www.youtube.com/watch?v=WPTL0FfSvgM",		
+		"【環球音樂】六、七年級生最愛回憶殺24小時循環播放,https://www.youtube.com/watch?v=WPTL0FfSvgM",
+		"【環球音樂】2000s西洋金曲電台,https://www.youtube.com/watch?v=JFA5hM2-Fm8",
+		"【華研國際】FM OST影劇歌曲精選,https://www.youtube.com/watch?v=wCVGVaeVfm4",		
 		"【Michael Jackson】The Station,https://www.youtube.com/watch?v=-OfA04BD4GA",		
 		"【滾石唱片】ROCK Radio,https://www.youtube.com/watch?v=inNs_XHIOo8",
         "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
@@ -510,7 +512,6 @@ MANUAL_LINKS = {
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0",
         "【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw",
         "【四季線上4gTV】夜市人生,https://www.youtube.com/watch?v=CUmdyNBtuCw",
-        "【龍華電視】小娘惹之翡翠山,https://www.youtube.com/watch?v=0i2f4pILi58",
         "【中天快點看劇】錦繡南歌,https://www.youtube.com/live/lLJdt9I2JEA",
         "【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI",
         "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/live/iP7T4Om1T-w?si=rFcmgvWjvFntMMxR",
@@ -518,10 +519,7 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【運動部】北科附工盃新南向籃球邀請賽,https://www.youtube.com/watch?v=3Ta-40EpQ_4",
-        "【運動部】聖誕盃足球邀請賽,https://www.youtube.com/watch?v=BFybWptwXLQ",
-        "【HOP Sports】企業排球聯賽G36新竹可利工程師vs屏東台電,https://www.youtube.com/watch?v=-eypTJit2Xg",
-        "【World Table Tennis】WTT Finals Hong Kong Day 4 Session 2,https://www.youtube.com/watch?v=2hyj56z10ew",
+        "【運動部】聖誕盃足球邀請賽,https://www.youtube.com/watch?v=E81htNI6tIQ",
     ]
 }
 
