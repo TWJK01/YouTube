@@ -520,12 +520,14 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【運動部】聖誕盃足球邀請賽,https://www.youtube.com/watch?v=E81htNI6tIQ",
-		"【智林體育台】高中棒球八強普門vs北市大附中,https://www.youtube.com/watch?v=PdGwAlTRh7E",
+		"【智林體育台】高中棒球八強平鎮高中vs羅東高工,https://www.youtube.com/watch?v=Kl8EnOmFpoM",
+        "【getwin_sport】U18棒球G5大邱vs屏東縣,https://www.youtube.com/watch?v=jrZQGhUWAC0",
 		"【智林體育台】高中棒球八強鶯歌工商vs大溪高中,https://www.youtube.com/watch?v=9IdV54T3bc8",
         "【getwin_sport】U18棒球G4嘉義市vs首爾白,https://www.youtube.com/watch?v=Osfz8OXBSXE",
         "【運動部】港都盃全國撞球錦標賽,https://www.youtube.com/watch?v=bKk_G8mvEZE",
         "【World Table Tennis】WTT Finals Hong Kong Day 5 Semifinals,https://www.youtube.com/watch?v=P6YRH5tB9Dg",
-        "【SSUtv Sports】UBA女一級臺北商大vs佛光大學,https://www.youtube.com/watch?v=wFuGA_g1ihY",
+        "【SSUtv Sports】UBL文化大學vs高雄大學,https://www.youtube.com/watch?v=INEZzhSRwB4",
+        "【SSUtv Sports】UBA女一級臺北護大vs臺灣師大,https://www.youtube.com/watch?v=24jIRuYsyWo",
     ]
 }
 
