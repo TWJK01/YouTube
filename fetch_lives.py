@@ -469,6 +469,7 @@ MANUAL_LINKS = {
 		"【寰亞音樂】精選歌單,https://www.youtube.com/watch?v=xjZqJrMwIvE",
 		"【環球音樂】六、七年級生最愛回憶殺24小時循環播放,https://www.youtube.com/watch?v=WPTL0FfSvgM",
 		"【環球音樂】2000s西洋金曲電台,https://www.youtube.com/watch?v=JFA5hM2-Fm8",
+		"【環球音樂】泰勒絲生日期間限定Station,https://www.youtube.com/watch?v=mLXchFXQh5s",
 		"【華研國際】FM OST影劇歌曲精選,https://www.youtube.com/watch?v=wCVGVaeVfm4",		
 		"【Michael Jackson】The Station,https://www.youtube.com/watch?v=-OfA04BD4GA",		
 		"【滾石唱片】ROCK Radio,https://www.youtube.com/watch?v=inNs_XHIOo8",
@@ -519,8 +520,6 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【P.LEAGUE+】桃園璞園領航猿VS洋基工程方舟,https://www.youtube.com/watch?v=TBcJpeGRLbY",
-        "【P.LEAGUE+】Taoyuan Pauian Pilots VS Yankey ARK,https://www.youtube.com/watch?v=bKy3BU74eWI",
     ]
 }
 
