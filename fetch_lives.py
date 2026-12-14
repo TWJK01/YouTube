@@ -520,7 +520,6 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【getwin_sport】U18棒球G17京畿道vs高雄市,https://www.youtube.com/watch?v=TgJyx_EUAW0",
         "【getwin_sport】HBL男生組預賽高苑工商vs南湖高中,https://www.youtube.com/watch?v=HZmoj7ASWnM"
     ]
 }
