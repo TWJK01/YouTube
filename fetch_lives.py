@@ -520,7 +520,7 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
-        "【getwin_sport】HBL男生組預賽高苑工商vs南湖高中,https://www.youtube.com/watch?v=HZmoj7ASWnM"
+        "【getwin_sport】HBL男生組預賽北市成功vs東泰高中,https://www.youtube.com/watch?v=J4Pry7Js_kg"
     ]
 }
 
