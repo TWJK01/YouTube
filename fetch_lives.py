@@ -520,6 +520,11 @@ MANUAL_LINKS = {
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
     ],
     "體育,#genre#": [
+        "【智林體育台】高中棒球五-八排名大溪高中vs臺東體中,https://www.youtube.com/watch?v=YO05DWIuJJ4",
+        "【智林體育台】高中棒球四強戰鶯歌工商vs穀保家商,https://www.youtube.com/watch?v=NDeJWl2kxa4",
+        "【getwin_sport】U18棒球G11新北藍vs維多利亞,https://www.youtube.com/watch?v=KFpJoRyh0Wg",
+        "【getwin_sport】U18棒球G10嘉義縣vs東京,https://www.youtube.com/watch?v=zAwQ32AnkQk",
+        "【SSUtv Sports】UBL預賽美和科大vs臺北市大,https://www.youtube.com/watch?v=QXQVnfdPw-8"
     ]
 }
 
