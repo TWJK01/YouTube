@@ -106,6 +106,7 @@ CATEGORIES = {
         "現在宅知道": "https://www.youtube.com/@cbotaku/streams",
 		"娱综星天地": "https://www.youtube.com/@娱综星天地/streams",
         "靖天電視台": "https://www.youtube.com/@Goldentv_TW/streams",
+        "Lemon Films": "https://www.youtube.com/@lemon_films/streams",		
         "靈異錯別字": "https://www.youtube.com/@靈異錯別字ctiwugei/streams",
         "下面一位": "https://www.youtube.com/@ytnextone_1/streams",		
         "公共電視-我們的島": "https://www.youtube.com/@ourislandTAIWAN/streams",
