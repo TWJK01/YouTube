@@ -503,6 +503,7 @@ MANUAL_LINKS = {
     "影劇,#genre#": [
         "【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE",
         "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY",
+        "【Vidol TV】命中注定我愛你,https://www.youtube.com/watch?v=LbA6ncKcUX0",
         "【八大劇樂部】步步驚心,https://www.youtube.com/watch?v=qIczNIvPNK0",
         "【八大劇樂部】琅琊榜,https://www.youtube.com/watch?v=18ypxNBbMYY",
         "【八大劇樂部】知否知否應是綠肥紅瘦,https://www.youtube.com/watch?v=dgnnYeyqbRU",
@@ -518,10 +519,11 @@ MANUAL_LINKS = {
         "【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI",
         "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/live/iP7T4Om1T-w?si=rFcmgvWjvFntMMxR",
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
-        "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g"
+        "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g",
+        "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
+        "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】HBL男生組預賽北市成功vs東泰高中,https://www.youtube.com/watch?v=J4Pry7Js_kg"
     ]
 }
 
