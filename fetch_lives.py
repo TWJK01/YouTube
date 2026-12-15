@@ -525,8 +525,8 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【智林體育台】115學年度高中棒球硬式鋁棒組全國賽 五、六排名 臺東體中 vs 羅東高工,https://www.youtube.com/watch?v=OBdM8FsaHVQ",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 三重商工 vs 北市成功 新竹縣立體育館,https://www.youtube.com/watch?v=0m5T8r26Q08",
-        "【SSUtv Sports】115UBA預賽 女一級 臺北護大 vs 佛光大學,https://www.youtube.com/watch?v=HsmWuJ8Zh-E",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 彰縣成功 vs 高苑工商 新竹縣立體育館,https://www.youtube.com/watch?v=mpku5-7KYYw",
+        "【SSUtv Sports】115UBA預賽 女一級 臺北大學 vs 文化大學,https://www.youtube.com/watch?v=swKfCsw9Tnw",
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G21 大邱 vs 臺東縣 新北市三重棒球場,https://www.youtube.com/watch?v=3wv2Wq3vRTs",
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G22 新竹市 vs 首爾白 新北市新莊棒球場,https://www.youtube.com/watch?v=Ri2W_QxIddQ"
     ]
