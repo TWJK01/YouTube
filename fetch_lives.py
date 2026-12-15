@@ -526,8 +526,7 @@ MANUAL_LINKS = {
     "體育,#genre#": [
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G24 神奈川 vs 高雄市 新北市三重棒球場,https://www.youtube.com/watch?v=Q_0auRpNgMI",
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G25 彰化縣 vs 新北藍 新北市新莊棒球場,https://www.youtube.com/watch?v=m5L5DKgaHLI",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 基隆商工 vs 南山高中 新竹縣立體育館,https://www.youtube.com/watch?v=93InzOqBcJY",
-        "【憨三直播】2026年爆米花棒球聯盟 雙循環賽 臺北興富發 vs 全越運動 臺南市亞太國際棒球訓練中心成棒副球場,https://www.youtube.com/watch?v=WhLZ247usoQ"
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 南湖高中 vs 能仁家商 新竹縣立體育館,https://www.youtube.com/watch?v=tGKmfx7Jfqg"
     ]
 }
 
