@@ -524,7 +524,6 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G24 神奈川 vs 高雄市 新北市三重棒球場,https://www.youtube.com/watch?v=Q_0auRpNgMI",
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G25 彰化縣 vs 新北藍 新北市新莊棒球場,https://www.youtube.com/watch?v=m5L5DKgaHLI",
         "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 南湖高中 vs 能仁家商 新竹縣立體育館,https://www.youtube.com/watch?v=tGKmfx7Jfqg"
     ]
