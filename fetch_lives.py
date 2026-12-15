@@ -524,6 +524,10 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
+        "【智林體育台】115學年度高中棒球硬式鋁棒組全國賽 季軍戰 普門中學 vs 鶯歌工商,https://www.youtube.com/watch?v=ELj_rW5L3Mo",
+        "【智林體育台】115學年度高中棒球硬式鋁棒組全國賽 七、八排名 大溪高中 vs 北市大附中,https://www.youtube.com/watch?v=_VYnH0EKi7c",
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G19 臺中市 vs 臺北市,https://www.youtube.com/watch?v=eGalOMP63es",
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G18 雲林縣 vs 京畿道,https://www.youtube.com/watch?v=AYuyuKVNrps"
     ]
 }
 
