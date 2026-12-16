@@ -524,6 +524,8 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
+        "【getwin_sport】新北富邦U18棒球 G26 臺南市vs大邱 三重棒球場,https://www.youtube.com/watch?v=Cyl-oPSNqMI",
+        "【getwin_sport】新北富邦U18棒球 G27 首爾白vs南投縣 新莊棒球場,https://www.youtube.com/watch?v=z6o3a3k8Clw"
     ]
 }
 
