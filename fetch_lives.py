@@ -504,7 +504,7 @@ MANUAL_LINKS = {
         "【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE",
         "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY",
         "【Vidol TV】命中注定我愛你,https://www.youtube.com/watch?v=LbA6ncKcUX0",
-        "【八大劇樂部】步步驚心,https://www.youtube.com/watch?v=qIczNIvPNK0",
+        "【八大劇樂部】微微一笑很傾城,https://www.youtube.com/watch?v=cqIqvb-E_yw",
         "【八大劇樂部】琅琊榜,https://www.youtube.com/watch?v=18ypxNBbMYY",
         "【八大劇樂部】知否知否應是綠肥紅瘦,https://www.youtube.com/watch?v=dgnnYeyqbRU",
         "【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ",
@@ -524,7 +524,6 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 東泰高中 vs 錦和高中 新竹縣立體育館,https://www.youtube.com/watch?v=5XlnBJoBm8w"
     ]
 }
 
