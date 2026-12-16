@@ -516,8 +516,7 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【getwin_sport】新北富邦U18棒球 G29 彰化縣vs維多利亞 三重棒球場,https://www.youtube.com/watch?v=ui1c3uwC0TM",
-        "【getwin_sport】新北富邦U18棒球 G30 新北藍vs首爾藍 新莊棒球場,https://www.youtube.com/watch?v=JIAmBqacbu4",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 彰縣成功vs南湖高中 新竹縣立體育館,https://www.youtube.com/watch?v=2JGmWyk33bc"
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 基隆商工vs北市成功 新竹縣立體育館,https://www.youtube.com/watch?v=R_Xc_mOTaRQ"
     ]
 }
 
