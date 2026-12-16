@@ -515,10 +515,9 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】新北富邦U18棒球 G26 臺南市vs大邱 三重棒球場,https://www.youtube.com/watch?v=Cyl-oPSNqMI",
-        "【getwin_sport】新北富邦U18棒球 G27 首爾白vs南投縣 新莊棒球場,https://www.youtube.com/watch?v=z6o3a3k8Clw",
         "【憨三直播】爆米花棒球聯盟 臺中台壽霸龍vs臺北興富發 亞太成棒副球場,https://www.youtube.com/watch?v=8sTTEIbP9tk",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 三重商工vs東泰高中 新竹縣立體育館,https://www.youtube.com/watch?v=H8RNEphD1PI"
+        "【getwin_sport】新北富邦U18棒球 G29 彰化縣vs維多利亞 三重棒球場,https://www.youtube.com/watch?v=ui1c3uwC0TM",
+        "【getwin_sport】新北富邦U18棒球 G30 新北藍vs首爾藍 新莊棒球場,https://www.youtube.com/watch?v=JIAmBqacbu4"
     ]
 }
 
