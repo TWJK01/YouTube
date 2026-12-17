@@ -515,7 +515,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 東泰高中vs基隆商工 新竹縣立體育館,https://www.youtube.com/watch?v=fs37SVwxWOE",
+        "【TPBL】蝦皮購物 TPBL 2026-27 例行賽 G004 臺北台新戰神vs新北中信特攻,https://www.youtube.com/watch?v=KebxihTIVCo",
     ]
 }
 
