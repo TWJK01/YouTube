@@ -515,12 +515,12 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【緯來體育台】NBA Podcast 洛杉磯湖人vs明尼蘇達灰狼,https://www.youtube.com/watch?v=3Y7jLCi8z20",
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G36 臺東縣vs嘉義縣 新北市三重棒球場,https://www.youtube.com/watch?v=unV8o7F56BU",
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G37 花蓮縣vs彰化縣 新北市新莊棒球場,https://www.youtube.com/watch?v=ff7Bow4NExE",
         "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 高苑工商vs光復高中 新竹縣立體育館,https://www.youtube.com/watch?v=YADRIkb_TU4",
-        "【智林體育台】116年度中華桌球排名賽 第一球檯 男子組第一次賽第二輪 徐絃家vs廖振珽,https://www.youtube.com/watch?v=rdY7ZLTuSW4",
-        "【智林體育台】116年度中華桌球排名賽 第三球檯 男子組第一次賽第二輪 蔡天羽vs陳凱程,https://www.youtube.com/watch?v=8UX0q0QJVks"
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 錦和高中vs三重商工 新竹縣立體育館,https://www.youtube.com/watch?v=wiqGGw8PZ4U",
+        "【智林體育台】116年度中華桌球排名賽 第一球檯 女子組第一次賽第二輪 李昱諄vs葉伊恬,https://www.youtube.com/watch?v=cxM5hkUS_VU",
+        "【智林體育台】116年度中華桌球排名賽 第三球檯 女子組第一次賽第二輪 簡彤娟vs黃淨嘉,https://www.youtube.com/watch?v=rdCUzKOvLtI"
     ]
 }
 
