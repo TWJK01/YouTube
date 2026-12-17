@@ -515,7 +515,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 能仁家商vs彰縣成功 新竹縣立體育館,https://www.youtube.com/watch?v=ITaULofpptU",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 東泰高中vs基隆商工 新竹縣立體育館,https://www.youtube.com/watch?v=fs37SVwxWOE",
     ]
 }
 
