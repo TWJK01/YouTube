@@ -515,9 +515,9 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【緯來體育台】NBA Podcast 金州勇士vs印第安納溜馬,https://www.youtube.com/watch?v=LlzMoAvFD1M",
-        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G34 大園vs高雄市 新北市三重棒球場,https://www.youtube.com/watch?v=xZU6HAUi2e8",
-        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G35 新竹市vs台北市 新北市新莊棒球場,https://www.youtube.com/watch?v=p_9V50_GhF8"
+        "【緯來體育台】NBA Podcast 洛杉磯湖人vs明尼蘇達灰狼,https://www.youtube.com/watch?v=3Y7jLCi8z20",
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G34 大邱vs高雄市 新北市三重棒球場,https://www.youtube.com/watch?v=xZU6HAUi2e8",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 北市成功vs南山高中 新竹縣立體育館,https://www.youtube.com/watch?v=6yFUjOCEx1o"
     ]
 }
 
