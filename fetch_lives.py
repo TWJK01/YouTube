@@ -516,8 +516,6 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 能仁家商vs彰縣成功 新竹縣立體育館,https://www.youtube.com/watch?v=ITaULofpptU",
-        "【智林體育台】116年度中華桌球排名賽 第一球檯 男子組第一次賽準決賽 蔡天羽vs洪敬愷,https://www.youtube.com/watch?v=_eq_TYLHVkQ",
-        "【智林體育台】116年度中華桌球排名賽 第三球檯 男子組第一次賽第三輪 廖振珽vs洪哲硯,https://www.youtube.com/watch?v=AQDuCy_FPuI",
     ]
 }
 
