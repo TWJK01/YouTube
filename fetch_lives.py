@@ -461,7 +461,6 @@ MANUAL_LINKS = {
 		"【寰亞音樂】精選歌單,https://www.youtube.com/watch?v=xjZqJrMwIvE",
 		"【環球音樂】六、七年級生最愛回憶殺24小時循環播放,https://www.youtube.com/watch?v=WPTL0FfSvgM",
 		"【環球音樂】2000s西洋金曲電台,https://www.youtube.com/watch?v=JFA5hM2-Fm8",
-		"【環球音樂】泰勒絲生日期間限定Station,https://www.youtube.com/watch?v=mLXchFXQh5s",
 		"【華研國際】FM OST影劇歌曲精選,https://www.youtube.com/watch?v=wCVGVaeVfm4",		
 		"【Michael Jackson】The Station,https://www.youtube.com/watch?v=-OfA04BD4GA",		
 		"【滾石唱片】ROCK Radio,https://www.youtube.com/watch?v=inNs_XHIOo8",
@@ -485,7 +484,6 @@ MANUAL_LINKS = {
         "【Muse木棉花】熊熊勇闖異世界,https://www.youtube.com/watch?v=qgPQSlYrAyE",
         "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=R2A_UNPQz4Y",
         "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=u35HWCV5Huc",
-        "【Ani-One】BLEACH死神,https://www.youtube.com/watch?v=vSaQZzKXu0Q",
         "【Ani-One】遊戲人生,https://www.youtube.com/watch?v=102Krakp6Q8",
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
@@ -496,6 +494,7 @@ MANUAL_LINKS = {
         "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY",
         "【Vidol TV】命中注定我愛你,https://www.youtube.com/watch?v=LbA6ncKcUX0",
         "【八大劇樂部】微微一笑很傾城,https://www.youtube.com/watch?v=cqIqvb-E_yw",
+        "【八大劇樂部】華麗的挑戰,https://www.youtube.com/watch?v=pofUZ9aMAK4",
         "【八大劇樂部】琅琊榜,https://www.youtube.com/watch?v=18ypxNBbMYY",
         "【八大劇樂部】知否知否應是綠肥紅瘦,https://www.youtube.com/watch?v=dgnnYeyqbRU",
         "【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ",
@@ -510,12 +509,13 @@ MANUAL_LINKS = {
         "【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI",
         "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/live/iP7T4Om1T-w?si=rFcmgvWjvFntMMxR",
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
+        "【緯來戲劇台】24小時線上看,https://www.youtube.com/watch?v=8hJp3kLm9Qa",
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g",
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 光復高中vs能仁家商 新竹縣立體育館,https://www.youtube.com/watch?v=wyr2nwj_fIA"
+        "【緯來體育台】NBA Podcast 金州勇士vs印第安納溜馬,https://www.youtube.com/watch?v=LlzMoAvFD1M"
     ]
 }
 
