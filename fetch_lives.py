@@ -514,12 +514,9 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G38 新北白vs高雄市 新北市三重棒球場,https://www.youtube.com/watch?v=aTrJEkR3s0Y",
-        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G39 新北藍vs新竹市 新北市新莊棒球場,https://www.youtube.com/watch?v=SG9nul9PQGQ",
-        "【getwin_sport】115學年度高級中等學校籃球甲級聯賽 男生組預賽 北市成功vs錦和高中 新竹縣立體育館,https://www.youtube.com/watch?v=kuE2MHL6DKs",
-        "【智林體育台】116年度中華桌球排名賽 第一球檯 男子組第一次賽決賽 洪哲硯vs洪敬愷,https://www.youtube.com/watch?v=URM0BUtlgcY",
-        "【智林體育台】116年度中華桌球排名賽 第三球檯 女子組第二次賽第二輪 李昱諄vs黃歆,https://www.youtube.com/watch?v=E5zaGOYjyus",
-        "【緯來體育台】NBA Podcast 亞特蘭大老鷹vs丹佛金塊,https://www.youtube.com/watch?v=mGgG1tMbA74",
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G40 雲林縣vs臺東縣 新北市三重棒球場,https://www.youtube.com/watch?v=kUb4Ac4nNHo",
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G41 首爾白vs彰化縣 新北市新莊棒球場,https://www.youtube.com/watch?v=MTjZ5aOJxUY",
+        "【getwin_sport】115學年度高級中等學校籃球甲級聯賽 男生組預賽 三重商工vs基隆商工 新竹縣立體育館,https://www.youtube.com/watch?v=NqgcoYc2n9Y",
     ]
 }
 
