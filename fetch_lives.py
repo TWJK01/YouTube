@@ -444,7 +444,7 @@ MANUAL_LINKS = {
     ],
     "綜藝,#genre#": [
         "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4",
-        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=Kih47sYfIPk"
+        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=n8KgNwOdciM"
     ],
     "政論,#genre#": [
         "【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ",
@@ -509,13 +509,15 @@ MANUAL_LINKS = {
         "【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI",
         "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/live/iP7T4Om1T-w?si=rFcmgvWjvFntMMxR",
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
-        "【緯來戲劇台】24小時線上看,https://www.youtube.com/watch?v=8hJp3kLm9Qa",
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g",
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【TPBL】蝦皮購物 TPBL 2026-27 例行賽 G004 臺北台新戰神vs新北中信特攻,https://www.youtube.com/watch?v=KebxihTIVCo",
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G38 新北白vs高雄市 新北市三重棒球場,https://www.youtube.com/watch?v=aTrJEkR3s0Y",
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G39 新北藍vs新竹市 新北市新莊棒球場,https://www.youtube.com/watch?v=SG9nul9PQGQ",
+        "【智林體育台】116年度中華桌球排名賽 第一球檯 女子組第一次賽準決賽 陳忞昕vs陳佳宜,https://www.youtube.com/watch?v=t2n4DEf2PSo",
+        "【緯來體育台】NBA Podcast 亞特蘭大老鷹vs丹佛金塊,https://www.youtube.com/watch?v=mGgG1tMbA74",
     ]
 }
 
