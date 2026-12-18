@@ -14,8 +14,8 @@
 【華視新聞】#LIVE: CTS News,https://www.youtube.com/watch?v=wM0g8EoUZ_E
 【民視新聞網】民視新聞小時新聞台湾,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞網】公視新聞小時線上台湾最新時間配信中,https://www.youtube.com/watch?v=hg4nYb3jE9A
-【大愛電視】大愛一臺全球現正播映大愛早安新聞,https://www.youtube.com/watch?v=pM-1ytfQhos
-【大愛電視】大愛二臺全球現正播映證嚴上人說故事,https://www.youtube.com/watch?v=QDxRJP-wfeI
+【大愛電視】大愛一臺全球現正播映名人書房,https://www.youtube.com/watch?v=pM-1ytfQhos
+【大愛電視】大愛二臺全球現正播映好戲成雙白袍的約定,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】線上看小時新聞台湾時間放送,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】頻道小時台湾時間放送,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】頻道小時線上台湾時間放送,https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -266,7 +266,6 @@
 【日テレNEWS】企画者現役隊員逆死亡隊員手錠暴行受日,https://www.youtube.com/watch?v=NuE8kMZ0WbA
 【日テレNEWS】安保関連文書高市首相国際秩序重大挑戦政治日,https://www.youtube.com/watch?v=vuOsQiheCuM
 【日テレNEWS】氏資料追加公開法案成立氏拒否権圧倒的多数覆米議会国際日,https://www.youtube.com/watch?v=w0C39bIi2eY
-【日テレNEWS】北海道三陸沖後発地震注意情報発表防災庁気象庁合同記者会見気象日,https://www.youtube.com/watch?v=MIE0mPbOpiA
 【日テレNEWS】羽田空港日,https://www.youtube.com/watch?v=2PIdi3Xa7TY
 【日テレNEWS】最新配信中日,https://www.youtube.com/watch?v=t9kwjZBLI-A
 【メ〜テレニュース】Most Recent New,https://www.youtube.com/watch?v=-C6FE2m7kX8
@@ -281,6 +280,7 @@
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=2f9NOSw-FqM
+【YTN】정상회담 시작부터 작정한 트,https://www.youtube.com/watch?v=qjGjRuoYwLw
 【YTN】날씨 갑자기 혹독한 추위 ',https://www.youtube.com/watch?v=UCvI6RojwHA
 【YTN】뭔가 단단히 잘못된 캐나다…,https://www.youtube.com/watch?v=Nri5d_-JuAk
 【YTN】"이제 끝이다" 공화당마저,https://www.youtube.com/watch?v=MoeKRD1nKDw
