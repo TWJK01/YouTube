@@ -517,7 +517,6 @@ MANUAL_LINKS = {
         "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-1,https://www.youtube.com/watch?v=hc9ANxV8Stw",
         "【運動部 Taiwan Sports】第23屆全國啦啦隊錦標賽暨115學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=p5jiZV4lSUU",
         "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=HVNCS69WLL8",
-        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G45 四二勝vs四三勝 新北市新莊棒球場,https://www.youtube.com/watch?v=7O_d0rhJ7bc",
         "【SSUtv Sports】115UBA預賽 男一級 政治大學vs台鋼科大,https://www.youtube.com/watch?v=UYDLFBsXON8",
         "【運動部 Taiwan Sports】2026全國腕力錦標賽,https://www.youtube.com/watch?v=mqnLJ384C9E",
     ]
