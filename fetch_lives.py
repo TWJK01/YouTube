@@ -514,11 +514,13 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G44 台東縣vs彰化縣 新莊棒球場,https://www.youtube.com/watch?v=6KJfA7sE5zw",
         "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-1,https://www.youtube.com/watch?v=hc9ANxV8Stw",
         "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 男外一 B5 vs A6 新竹縣立體育館,https://www.youtube.com/watch?v=9qTzTTyxcS0",
-        "【智林體育台】116年度中華桌球排名賽 第一球檯 女子組準決賽 陳祈韻 vs 吳映萱,https://www.youtube.com/watch?v=od0e_sjeK84",
-        "【智林體育台】116年度中華桌球排名賽 第三球檯 女子組準決賽 簡彤娟 vs 李昱諄,https://www.youtube.com/watch?v=jKD1MlfDU6s"
+        "【智林體育台】116年度中華桌球排名賽 第一球檯 男子組第二次賽 決賽 黃培祐 vs 徐絃家,https://www.youtube.com/watch?v=bdqeL0dlWXA",
+        "【SSUtv Sports】115UBA預賽 男一級 文化大學vs國立體大,https://www.youtube.com/watch?v=qYEgo3weiok",
+        "【運動部 Taiwan Sports】第23屆全國啦啦隊錦標賽暨115學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=p5jiZV4lSUU",
+        "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=HVNCS69WLL8",
+        "【憨三直播】2026年爆米花棒球聯盟 雙循環賽A92 屏東紅尾vs列特博生技 臺南市亞太成棒副球場,https://www.youtube.com/watch?v=O79yPoAqYcc"
     ]
 }
 
