@@ -514,6 +514,9 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
+        "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G44 台東縣vs彰化縣 新莊棒球場,https://www.youtube.com/watch?v=6KJfA7sE5zw",
+        "【智林體育台】116年度中華桌球排名賽 第一球檯 男子組準決賽 黃彥誠vs張祐丞,https://www.youtube.com/watch?v=cDvjZ23NRbs",
+        "【智林體育台】116年度中華桌球排名賽 第三球檯 男子組準決賽 廖振珽vs徐絃家,https://www.youtube.com/watch?v=OkcDQAs1FhU"
     ]
 }
 
