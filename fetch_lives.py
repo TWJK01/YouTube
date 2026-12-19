@@ -481,7 +481,7 @@ MANUAL_LINKS = {
         "【Muse木棉花】蠟筆小新TV版,https://www.youtube.com/watch?v=kle4Kb3avS4",
         "【Muse木棉花】中華一番,https://www.youtube.com/watch?v=M9NCwwyUPpQ",
         "【Muse木棉花】我們這一家,https://www.youtube.com/watch?v=g4pN3pK1XvY",
-        "【Muse木棉花】熊熊勇闖異世界,https://www.youtube.com/watch?v=qgPQSlYrAyE",
+        "【Muse木棉花】鋼之鍊金術師 BROTHERHOOD,https://www.youtube.com/watch?v=BDd2Itz91kY",
         "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=R2A_UNPQz4Y",
         "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=u35HWCV5Huc",
         "【Ani-One】遊戲人生,https://www.youtube.com/watch?v=102Krakp6Q8",
@@ -514,7 +514,6 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高級中等學校籃球甲級聯賽 男生組預賽 光復高中vs南湖高中 新竹縣立體育館,https://www.youtube.com/watch?v=SpXlo3dpkBg",
     ]
 }
 
