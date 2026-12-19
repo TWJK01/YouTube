@@ -14,8 +14,8 @@
 【華視新聞】#LIVE: CTS News,https://www.youtube.com/watch?v=wM0g8EoUZ_E
 【民視新聞網】民視新聞小時新聞台湾,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞網】公視新聞小時線上台湾最新時間配信中,https://www.youtube.com/watch?v=hg4nYb3jE9A
-【大愛電視】大愛一臺全球現正播映名人書房,https://www.youtube.com/watch?v=pM-1ytfQhos
-【大愛電視】大愛二臺全球現正播映人間菩提,https://www.youtube.com/watch?v=QDxRJP-wfeI
+【大愛電視】大愛一臺全球現正播映法華經序中文版,https://www.youtube.com/watch?v=pM-1ytfQhos
+【大愛電視】大愛二臺全球現正播映國民漢字須知,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】線上看小時新聞台湾時間放送,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】頻道小時台湾時間放送,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】頻道小時線上台湾時間放送,https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -251,7 +251,7 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
-【ANNnewsCH】深夜最新情報厳選届朝,https://www.youtube.com/watch?v=htvnlpTamEQ
+【ANNnewsCH】朝最新情報厳選届朝,https://www.youtube.com/watch?v=YC_y073Y1zo
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=XdLjNjERFLQ
 【ANNnewsCH】北海道今季一番積雪関東雪都心降雪予想北日本暴風倒木運休朝,https://www.youtube.com/watch?v=WOs9mvUbhac
 【ANNnewsCH】報告回事態情報使用痕朝,https://www.youtube.com/watch?v=n7E-YYxJt24
@@ -259,11 +259,11 @@
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】渋谷交差点朝,https://www.youtube.com/watch?v=5B4LmH4JbnY
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=f1Xfy-JNhdE
 【日テレNEWS】駐留費用更負担韓国米軍撤退米韓首脳会談氏警告国際日,https://www.youtube.com/watch?v=eXZRKoaTjoI
 【日テレNEWS】逮捕現役自衛官人過去阿部容疑者主催訓練参加訓練内容程度理解日,https://www.youtube.com/watch?v=lMUtbfdzGf4
 【日テレNEWS】週間程度巨大地震注意避難準備防寒対策備地震日,https://www.youtube.com/watch?v=Ca77CQ3TKjw
 【日テレNEWS】高市首相小泉防衛相速検証課題解決陸自隊員死亡政治日,https://www.youtube.com/watch?v=6ewcBFJz_9A
-【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=Hk_HKLanPvU
 【日テレNEWS】羽田空港日,https://www.youtube.com/watch?v=2PIdi3Xa7TY
 【日テレNEWS】最新配信中日,https://www.youtube.com/watch?v=t9kwjZBLI-A
 【メ〜テレニュース】Most Recent New,https://www.youtube.com/watch?v=-C6FE2m7kX8
@@ -271,7 +271,7 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
-【TBS NEWS DIG Powered by JNN】最新月日,https://www.youtube.com/watch?v=B697HONqGNg
+【TBS NEWS DIG Powered by JNN】朝最新情報月日,https://www.youtube.com/watch?v=mkiF0VyVpkg
 【TBS NEWS DIG Powered by JNN】容疑者過去訓練動画高市総理全容解明重要昼夜問暴行至所痕小泉大臣回報告,https://www.youtube.com/watch?v=BoiDwJkL3zs
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
@@ -279,7 +279,6 @@
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=2f9NOSw-FqM
 【YTN】호르무즈 그토록 틀어쥐더니,https://www.youtube.com/watch?v=odk1-ehSxSc
 【YTN】거부권 행사 하루도 안 돼,https://www.youtube.com/watch?v=PLW-kFp-Akg
-【YTN】기대했던 확답은커녕 '청구서,https://www.youtube.com/watch?v=5o6qy13EbvQ
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
 【연합뉴스TV】폭설 쏟아지고 꽁꽁 언다…',https://www.youtube.com/watch?v=da9SPh6hvs0
 【연합뉴스TV】"원인 불명 폐렴이 메르스로,https://www.youtube.com/watch?v=nsb9gCPqRb0
