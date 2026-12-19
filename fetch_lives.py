@@ -514,11 +514,13 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-1,https://www.youtube.com/watch?v=hc9ANxV8Stw",
         "【運動部 Taiwan Sports】第23屆全國啦啦隊錦標賽暨115學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=p5jiZV4lSUU",
-        "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=HVNCS69WLL8",
-        "【SSUtv Sports】115UBA預賽 男一級 政治大學vs台鋼科大,https://www.youtube.com/watch?v=UYDLFBsXON8",
         "【運動部 Taiwan Sports】2026全國腕力錦標賽,https://www.youtube.com/watch?v=mqnLJ384C9E",
+        "【TPBL】蝦皮購物 TPBL 2026-27 例行賽 G032 福爾摩沙夢想家vs桃園台啤永豐雲豹,https://www.youtube.com/watch?v=peqDRtS5VlE",
+        "【TPVL 台灣職業排球聯盟】TPVL 26-27 例行賽 G30 台鋼天鷹vs臺中連莊,https://www.youtube.com/watch?v=eMnRlz5WNeA",
+        "【P.LEAGUE+】PLG 2026-27 例行賽 G15 桃園璞園領航猿VS臺北富邦勇士,https://www.youtube.com/watch?v=h5OOh-56iMk",
+        "【P.LEAGUE+】PLG 2026-27 G15 Taoyuan Pauian Pilots VS Taipei Fubon Braves 英文版,https://www.youtube.com/watch?v=86Sdtdim5Bg",
+        "【SSUtv Sports】115UBA預賽 男一級 臺灣藝大vs北市大學,https://www.youtube.com/watch?v=1JIPz8tT9uM",
     ]
 }
 
