@@ -517,9 +517,10 @@ MANUAL_LINKS = {
         "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-1,https://www.youtube.com/watch?v=hc9ANxV8Stw",
         "【運動部 Taiwan Sports】第23屆全國啦啦隊錦標賽暨115學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=p5jiZV4lSUU",
         "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=HVNCS69WLL8",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 男外二 A5 vs B6 新竹縣立體育館,https://www.youtube.com/watch?v=yUEecK_m1aQ",
         "【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G45 四二勝vs四三勝 新北市新莊棒球場,https://www.youtube.com/watch?v=7O_d0rhJ7bc",
-        "【SSUtv Sports】115UBA預賽 男一級 黎明學院vs高雄師大,https://www.youtube.com/watch?v=XAt7UyUOaxA"
+        "【SSUtv Sports】115UBA預賽 男一級 黎明學院vs高雄師大,https://www.youtube.com/watch?v=XAt7UyUOaxA",
+        "【智林體育台】116年度中華桌球排名賽 第一球檯 女子組第二次賽 決賽 陳祈韻 vs 李昱諄,https://www.youtube.com/watch?v=RFDHdE67KYs",
+        "【智林體育台】116年度中華桌球排名賽 第三球檯 第三次賽 第二輪 陳忞昕 vs 吳映萱,https://www.youtube.com/watch?v=0gvYgEvRJhY"
     ]
 }
 
