@@ -514,13 +514,12 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【運動部 Taiwan Sports】第23屆全國啦啦隊錦標賽暨115學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=p5jiZV4lSUU",
-        "【運動部 Taiwan Sports】2026全國腕力錦標賽,https://www.youtube.com/watch?v=mqnLJ384C9E",
         "【TPBL】蝦皮購物 TPBL 2026-27 例行賽 G032 福爾摩沙夢想家vs桃園台啤永豐雲豹,https://www.youtube.com/watch?v=peqDRtS5VlE",
         "【TPVL 台灣職業排球聯盟】TPVL 26-27 例行賽 G30 台鋼天鷹vs臺中連莊,https://www.youtube.com/watch?v=eMnRlz5WNeA",
         "【P.LEAGUE+】PLG 2026-27 例行賽 G15 桃園璞園領航猿VS臺北富邦勇士,https://www.youtube.com/watch?v=h5OOh-56iMk",
         "【P.LEAGUE+】PLG 2026-27 G15 Taoyuan Pauian Pilots VS Taipei Fubon Braves 英文版,https://www.youtube.com/watch?v=86Sdtdim5Bg",
         "【SSUtv Sports】115UBA預賽 男一級 臺灣藝大vs北市大學,https://www.youtube.com/watch?v=1JIPz8tT9uM",
+        "【HOP Sports】企業22年甲級男女排球聯賽 例行賽G43 新北中纖vs臺北鯨華,https://www.youtube.com/watch?v=AIAS3IcKXn0",
     ]
 }
 
