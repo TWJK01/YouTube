@@ -485,6 +485,7 @@ MANUAL_LINKS = {
         "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=R2A_UNPQz4Y",
         "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=u35HWCV5Huc",
         "【Ani-One】遊戲人生,https://www.youtube.com/watch?v=102Krakp6Q8",
+        "【Ani-Mi動漫迷】天官賜福,https://www.youtube.com/watch?v=w8ZxSg3Io2Q",
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk"
