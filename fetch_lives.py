@@ -466,7 +466,6 @@ MANUAL_LINKS = {
 		"【滾石唱片】ROCK Radio,https://www.youtube.com/watch?v=inNs_XHIOo8",
         "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
 		"【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A",		
-		"【2000s華語金曲電台!】,https://www.youtube.com/watch?v=WPTL0FfSvgM",
 		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8"
     ],
     "少兒,#genre#": [
@@ -515,6 +514,10 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
+    ],
+    "風景,#genre#": [
+        "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
+        "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
     ]
 }
 
