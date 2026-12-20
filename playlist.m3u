@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-20 21:12:28
+# Last Update: 2026-12-20 22:12:42
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -92,6 +92,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6d5GxRWie5c/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台
+https://www.youtube.com/watch?v=6d5GxRWie5c
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/n8KgNwOdciM/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -534,6 +536,8 @@ https://www.youtube.com/watch?v=bRMSCzxBLlo
 https://www.youtube.com/watch?v=4hRxAeTZaEM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UEMMiEiHVSw/maxresdefault.jpg" group-title="國際",【연합뉴스TV】65년 만에 깨진 미국 의회
+https://www.youtube.com/watch?v=UEMMiEiHVSw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NK8neNBDcls/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 "골프보단 비즈니스"
 https://www.youtube.com/watch?v=NK8neNBDcls
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/emj5Co-yv3o/maxresdefault.jpg" group-title="國際",【연합뉴스TV】조희대 '반격의 칼' 뽑았
@@ -542,10 +546,10 @@ https://www.youtube.com/watch?v=emj5Co-yv3o
 https://www.youtube.com/watch?v=rpJX2TNB36k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YJIVSoUBfa4/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
+https://www.youtube.com/watch?v=YJIVSoUBfa4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ad5iwIpYGBI/maxresdefault.jpg" group-title="國際",【JTBC News】방위비 1.5조 내는데 "한
 https://www.youtube.com/watch?v=Ad5iwIpYGBI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0LR15U5Vejg/maxresdefault.jpg" group-title="國際",【JTBC News】'조희대 탄핵심판' 막 오른
-https://www.youtube.com/watch?v=0LR15U5Vejg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
