@@ -439,7 +439,7 @@ CATEGORIES = {
 # 若某些頻道在美國伺服器 100% 報 404，請在此手動填入連結保底
 MANUAL_LINKS = {
     "跨年特別活動,#genre#": [
-        "【東森新聞】2027閃耀新北1314跨河煙火(1900),https://www.youtube.com/watch?v=_53KgdY6F50",
+        "【東森新聞】2027閃耀新北1314跨河煙火(1900),https://www.youtube.com/watch?v=TpoWVegk_-Q",
         "【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000),https://www.youtube.com/watch?v=nKZtpu-kq9U"
     ],
     "台灣,#genre#": [
