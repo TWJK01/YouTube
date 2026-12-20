@@ -439,9 +439,7 @@ CATEGORIES = {
 MANUAL_LINKS = {
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
-        "【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8",
-        "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
-        "【台視台語台】楊麗花歌仔戲,https://www.youtube.com/watch?v=HEYnMz9zGhY"
+        "【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8"
     ],
     "綜藝,#genre#": [
         "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4",
@@ -491,6 +489,8 @@ MANUAL_LINKS = {
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk"
     ],
     "影劇,#genre#": [
+        "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
+        "【台視台語台】楊麗花歌仔戲,https://www.youtube.com/watch?v=HEYnMz9zGhY",
         "【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE",
         "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY",
         "【Vidol TV】命中注定我愛你,https://www.youtube.com/watch?v=LbA6ncKcUX0",
