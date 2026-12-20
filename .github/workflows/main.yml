@@ -37,7 +37,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add live_list.txt
+          git add live_list.txt playlist.m3u
           
           # 檢查是否有內容變動才進行 Commit
           if [ -n "$(git status --porcelain)" ]; then
