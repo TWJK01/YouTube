@@ -801,8 +801,39 @@ def get_live_info():
     return final_output
 
 
+def write_playlist_m3u(results):
+    """把 live_list 內容轉成 playlist.m3u（原 TWJK01/YouTubetp 的功能，2026-12-20 併入本 repo，一次產出兩個檔案）"""
+    from datetime import datetime
+    update_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    m3u = f"#EXTM3U\n# Last Update: {update_time}\n"
+    current_group = "其他"
+    count = 0
+    for line in results:
+        line = line.strip()
+        if not line:
+            continue
+        if ",#genre#" in line:
+            current_group = line.split(",")[0].strip()
+            continue
+        if "," in line and "http" in line:
+            title, url = line.rsplit(",", 1)
+            title, url = title.strip(), url.strip()
+            video_id = extract_video_id_from_url(url)
+            if video_id:
+                logo = f"https://img.youtube.com/vi/{video_id}/maxresdefault.jpg"
+                m3u += f'#EXTINF:-1 tvg-logo="{logo}" group-title="{current_group}",{title}\n'
+            else:
+                m3u += f'#EXTINF:-1 group-title="{current_group}",{title}\n'
+            m3u += f"{url}\n"
+            count += 1
+    with open("playlist.m3u", "w", encoding="utf-8") as f:
+        f.write(m3u)
+    print(f"playlist.m3u 產出成功，共 {count} 個頻道。")
+
+
 if __name__ == "__main__":
     results = get_live_info()
     with open("live_list.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(results).strip() + "\n")
-    print("\n✅ 清單產出成功，請檢查 live_list.txt")
+    write_playlist_m3u(results)
+    print("\n✅ 清單產出成功，請檢查 live_list.txt 與 playlist.m3u")
