@@ -12,8 +12,8 @@
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
 【華視新聞】華視新聞地震,https://www.youtube.com/watch?v=KMMHw8rllic
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
-【民視新聞】民視新聞,https://www.youtube.com/watch?v=5VG0ixTK8Xc
-【民視新聞】民視新聞2,https://www.youtube.com/watch?v=ylYJSBUgaMA
+【民視新聞】民視晚間新聞,https://www.youtube.com/watch?v=5VG0ixTK8Xc
+【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
@@ -206,8 +206,9 @@
 【HOP Sports】年第屆全國啦啦隊錦標賽暨學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=vXt6n3Mk6as
 【P LEAGUE+】TSG Ghosthawks,https://www.youtube.com/watch?v=kKE2Ash29Kc
 【P LEAGUE+】台鋼獵鷹臺北富邦勇士,https://www.youtube.com/watch?v=PCJCH6_9usQ
-【籃海運動】週末籃球聯賽眾星雲集,https://www.youtube.com/watch?v=riBK0iYuc9A
-【籃海運動】週末籃球聯賽卓家老舖醫事機構百富勇士,https://www.youtube.com/watch?v=3qHldc_gURg
+【CBC籃球聯盟】籃球聯盟老屁孩聯盟,https://www.youtube.com/watch?v=OkfPf4GelLA
+【CBC籃球聯盟】籃球聯盟復仇者檸檬風城胖鳥幫,https://www.youtube.com/watch?v=v6IrV4jAKZg
+【籃海運動】週末籃球聯賽我愛籃球灌灌,https://www.youtube.com/watch?v=ACnZlA8dSB0
 【日本B聯盟】RYUKYU GOLDEN K,https://www.youtube.com/watch?v=6bdTloD1C-Y
 【WCW】LIVE: WCW Watch,https://www.youtube.com/watch?v=27jKyxEDr1k
 【BattleBots】🔴 LIVE Battlebo,https://www.youtube.com/watch?v=JS94ZmhYUHQ
