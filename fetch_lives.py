@@ -519,9 +519,10 @@ MANUAL_LINKS = {
         "【運動部 Taiwan Sports】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=g8ln4tp8vFw",
         "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-2,https://www.youtube.com/watch?v=kNzsHuzqjf4",
         "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=XLzpGRtzLgw",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 A4 vs 一勝 新竹縣立體育館,https://www.youtube.com/watch?v=L7JPX80O07Q",
-        "【SSUtv Sports】115UBA預賽 國立體大vs臺灣科大,https://www.youtube.com/watch?v=Ey1aGafEBuk",
-        "【HOP Sports】企業22年甲級排球聯賽 例行賽G44 臺北鳳凰vs屏東台電,https://www.youtube.com/watch?v=vuGU-Q31uzs"
+        "【HOP Sports】企業22年甲級排球聯賽 例行賽G44 臺北鳳凰vs屏東台電,https://www.youtube.com/watch?v=vuGU-Q31uzs",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 男外四 二勝 vs B4 新竹縣立體育館,https://www.youtube.com/watch?v=uMK28e80Ca4",
+        "【智林體育台】116年度中華桌球排名賽 第一球檯 男子組第三次賽,https://www.youtube.com/watch?v=bmsEP_V80aU",
+        "【智林體育台】116年度中華桌球排名賽 第三球檯 男子組第三次賽,https://www.youtube.com/watch?v=cirCAA_PzsY"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
