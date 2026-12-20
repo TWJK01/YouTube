@@ -514,6 +514,10 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
+        "【公視體育】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=8PL0uIZ4ZUc",
+        "【HOP Sports】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=I7ON00vK47Q",
+        "【運動部 Taiwan Sports】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=g8ln4tp8vFw",
+        "【MOMO SPORTS】2026臺北馬拉松直播,https://www.youtube.com/watch?v=Ataskvetqa0"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
