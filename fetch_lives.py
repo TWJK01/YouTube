@@ -514,11 +514,10 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【運動部 Taiwan Sports】2026全國腕力錦標賽,https://www.youtube.com/watch?v=NtE0Y9cZBy8",
         "【運動部 Taiwan Sports】第23屆全國啦啦隊錦標賽暨115學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=4h8IsnQiXW0",
-        "【HOP Sports】企業22年甲級排球聯賽 例行賽G45 臺北鯨華vs新北中纖,https://www.youtube.com/watch?v=hlGB07zK-U8",
-        "【SSUtv Sports】115UBA預賽 北市大學vs政治大學 男一級,https://www.youtube.com/watch?v=ZCBmIXxCgRQ",
         "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 淡水商工vs金甌女中 新竹縣立體育館,https://www.youtube.com/watch?v=xMaqEynJbHY",
+        "【TPVL 台灣職業排球聯盟】TPVL 26-27 例行賽 G32 台鋼天鷹 vs 桃園獵光雲豹,https://www.youtube.com/watch?v=eeYPBCA7eZM",
+        "【TPBL】TPBL 2026-27 例行賽 G034 臺北台新戰神 vs 桃園台啤永豐雲豹,https://www.youtube.com/watch?v=NDKn93LVgvU",
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
