@@ -125,6 +125,7 @@ CATEGORIES = {
 	    "CCTV纪录": "https://www.youtube.com/@CCTVDocumentary/streams",
 	    "大愛劇場 DaAiDrama": "https://www.youtube.com/@DaAiDrama/streams",	
         "台視時光機": "https://www.youtube.com/@TTVClassic/streams",
+        "台視台語台": "https://www.youtube.com/@TTVTaigi/streams",			
         "中視經典戲劇": "https://www.youtube.com/@ctvdrama_classic/streams",
         "中天快點看劇": "https://www.youtube.com/@CtiDrama/streams",		
         "華視戲劇頻道": "https://www.youtube.com/@cts_drama/streams",
