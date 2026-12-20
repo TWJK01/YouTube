@@ -5,7 +5,8 @@ import re
 # 1. 頻道與手動連結配置區
 # ==========================================
 CATEGORIES = {
-
+    # 跨年特別活動：預告型直播（尚未開始）放手動保底，標題括號內為開始時間如(2000)=20:00，活動結束後移除整個分類
+    "跨年特別活動,#genre#": {},
     "台灣,#genre#": {
         "台灣地震監視": "https://www.youtube.com/@台灣地震監視/streams",
         "台灣颱風論壇": "https://www.youtube.com/@twtybbs2009/streams",		
@@ -437,6 +438,10 @@ CATEGORIES = {
 
 # 若某些頻道在美國伺服器 100% 報 404，請在此手動填入連結保底
 MANUAL_LINKS = {
+    "跨年特別活動,#genre#": [
+        "【東森新聞】2027閃耀新北1314跨河煙火(1900),https://www.youtube.com/watch?v=_53KgdY6F50",
+        "【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000),https://www.youtube.com/watch?v=nKZtpu-kq9U"
+    ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
         "【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8"
