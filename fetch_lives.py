@@ -518,7 +518,9 @@ MANUAL_LINKS = {
         "【HOP Sports】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=I7ON00vK47Q",
         "【運動部 Taiwan Sports】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=g8ln4tp8vFw",
         "【MOMO SPORTS】2026臺北馬拉松直播,https://www.youtube.com/watch?v=Ataskvetqa0",
-        "【SSUtv Sports】115UBL預賽 文化大學vs嘉義大學,https://www.youtube.com/watch?v=oRFF3W3MgQs"
+        "【SSUtv Sports】115UBL預賽 文化大學vs嘉義大學,https://www.youtube.com/watch?v=oRFF3W3MgQs",
+        "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-2,https://www.youtube.com/watch?v=kNzsHuzqjf4",
+        "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=XLzpGRtzLgw"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
