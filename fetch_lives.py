@@ -534,7 +534,41 @@ LANDMARK_MAP = {
     "Fenqihu": "奮起湖", "Eryanping": "二延平", "Sanxiantai": "三仙台", "Chaikou": "綠島柴口"
 }
 
+# 固定新聞/財經台：標題直接用頻道名+直播，不串原始長標題（2026-12-20 使用者要求美化）
+FIXED_NEWS_DISPLAY = {
+    "台視新聞": "台視新聞", "中視新聞": "中視新聞", "中視新聞 HD": "中視新聞HD",
+    "華視新聞": "華視新聞", "民視新聞網": "民視新聞", "公視": "公視",
+    "公視新聞網": "公視新聞", "公視台語台": "公視台語台", "TaiwanPlus": "TaiwanPlus",
+    "大愛電視": "大愛電視", "鏡新聞": "鏡新聞", "東森新聞": "東森新聞",
+    "三立iNEWS": "三立iNEWS", "三立LIVE新聞": "三立新聞",
+    "中天新聞CtiNews": "中天新聞", "中天電視CtiTv": "中天電視", "中天亞洲台": "中天亞洲台",
+    "TVBS NEWS": "TVBS新聞", "TVBS財經": "TVBS財經", "Focus全球新聞": "Focus全球新聞",
+    "寰宇新聞": "寰宇新聞", "寰宇全視界": "寰宇全視界", "udn video": "udn新聞",
+    "CNEWS匯流新聞網": "匯流新聞", "新唐人亞太電視台": "新唐人亞太台",
+    "八大民生新聞": "八大民生新聞", "原視新聞網 TITV News": "原視新聞",
+    "飛碟聯播網": "飛碟聯播網", "三大一台": "三大一台", "中天財經頻道": "中天財經",
+    "東森財經股市": "東森財經", "寰宇財經新聞": "寰宇財經", "非凡電視": "非凡電視",
+    "非凡商業台": "非凡商業台", "運通財經台": "運通財經台",
+    "AI主播倪珍Nikki 播新聞": "AI主播倪珍", "BNE TV 新西兰中文国际频道": "BNE TV",
+    "POP Radio聯播網": "POP Radio", "鳳凰衛視PhoenixTV": "鳳凰衛視",
+    "HOY 資訊台 × 有線新聞": "HOY資訊台", "CCTV中文": "CCTV中文",
+    "八度空间华语新闻": "八度空间华语新闻", "8world": "8world新聞",
+}
+# 同頻道多條直播時保留的區別字（依優先順序取第一個命中的）
+FIXED_NEWS_QUALIFIERS = ["海外版", "亞洲版", "美洲版", "歐洲版", "一臺", "二臺", "一台", "二台",
+                         "地震", "氣象", "攝影棚", "會員", "台語", "財經", "全球"]
+
 def extract_best_title(v_title, nickname):
+    # 固定新聞台美化：【頻道名】區別字直播
+    if nickname in FIXED_NEWS_DISPLAY:
+        display = FIXED_NEWS_DISPLAY[nickname]
+        qualifier = ""
+        for q in FIXED_NEWS_QUALIFIERS:
+            if q in v_title and q not in display:
+                qualifier = q
+                break
+        return f"【{display}】{qualifier}直播"
+
     # 國會特殊處理
     if "國會頻道" in nickname:
         segments = re.split(r'[\|\-\—\–]', v_title)
@@ -663,6 +697,7 @@ def get_live_info():
     }
 
     final_output = []
+    used_titles = set()
     all_seen_video_ids = set()
     all_seen_urls = set()
     auto_live_count = 0
@@ -714,6 +749,12 @@ def get_live_info():
                         video_url = f"https://www.youtube.com/watch?v={video_id}"
                         final_title = extract_best_title(entry.get('title', ''), nickname)
                         final_title = " ".join(final_title.replace(",", "").split())
+                        if final_title in used_titles:
+                            n = 2
+                            while f"{final_title}{n}" in used_titles:
+                                n += 1
+                            final_title = f"{final_title}{n}"
+                        used_titles.add(final_title)
                         genre_list.append(f"{final_title},{video_url}")
                         all_seen_video_ids.add(video_id)
                         all_seen_urls.add(video_url)
