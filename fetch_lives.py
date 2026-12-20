@@ -574,6 +574,14 @@ def extract_best_title(v_title, nickname):
             return f"【{display}】{display}風景"
         if any(k in v_title for k in ("喪禮", "弔唁", "追思", "告別式")):
             return f"【{display}】{display}喪禮"
+        # 事件/討論型直播用標題開頭的節目標籤命名，避免跟24小時新聞台混淆
+        # 例：【問題在晶片】...寰宇新聞台 -> 【寰宇新聞】寰宇問題在晶片
+        m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', v_title.strip())
+        if m:
+            tag = m.group(1).strip().lstrip('#')
+            if not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display:
+                base = display[:-2] if display.endswith("新聞") else display
+                return f"【{display}】{base}{tag}"
         qualifier = ""
         for q in FIXED_NEWS_QUALIFIERS:
             if q in v_title and q not in display:
