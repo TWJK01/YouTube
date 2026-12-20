@@ -657,6 +657,12 @@ def is_confirmed_live(entry, verify_ydl, verified_cache):
     is_upcoming（預告）、was_live / post_live（已結束）一律排除。
     狀態不明但 is_live 為真時，逐支開啟影片頁再驗證一次。
     """
+    # 會員專屬直播排除（2026-12-20 使用者要求）：availability 或標題標示會員專屬都不收
+    if entry.get("availability") in ("subscriber_only", "premium_only", "needs_auth"):
+        return False
+    title = entry.get("title") or ""
+    if any(k in title for k in ("會員專屬", "會員限定", "Members only", "members only")):
+        return False
     live_status = entry.get("live_status")
     if live_status == "is_live":
         return True
@@ -673,7 +679,7 @@ def is_confirmed_live(entry, verify_ydl, verified_cache):
         info = verify_ydl.extract_info(
             f"https://www.youtube.com/watch?v={video_id}", download=False
         )
-        confirmed = bool(info) and info.get("live_status") == "is_live"
+        confirmed = bool(info) and info.get("live_status") == "is_live" and info.get("availability") not in ("subscriber_only", "premium_only", "needs_auth")
     except Exception:
         confirmed = False
     verified_cache[video_id] = confirmed
