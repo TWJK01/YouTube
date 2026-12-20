@@ -1,8 +1,6 @@
 台灣,#genre#
 【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8
-【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY
-【台視台語台】楊麗花歌仔戲,https://www.youtube.com/watch?v=HEYnMz9zGhY
 【台灣地震監視】台灣地震監視,https://www.youtube.com/watch?v=KyT4qSK8lJo
 【台灣颱風論壇】花蓮吉安即時天氣影像台湾花蓮県吉安駅付近,https://www.youtube.com/watch?v=fRkNAZwF4rU
 【台灣颱風論壇】台灣天氣即時監測,https://www.youtube.com/watch?v=SgRKSTXk5cc
@@ -82,6 +80,8 @@
 【真相觀察】央视名嘴访谈录走近陪伴我们那些年的央视主持人康辉杨澜欧阳夏丹朱迅尼格买提任鲁豫周涛水均益朱军敬一丹李思思,https://www.youtube.com/watch?v=QBvDBKhKYkA
 
 影劇,#genre#
+【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY
+【台視台語台】楊麗花歌仔戲,https://www.youtube.com/watch?v=HEYnMz9zGhY
 【Vidol TV】兩個爸爸,https://www.youtube.com/watch?v=awdQC4qTRdE
 【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY
 【Vidol TV】命中注定我愛你,https://www.youtube.com/watch?v=LbA6ncKcUX0
@@ -205,8 +205,6 @@
 【緯來體育台】巔峰對決週年全民公開賽王朝冠軍賽,https://www.youtube.com/watch?v=YfdQN9Ph7Uw
 【庫泊運動賽事】年全國總統盃舉重錦標賽月日下半場,https://www.youtube.com/watch?v=4I5P0sCv6Eg
 【HOP Sports】年第屆全國啦啦隊錦標賽暨學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=vXt6n3Mk6as
-【P LEAGUE+】TSG Ghosthawks,https://www.youtube.com/watch?v=kKE2Ash29Kc
-【P LEAGUE+】台鋼獵鷹臺北富邦勇士,https://www.youtube.com/watch?v=PCJCH6_9usQ
 【TPBL】蝦皮購物例行賽臺北台新戰神桃園台啤永豐雲豹,https://www.youtube.com/watch?v=BI9YQfXiv8Y
 【CBC籃球聯盟】籃球聯盟老屁孩聯盟,https://www.youtube.com/watch?v=OkfPf4GelLA
 【CBC籃球聯盟】籃球聯盟復仇者檸檬風城胖鳥幫,https://www.youtube.com/watch?v=v6IrV4jAKZg
