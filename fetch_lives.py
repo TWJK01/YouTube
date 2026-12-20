@@ -557,14 +557,14 @@ FIXED_NEWS_DISPLAY = {
 }
 # 同頻道多條直播時保留的區別字（依優先順序取第一個命中的）
 FIXED_NEWS_QUALIFIERS = ["海外版", "亞洲版", "美洲版", "歐洲版", "一臺", "二臺", "一台", "二台",
-                         "地震", "氣象", "攝影棚", "會員", "台語", "財經", "全球"]
+                         "地震", "氣象", "攝影棚", "會員", "網路獨家", "台灣台", "台語", "財經", "全球"]
 
 def extract_best_title(v_title, nickname):
     # 固定新聞台美化：【頻道名】區別字直播
     if nickname in FIXED_NEWS_DISPLAY:
         display = FIXED_NEWS_DISPLAY[nickname]
         # 臨時節目型直播按標題命名：如民視晚間新聞、東森午間新聞
-        for prog in ["晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞"]:
+        for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報"]:
             if prog in v_title:
                 base = display[:-2] if display.endswith("新聞") else display
                 return f"【{display}】{base}{prog}"
