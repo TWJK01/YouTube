@@ -563,6 +563,11 @@ def extract_best_title(v_title, nickname):
     # 固定新聞台美化：【頻道名】區別字直播
     if nickname in FIXED_NEWS_DISPLAY:
         display = FIXED_NEWS_DISPLAY[nickname]
+        # 臨時節目型直播按標題命名：如民視晚間新聞、東森午間新聞
+        for prog in ["晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞"]:
+            if prog in v_title:
+                base = display[:-2] if display.endswith("新聞") else display
+                return f"【{display}】{base}{prog}"
         qualifier = ""
         for q in FIXED_NEWS_QUALIFIERS:
             if q in v_title and q not in display:
