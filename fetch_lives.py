@@ -520,7 +520,10 @@ MANUAL_LINKS = {
         "【MOMO SPORTS】2026臺北馬拉松直播,https://www.youtube.com/watch?v=Ataskvetqa0",
         "【SSUtv Sports】115UBL預賽 文化大學vs嘉義大學,https://www.youtube.com/watch?v=oRFF3W3MgQs",
         "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-2,https://www.youtube.com/watch?v=kNzsHuzqjf4",
-        "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=XLzpGRtzLgw"
+        "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=XLzpGRtzLgw",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 A4 vs 一勝 新竹縣立體育館,https://www.youtube.com/watch?v=L7JPX80O07Q",
+        "【智林體育台】116年度中華桌球排名賽 第一球檯 女子組第三次賽,https://www.youtube.com/watch?v=spp3oTCLb4g",
+        "【SSUtv Sports】115UBA預賽 國立體大vs臺灣科大,https://www.youtube.com/watch?v=Ey1aGafEBuk"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
