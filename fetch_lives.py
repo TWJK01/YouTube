@@ -514,14 +514,11 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-2,https://www.youtube.com/watch?v=kNzsHuzqjf4",
-        "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=XLzpGRtzLgw",
-        "【SSUtv Sports】115UBL預賽 開南大學vs台鋼科大 公開一級,https://www.youtube.com/watch?v=3H4JjKYxtrI",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 永平高中vs苗栗高商 高雄鳳山體育館,https://www.youtube.com/watch?v=ag-Ew00gjyw",
         "【運動部 Taiwan Sports】2026全國腕力錦標賽,https://www.youtube.com/watch?v=NtE0Y9cZBy8",
         "【運動部 Taiwan Sports】第23屆全國啦啦隊錦標賽暨115學年度中等學校啦啦隊錦標賽,https://www.youtube.com/watch?v=4h8IsnQiXW0",
         "【HOP Sports】企業22年甲級排球聯賽 例行賽G45 臺北鯨華vs新北中纖,https://www.youtube.com/watch?v=hlGB07zK-U8",
-        "【SSUtv Sports】115UBA預賽 北市大學vs政治大學 男一級,https://www.youtube.com/watch?v=ZCBmIXxCgRQ"
+        "【SSUtv Sports】115UBA預賽 北市大學vs政治大學 男一級,https://www.youtube.com/watch?v=ZCBmIXxCgRQ",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 淡水商工vs金甌女中 新竹縣立體育館,https://www.youtube.com/watch?v=xMaqEynJbHY",
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
