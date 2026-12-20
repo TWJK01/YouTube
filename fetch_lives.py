@@ -517,13 +517,11 @@ MANUAL_LINKS = {
         "【公視體育】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=8PL0uIZ4ZUc",
         "【HOP Sports】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=I7ON00vK47Q",
         "【運動部 Taiwan Sports】115年全國自由車公路錦標賽暨國手選拔96聯賽台東站,https://www.youtube.com/watch?v=g8ln4tp8vFw",
-        "【MOMO SPORTS】2026臺北馬拉松直播,https://www.youtube.com/watch?v=Ataskvetqa0",
-        "【SSUtv Sports】115UBL預賽 文化大學vs嘉義大學,https://www.youtube.com/watch?v=oRFF3W3MgQs",
         "【HOP Sports】115年全國共融盃匹克球錦標賽 Day-2,https://www.youtube.com/watch?v=kNzsHuzqjf4",
         "【運動部 Taiwan Sports】115年全國共融盃匹克球錦標賽,https://www.youtube.com/watch?v=XLzpGRtzLgw",
         "【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 A4 vs 一勝 新竹縣立體育館,https://www.youtube.com/watch?v=L7JPX80O07Q",
-        "【智林體育台】116年度中華桌球排名賽 第一球檯 女子組第三次賽,https://www.youtube.com/watch?v=spp3oTCLb4g",
-        "【SSUtv Sports】115UBA預賽 國立體大vs臺灣科大,https://www.youtube.com/watch?v=Ey1aGafEBuk"
+        "【SSUtv Sports】115UBA預賽 國立體大vs臺灣科大,https://www.youtube.com/watch?v=Ey1aGafEBuk",
+        "【HOP Sports】企業22年甲級排球聯賽 例行賽G44 臺北鳳凰vs屏東台電,https://www.youtube.com/watch?v=vuGU-Q31uzs"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
