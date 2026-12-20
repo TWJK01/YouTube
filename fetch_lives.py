@@ -568,7 +568,7 @@ def extract_best_title(v_title, nickname):
             if q in v_title and q not in display:
                 qualifier = q
                 break
-        return f"【{display}】{qualifier}直播"
+        return f"【{display}】{display}{qualifier}"
 
     # 國會特殊處理
     if "國會頻道" in nickname:
