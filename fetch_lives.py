@@ -564,10 +564,15 @@ def extract_best_title(v_title, nickname):
     if nickname in FIXED_NEWS_DISPLAY:
         display = FIXED_NEWS_DISPLAY[nickname]
         # 臨時節目型直播按標題命名：如民視晚間新聞、東森午間新聞
-        for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報"]:
+        for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報", "私房話", "全視界", "環球大戰線"]:
             if prog in v_title:
                 base = display[:-2] if display.endswith("新聞") else display
                 return f"【{display}】{base}{prog}"
+        # 非新聞類型分開標示：風景即時、喪禮事件等不要跟新聞直播混在一起
+        if any(k in v_title for k in ("合歡山", "積雪", "雪景", "即時影像")):
+            return f"【{display}】{display}風景"
+        if any(k in v_title for k in ("喪禮", "弔唁", "追思", "告別式")):
+            return f"【{display}】{display}喪禮"
         qualifier = ""
         for q in FIXED_NEWS_QUALIFIERS:
             if q in v_title and q not in display:
