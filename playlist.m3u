@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-21 12:12:39
+# Last Update: 2026-12-21 12:26:53
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -58,9 +58,9 @@ https://www.youtube.com/watch?v=yeYC0mbSIOo
 https://www.youtube.com/watch?v=hGJkDZDchYI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FPvEdVbf_8U/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-何織羽播報最熱門新聞30分鐘
 https://www.youtube.com/watch?v=FPvEdVbf_8U
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UjMRnlg2E9E/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UjMRnlg2E9E/maxresdefault.jpg" group-title="台灣",【中天新聞】董事長開講
 https://www.youtube.com/watch?v=UjMRnlg2E9E
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lGWIFVLPqUk/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
 https://www.youtube.com/watch?v=lGWIFVLPqUk
@@ -70,8 +70,6 @@ https://www.youtube.com/watch?v=m_dhMSvUCIc
 https://www.youtube.com/watch?v=2mCSYvcfhtc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經全球
 https://www.youtube.com/watch?v=0an9taQ7OYM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QqAj92iVVAY/maxresdefault.jpg" group-title="台灣",【Focus全球新聞】Focus全球新聞
-https://www.youtube.com/watch?v=QqAj92iVVAY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/B6LIUnCum7k/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇私房話
 https://www.youtube.com/watch?v=B6LIUnCum7k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MCou0o3QlTo/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇國際大現場
@@ -592,10 +590,6 @@ https://www.youtube.com/watch?v=aZyD6EPl6KU
 https://www.youtube.com/watch?v=8lHqWkSz9EY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-TWM7PHHU3c/maxresdefault.jpg" group-title="國際",【연합뉴스TV】한파 끝이 아닌 예고편?…
 https://www.youtube.com/watch?v=-TWM7PHHU3c
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-jyFgRHxklc/maxresdefault.jpg" group-title="國際",【연합뉴스TV】불 지르고 물대포 쏘고…이스
-https://www.youtube.com/watch?v=-jyFgRHxklc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Mnw3ERbmee8/maxresdefault.jpg" group-title="國際",【연합뉴스TV】동탄에서 파주까지 드디어 한
-https://www.youtube.com/watch?v=Mnw3ERbmee8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6Eyi-_i3RZI/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"대학생이 주도하고 주인공인
 https://www.youtube.com/watch?v=6Eyi-_i3RZI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0ObxlhOqYOQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】내일부터 추위 풀린다는데 딱
@@ -614,8 +608,6 @@ https://www.youtube.com/watch?v=Lp_cbsT3XmY
 https://www.youtube.com/watch?v=sBDWJFDz4oc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1804rj-lPTY/maxresdefault.jpg" group-title="國際",【JTBC News】"계엄날 썼다던 성명서 내라
 https://www.youtube.com/watch?v=1804rj-lPTY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2zbKkyFzxUg/maxresdefault.jpg" group-title="國際",【JTBC News】친청계 '최민희 징계 확정'
-https://www.youtube.com/watch?v=2zbKkyFzxUg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
@@ -636,6 +628,8 @@ https://www.youtube.com/watch?v=HiI-7_jeKxo
 https://www.youtube.com/watch?v=EYxjP62YIlk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OPzcsLCys4M/maxresdefault.jpg" group-title="政論",【94要客訴】彩券開獎三立新聞網
+https://www.youtube.com/watch?v=OPzcsLCys4M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網

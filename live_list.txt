@@ -30,13 +30,12 @@
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天臨時新聞-何織羽播報最熱門新聞30分鐘,https://www.youtube.com/watch?v=FPvEdVbf_8U
-【中天新聞】中天新聞,https://www.youtube.com/watch?v=UjMRnlg2E9E
-【中天新聞】中天新聞2,https://www.youtube.com/watch?v=vr3XyVCR4T0
+【中天新聞】董事長開講,https://www.youtube.com/watch?v=UjMRnlg2E9E
+【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=lGWIFVLPqUk
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經全球,https://www.youtube.com/watch?v=0an9taQ7OYM
-【Focus全球新聞】Focus全球新聞,https://www.youtube.com/watch?v=QqAj92iVVAY
 【寰宇新聞】寰宇私房話,https://www.youtube.com/watch?v=B6LIUnCum7k
 【寰宇新聞】寰宇國際大現場,https://www.youtube.com/watch?v=MCou0o3QlTo
 【寰宇新聞】寰宇臨時新聞-冰箱打開了台灣急凍斷崖式降溫,https://www.youtube.com/watch?v=MtSowMUYCQc
@@ -309,8 +308,6 @@
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
 【연합뉴스TV】2384명 정족수 넘었다…,https://www.youtube.com/watch?v=8lHqWkSz9EY
 【연합뉴스TV】한파 끝이 아닌 예고편?…,https://www.youtube.com/watch?v=-TWM7PHHU3c
-【연합뉴스TV】불 지르고 물대포 쏘고…이스,https://www.youtube.com/watch?v=-jyFgRHxklc
-【연합뉴스TV】동탄에서 파주까지 드디어 한,https://www.youtube.com/watch?v=Mnw3ERbmee8
 【연합뉴스TV】"대학생이 주도하고 주인공인,https://www.youtube.com/watch?v=6Eyi-_i3RZI
 【연합뉴스TV】내일부터 추위 풀린다는데 딱,https://www.youtube.com/watch?v=0ObxlhOqYOQ
 【연합뉴스TV】'대통령 모교' 중앙대 학생,https://www.youtube.com/watch?v=bxjpPeRpVGA
@@ -320,7 +317,6 @@
 【JTBC News】숟가락 얹는 국힘·윤어게인…,https://www.youtube.com/watch?v=Lp_cbsT3XmY
 【JTBC News】사건반장 – 친구 바지 벗기,https://www.youtube.com/watch?v=sBDWJFDz4oc
 【JTBC News】"계엄날 썼다던 성명서 내라,https://www.youtube.com/watch?v=1804rj-lPTY
-【JTBC News】친청계 '최민희 징계 확정',https://www.youtube.com/watch?v=2zbKkyFzxUg
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=9Uq4FCSwYQE
@@ -333,6 +329,7 @@
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
 【民視讚夯】雙北內閣藍白合掉進國昌陷阱養大民眾黨野心藍白政治交易蔣組選戰內閣李四川借重張家藍白實現聯合治理獅子大開口,https://www.youtube.com/watch?v=EYxjP62YIlk
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
+【94要客訴】彩券開獎三立新聞網,https://www.youtube.com/watch?v=OPzcsLCys4M
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
