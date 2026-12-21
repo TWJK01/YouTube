@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-21 14:12:33
+# Last Update: 2026-12-21 14:59:19
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -50,26 +50,24 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tGB56PBKWdw/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-依大法官釋憲已判無期二警殉職
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tGB56PBKWdw/maxresdefault.jpg" group-title="台灣",【中天新聞】中天12/21即時新聞
 https://www.youtube.com/watch?v=tGB56PBKWdw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3WOYSAlDIzw/maxresdefault.jpg" group-title="台灣",【中天新聞】張老大
 https://www.youtube.com/watch?v=3WOYSAlDIzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GpjfSGz7TsE/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS十點不一樣
-https://www.youtube.com/watch?v=GpjfSGz7TsE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/W2ywkBqjjWQ/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
+https://www.youtube.com/watch?v=W2ywkBqjjWQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSON AIR
 https://www.youtube.com/watch?v=2mCSYvcfhtc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hKPmfwqQAWs/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
+https://www.youtube.com/watch?v=hKPmfwqQAWs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經全球
 https://www.youtube.com/watch?v=0an9taQ7OYM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/B6LIUnCum7k/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇私房話
-https://www.youtube.com/watch?v=B6LIUnCum7k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MCou0o3QlTo/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇國際大現場
 https://www.youtube.com/watch?v=MCou0o3QlTo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MtSowMUYCQc/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-冰箱打開了台灣急凍斷崖式降溫
-https://www.youtube.com/watch?v=MtSowMUYCQc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y8eZYHy8BDc/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇「晶」天動地
 https://www.youtube.com/watch?v=Y8eZYHy8BDc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w87VGpgd90U/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇新聞台灣台
@@ -144,7 +142,7 @@ https://www.youtube.com/watch?v=cimbpAZUjzw
 https://www.youtube.com/watch?v=5sFglcMEm7I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZwFYsUBueB0/maxresdefault.jpg" group-title="綜藝",【明星下班路】大小愛吃經典馬拉松明星下廚爆笑訪談重溫台灣綜藝黃金年代
 https://www.youtube.com/watch?v=ZwFYsUBueB0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/avW_-VgxznU/maxresdefault.jpg" group-title="綜藝",【關鍵時刻】狙殺令美祭史上最嚴晶片管制台地位無法撼動外資認錯大買億
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/avW_-VgxznU/maxresdefault.jpg" group-title="綜藝",【關鍵時刻】零下度聖誕風暴凍死伊朗雪深米停電斷氣比特幣腰斬又冷又窮
 https://www.youtube.com/watch?v=avW_-VgxznU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台北美食篇不間斷
 https://www.youtube.com/watch?v=xyCB4q1wM_o
@@ -156,8 +154,6 @@ https://www.youtube.com/watch?v=yInGNjLYFjI
 https://www.youtube.com/watch?v=HpcpD9-s2iM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FmNEEe7pSOE/maxresdefault.jpg" group-title="綜藝",【Lemon Films】Asian Foods 24/
 https://www.youtube.com/watch?v=FmNEEe7pSOE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/T4EE3gNHlco/maxresdefault.jpg" group-title="綜藝",【公共電視-我們的島】放映室公視我們的島第集播出
-https://www.youtube.com/watch?v=T4EE3gNHlco
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bO61Xk0eSD8/maxresdefault.jpg" group-title="綜藝",【灿星官方频道】ЛЮБОВЬ ВОПРЕКИ
 https://www.youtube.com/watch?v=bO61Xk0eSD8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WTojpv_4fjY/maxresdefault.jpg" group-title="綜藝",【KBS WORLD TV】Vibing with K-P
@@ -282,8 +278,6 @@ https://www.youtube.com/watch?v=OZsZJRRkr8g
 https://www.youtube.com/watch?v=OyVa5xhqOAc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1ErR9tMU9b8/maxresdefault.jpg" group-title="影劇",【GTV DRAMA English】惡作劇之吻馬拉松
 https://www.youtube.com/watch?v=1ErR9tMU9b8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wwJpxU6eA3Y/maxresdefault.jpg" group-title="影劇",【精选大剧】代号九哥大结局张嘉益谍战最狠潜伏者代号九哥一张面具骗了所有人张嘉益
-https://www.youtube.com/watch?v=wwJpxU6eA3Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0qRmNE-WWHo/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】独播高清无静音版经典古装悬疑高分神剧原汁原味的大唐神探传奇梁冠华张子健钱雁秋黄金三角重聚熟悉的配方不可复制的经典狄仁杰智破奇案新增恋爱线
 https://www.youtube.com/watch?v=0qRmNE-WWHo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uuxP8pEyKDw/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场
@@ -394,10 +388,10 @@ https://www.youtube.com/watch?v=jG9ICk-jvpk
 https://www.youtube.com/watch?v=yAB2u9Jpx7E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/x6IoOZN8nrc/maxresdefault.jpg" group-title="少兒",【神奇鸡仔】兒歌童謠卡通動畫
 https://www.youtube.com/watch?v=x6IoOZN8nrc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mN02EabWPbA/maxresdefault.jpg" group-title="少兒",【朱妮托尼 动画儿歌】彩色便便便便歌棉花糖儿歌颜色儿歌儿歌合集兒歌童謠卡通動畫朱妮托尼童話故事
+https://www.youtube.com/watch?v=mN02EabWPbA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tR6s4tM-U8w/maxresdefault.jpg" group-title="少兒",【朱妮托尼 动画儿歌】五个棉花糖儿歌童谣卡通动画朱妮托尼
 https://www.youtube.com/watch?v=tR6s4tM-U8w
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5N1HtUUTHnk/maxresdefault.jpg" group-title="少兒",【朱妮托尼 动画儿歌】我的各种小心情了解我的小情绪儿歌兒歌童謠卡通動畫朱妮托尼童話故事
-https://www.youtube.com/watch?v=5N1HtUUTHnk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2-rpZd0ovNg/maxresdefault.jpg" group-title="少兒",【嗶哩嗶哩動畫Anime Made By Bilibili】第一序列第二季即将开播快来重温之前剧情再启废土世界征途
 https://www.youtube.com/watch?v=2-rpZd0ovNg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/plafD4-z-DE/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴 LIVE 24/7! Go
@@ -566,6 +560,8 @@ https://www.youtube.com/watch?v=jvA4khaB22s
 https://www.youtube.com/watch?v=08GeXq33wMc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/T4Ynx3ZipXY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】중앙대 학생총회서 대법원장
+https://www.youtube.com/watch?v=T4Ynx3ZipXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8lHqWkSz9EY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】2384명 정족수 넘었다…
 https://www.youtube.com/watch?v=8lHqWkSz9EY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-TWM7PHHU3c/maxresdefault.jpg" group-title="國際",【연합뉴스TV】한파 끝이 아닌 예고편?…
@@ -588,8 +584,6 @@ https://www.youtube.com/watch?v=1804rj-lPTY
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
 https://www.youtube.com/watch?v=-PWMxjBgr0k
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UkRRX6q9Dhc/maxresdefault.jpg" group-title="國際",【TVB Sitcom 處境喜劇】喜劇線上看愛回家之開心速遞鄭世豪與葉碧嘉疑遇舊愛雷珍妮劉丹單立文呂慧儀滕麗名粵語中字
-https://www.youtube.com/watch?v=UkRRX6q9Dhc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9Uq4FCSwYQE/maxresdefault.jpg" group-title="國際",【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛
 https://www.youtube.com/watch?v=9Uq4FCSwYQE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-Bk_tdwVDPQ/maxresdefault.jpg" group-title="政論",【中天深喉嚨】24小時不斷電直播
@@ -600,18 +594,20 @@ https://www.youtube.com/watch?v=X0BOVVeUKDw
 https://www.youtube.com/watch?v=eEvMO8zGIeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
 https://www.youtube.com/watch?v=HiI-7_jeKxo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VBSyTtrJF9Q/maxresdefault.jpg" group-title="政論",【全球大視野】澤倫斯基取代者出現俄軍亮殺器高市早苗被消失日本軍事化野心重擊以色列內戰納坦雅胡喊推翻新政府完整版
+https://www.youtube.com/watch?v=VBSyTtrJF9Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/M5onrd3GPn4/maxresdefault.jpg" group-title="政論",【新台派上線】擦亮執政招牌綠營位新任縣市長週五上任賴清德提大原則直指國民黨藍白協調小組虛設架空他傅崐萁怒斥害死藍白合李正皓主持
 https://www.youtube.com/watch?v=M5onrd3GPn4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZRJCym6XA1w/maxresdefault.jpg" group-title="政論",【94要客訴】新縣市長就職倒數沈伯洋宣布驚喜新企劃蔣萬安全台借將布局張麗善周瑜修接新北副市長黃國昌打綠打到掉票基隆連霸議員退黨反鄭麗文吳克群演太大雙膝下跪
-https://www.youtube.com/watch?v=ZRJCym6XA1w
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WnI0hNV3CMY/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】Exclusive! Jian
+https://www.youtube.com/watch?v=WnI0hNV3CMY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動盧秀燕日拜會白營黃國昌爆藍議員放話與白合作就跑票陳亭妃轟中央協調失當拍屁股走人新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
