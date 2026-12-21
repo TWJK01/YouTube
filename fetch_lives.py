@@ -521,8 +521,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 莊敬高職vs南湖高中 新竹縣立體育館,https://www.youtube.com/watch?v=waiTn8HkI4s",
-        "【SSUtv Sports】115UBA預賽 健行科大vs北市大學 男一級,https://www.youtube.com/watch?v=ajdsS2imBa8"
+        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 北一女中vs永仁高中 新竹縣立體育館,https://www.youtube.com/watch?v=tUWPrMkU-rA"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
