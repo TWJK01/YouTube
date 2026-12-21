@@ -12,19 +12,24 @@
 【台視新聞】台視完整公開,https://www.youtube.com/watch?v=efbOe1FrNH0
 【台視新聞】台視完整公開2,https://www.youtube.com/watch?v=YSx5Ofk6xL8
 【台視新聞】台視新聞,https://www.youtube.com/watch?v=9iRAqBMakXY
-【中視新聞】中視新聞,https://www.youtube.com/watch?v=baDV1O5EBP0
+【中視新聞】中視新聞,https://www.youtube.com/watch?v=tp2fsZBm3Qo
+【中視新聞】中視新聞2,https://www.youtube.com/watch?v=baDV1O5EBP0
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
 【華視新聞】華視新聞地震,https://www.youtube.com/watch?v=KMMHw8rllic
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
-【民視新聞】民視新聞,https://www.youtube.com/watch?v=Scx-AjtI1zQ
-【民視新聞】民視新聞2,https://www.youtube.com/watch?v=ylYJSBUgaMA
+【民視新聞】民視新聞,https://www.youtube.com/watch?v=c4oUHYhG_ic
+【民視新聞】民視新聞2,https://www.youtube.com/watch?v=-4YvvLhZub0
+【民視新聞】民視新聞3,https://www.youtube.com/watch?v=Fp18Hni5RNQ
+【民視新聞】民視新聞4,https://www.youtube.com/watch?v=jwPP_xnBPBY
+【民視新聞】民視新聞5,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
-【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=2Y7PPaFvVOY
-【鏡新聞】鏡新聞2,https://www.youtube.com/watch?v=Ls607EmChlU
-【鏡新聞】賺錢鏡來講,https://www.youtube.com/watch?v=q4OxIuEY9Q8
-【鏡新聞】鏡新聞3,https://www.youtube.com/watch?v=5n0y6b0Q25o
+【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=ImqUyZuKnLg
+【鏡新聞】鏡新聞2,https://www.youtube.com/watch?v=LsOxpRfnbVQ
+【鏡新聞】鏡新聞3,https://www.youtube.com/watch?v=2Y7PPaFvVOY
+【鏡新聞】鏡新聞4,https://www.youtube.com/watch?v=Ls607EmChlU
+【鏡新聞】鏡新聞5,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】東森新聞2,https://www.youtube.com/watch?v=E0zhe2gkXBs
 【三立iNEWS】三立iNEWS財經,https://www.youtube.com/watch?v=pF507BLtbqU
@@ -33,11 +38,14 @@
 【三立新聞】三立新聞地震,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞2,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天新聞,https://www.youtube.com/watch?v=34iHb68sXzE
-【中天新聞】中天新聞2,https://www.youtube.com/watch?v=vOkxk5XAPBw
-【中天新聞】中天新聞3,https://www.youtube.com/watch?v=ntKPs0S9zj4
+【中天新聞】中天新聞,https://www.youtube.com/watch?v=hEh_Y_iYM9U
+【中天新聞】中天新聞2,https://www.youtube.com/watch?v=34iHb68sXzE
+【中天新聞】中天新聞3,https://www.youtube.com/watch?v=6-mRCuU_gRo
+【中天新聞】中天新聞4,https://www.youtube.com/watch?v=pUW955Gze-w
+【中天新聞】中天新聞5,https://www.youtube.com/watch?v=vOkxk5XAPBw
+【中天新聞】中天新聞6,https://www.youtube.com/watch?v=ntKPs0S9zj4
 【中天新聞】中天新聞風景,https://www.youtube.com/watch?v=tiFN_Dqkb8g
-【中天新聞】中天新聞4,https://www.youtube.com/watch?v=vr3XyVCR4T0
+【中天新聞】中天新聞7,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經全球,https://www.youtube.com/watch?v=hgJEVa-CsyY
@@ -48,6 +56,7 @@
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
 【寰宇新聞】寰宇新聞2,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
+【udn新聞】udn新聞,https://www.youtube.com/watch?v=j3R7gHs7914
 【匯流新聞】匯流新聞,https://www.youtube.com/watch?v=zAcl8kfekHk
 【匯流新聞】匯流新聞2,https://www.youtube.com/watch?v=qOLU5fwimGc
 【匯流新聞】匯流新聞3,https://www.youtube.com/watch?v=lUquurLMh00
@@ -64,9 +73,11 @@
 【運通財經台】運通財經台,https://www.youtube.com/watch?v=KB_unQmF_YI
 【AI主播倪珍】AI主播倪珍氣象,https://www.youtube.com/watch?v=E-o2F-45izE
 【AI主播倪珍】AI主播倪珍,https://www.youtube.com/watch?v=qXlJxKm7-ws
+【POP Radio】POP Radio,https://www.youtube.com/watch?v=LZPh37yByBI
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
+【HOY資訊台】HOY資訊台,https://www.youtube.com/watch?v=j31fej_LgOU
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -159,6 +170,10 @@
 【百纳经典独播剧场】独播高清无静音版经典古装悬疑高分神剧原汁原味的大唐神探传奇梁冠华张子健钱雁秋黄金三角重聚熟悉的配方不可复制的经典狄仁杰智破奇案新增恋爱线,https://www.youtube.com/watch?v=0qRmNE-WWHo
 【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场,https://www.youtube.com/watch?v=uuxP8pEyKDw
 【华录百納熱播劇場】马拉松品味红学致敬经典高清不卡一镜到底沉浸体验百纳热播剧场,https://www.youtube.com/watch?v=Y33Lz4xd8L8
+【CCTV电视剧】大圣归来经典再现版西游记带你感受原版魅力西游记,https://www.youtube.com/watch?v=lGH0j_YDf7w
+【CCTV电视剧】马拉松三国英雄集结权谋与忠义的较量三国演义带你领略英雄传奇,https://www.youtube.com/watch?v=xKUou8u6Fgs
+【CCTV电视剧】马拉松雍正王朝九子夺嫡皇家的权谋之术,https://www.youtube.com/watch?v=6zD5FGr3KTM
+【CCTV电视剧】马拉松康熙王朝千古一帝康熙帝的传奇一生,https://www.youtube.com/watch?v=8NU1mQNyfyA
 【中国达人秀】China's Got Tal,https://www.youtube.com/watch?v=sfoFFg4mvAg
 【GC影視】楊廣為了當皇帝裝了十幾年的好兒子就為了這一天奪宮全過程驚心動魄,https://www.youtube.com/watch?v=Ja9Fc7h90aw
 【GC影視】陳道明蔣雯麗這部劇告訴你婚姻裡最可怕的不是窮是猜忌,https://www.youtube.com/watch?v=ZEn9ISgcUKE
@@ -206,7 +221,6 @@
 【Kids Songs Giligilis】🎄 GiLiGiLis’ Ma,https://www.youtube.com/watch?v=0Nf4SnFscK8
 【Kids Songs Giligilis】🎄 GiLiGiLis’ Ma2,https://www.youtube.com/watch?v=jG9ICk-jvpk
 【超級汽車 卡通動畫】聖誕節真假警車更多警車救援卡通動畫連續播放超級汽車,https://www.youtube.com/watch?v=yAB2u9Jpx7E
-【神奇鸡仔】兒歌童謠卡通動畫,https://www.youtube.com/watch?v=6TwdCLMJwZk
 【朱妮托尼 动画儿歌】五个棉花糖儿歌童谣卡通动画朱妮托尼,https://www.youtube.com/watch?v=tR6s4tM-U8w
 【朱妮托尼 动画儿歌】我的各种小心情了解我的小情绪儿歌兒歌童謠卡通動畫朱妮托尼童話故事,https://www.youtube.com/watch?v=5N1HtUUTHnk
 【Disney Channel】🔴 LIVE 24/7! Go,https://www.youtube.com/watch?v=plafD4-z-DE
@@ -272,12 +286,14 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
+【ANNnewsCH】昼最新情報厳選届朝,https://www.youtube.com/watch?v=lBw-WNUxny4
 【ANNnewsCH】暴行様子動画撮影衛生隊員駐屯地病院搬送勧自宅朝,https://www.youtube.com/watch?v=WmbH4gqADlo
 【ANNnewsCH】平常時高大規模地震可能性全国観測震度弱以上回去年大幅増朝,https://www.youtube.com/watch?v=Y8jOkQNu67c
 【ANNnewsCH】大雪予防的通行止首都高速中央道圏央道一部始降雪予報都心警戒朝,https://www.youtube.com/watch?v=bUzdxsJJSrU
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】渋谷交差点朝,https://www.youtube.com/watch?v=5B4LmH4JbnY
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】国際日,https://www.youtube.com/watch?v=gTkdsCFR2O4
 【日テレNEWS】高市内閣支持率政権発足以降最低政治日,https://www.youtube.com/watch?v=RAD_4ne6lpY
 【日テレNEWS】関東一部積雪交通機関通常通運行関東甲信地方雪平地積雪所交通障害注意気象日,https://www.youtube.com/watch?v=aMNGGLlRXSI
 【日テレNEWS】週間程度巨大地震注意避難準備防寒対策備地震日,https://www.youtube.com/watch?v=m78QEXDqdMw
@@ -291,25 +307,26 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
-【TBS NEWS DIG Powered by JNN】朝最新情報月日,https://www.youtube.com/watch?v=GE0cu_Ap3Sc
-【TBS NEWS DIG Powered by JNN】家族心配搬送一部容疑者説明過去訓練動画昼夜問暴行小泉大臣回報告,https://www.youtube.com/watch?v=oMa1WpfIC9g
+【TBS NEWS DIG Powered by JNN】昼最新情報月日,https://www.youtube.com/watch?v=kXTVB1EHDLM
+【TBS NEWS DIG Powered by JNN】家族心配搬送一部容疑者説明過去訓練動画昼夜問暴行小泉大臣回報告,https://www.youtube.com/watch?v=PVSNE-Uly84
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2,https://www.youtube.com/watch?v=2f9NOSw-FqM
 【YTN】반격 나선 네타냐후…텔아비브,https://www.youtube.com/watch?v=pmMa3z7v1og
 【YTN】미군 심상찮은 움직임에 쿠바,https://www.youtube.com/watch?v=SLgD2sAurEw
-【YTN】대통령 "대구·세종에서도 한,https://www.youtube.com/watch?v=mtXM-RTvDxA
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
+【연합뉴스TV】국회 법사위 전체회의…'조희,https://www.youtube.com/watch?v=vHCTb-vvDhM
+【연합뉴스TV】판사들 또 집단행동 나서나…,https://www.youtube.com/watch?v=ZMUu0dfQn8g
 【연합뉴스TV】고공 시위에 도로 마비…이,https://www.youtube.com/watch?v=P8cS-8OVKFY
-【연합뉴스TV】한준호 장관 국회 행정안전위,https://www.youtube.com/watch?v=lqhJbgX7vxY
 【연합뉴스TV】"5천 명 집결·국회 행진",https://www.youtube.com/watch?v=1x4mreq5ihE
 【연합뉴스TV】한 주 시작부터 영하권 추위,https://www.youtube.com/watch?v=53-NfNA4CgA
 【연합뉴스TV】65년 만에 깨진 미국 의회,https://www.youtube.com/watch?v=UEMMiEiHVSw
-【연합뉴스TV】트럼프 "골프보단 비즈니스",https://www.youtube.com/watch?v=NK8neNBDcls
-【연합뉴스TV】앞으로 추워질 일만 남았다?,https://www.youtube.com/watch?v=rpJX2TNB36k
 【연합뉴스TV】24시간 현장을 전합니다 /,https://www.youtube.com/watch?v=6QZ_qc75ihU
-【JTBC News】한준호 장관 참석...국회,https://www.youtube.com/watch?v=Xa6XzOzgXLc
+【JTBC News】조작기소 특검 현판식 및 브,https://www.youtube.com/watch?v=QsaNRmQsQoI
+【JTBC News】서강대교 도로 표지판 위 고,https://www.youtube.com/watch?v=jHlhKhLfXwg
+【JTBC News】국회 법제사법위원회 전체회의,https://www.youtube.com/watch?v=G4zH2Y6qnKM
+【JTBC News】전국법관대표회의 임시회의 개,https://www.youtube.com/watch?v=QX6TdWl-WzY
 【JTBC News】헌재 '대법원장 탄핵' 재,https://www.youtube.com/watch?v=qmUhPSdOd_k
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
@@ -320,13 +337,17 @@
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=eEvMO8zGIeI
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
+【全球大視野】走訪江蘇塩城中國首個濱海世界自然遺產地,https://www.youtube.com/watch?v=nUoqBI-aBhk
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
+【94要客訴】藍誰扛沈富雄點名她最好不要選卻憂後面也沒人三立新聞網,https://www.youtube.com/watch?v=7yylvRSeZZA
 【94要客訴】殺兩警卻逃死引怒火潘孟安立院備詢受訪三立新聞網,https://www.youtube.com/watch?v=JYwN151Q2sk
 【94要客訴】國會第一現場立法院麥克風開放中林信吾殺兩警卻逃死徐國勇痛批判決並籲上訴司法不能孤立於民意之外,https://www.youtube.com/watch?v=KHcB7ZntRbo
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
+【大新聞大爆卦】台南殺警案二審逃死輿論炸鍋涂二姊籲正義守夜為正義默哀,https://www.youtube.com/watch?v=pqjminjPQww
 【大新聞大爆卦】普發萬農曆年前入帳潘孟安赴立院備詢總預算中天電視,https://www.youtube.com/watch?v=v4Q1ECKISec
+【中時新聞網】台南殺警案兇手逃死刑國民黨轟司法欠一個交代,https://www.youtube.com/watch?v=su75R1SNpeE
 【中天深喉嚨】台南殺警案改判引怒火劉世芳列席立院備質詢中天新聞,https://www.youtube.com/watch?v=0uwWKrJWwJQ
 【哏傳媒】小時不斷電為您呈現國民黨只剩各表不敢談一中民調團結度三黨最低國民黨怎麼贏郭正亮頻道,https://www.youtube.com/watch?v=_Q0UNGW7z2o
 【新聞龍捲風】合歡山下雪今晨急凍度週五冷空氣更強恐再創入冬低溫,https://www.youtube.com/watch?v=w4_TlC1nDZc
@@ -337,6 +358,7 @@
 【品觀點】立法院教文委員會全體委員會議審年總預算核安會預算案,https://www.youtube.com/watch?v=RX7QK969ITg
 【品觀點】立法院司法委員會全體委員會議審年總預算凍結案年總預算總統府部分,https://www.youtube.com/watch?v=g2VTLUkqBtY
 【品觀點】立法院外交委員會全體委員會議審年總預算僑委會部分,https://www.youtube.com/watch?v=0gEURknQp5A
+【觀點】川普既賣台又賣晶片,https://www.youtube.com/watch?v=7eHgRwH5nWw
 
 購物,#genre#
 【海豚多媒體】海豚綜合台線上,https://www.youtube.com/watch?v=3RRR02WOoSY
