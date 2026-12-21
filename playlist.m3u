@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-21 14:59:19
+# Last Update: 2026-12-21 15:12:30
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -50,8 +50,6 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tGB56PBKWdw/maxresdefault.jpg" group-title="台灣",【中天新聞】中天12/21即時新聞
-https://www.youtube.com/watch?v=tGB56PBKWdw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3WOYSAlDIzw/maxresdefault.jpg" group-title="台灣",【中天新聞】張老大
 https://www.youtube.com/watch?v=3WOYSAlDIzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
@@ -402,8 +400,8 @@ https://www.youtube.com/watch?v=dt6dEz1rDzo
 https://www.youtube.com/watch?v=s1Ylmj87gXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tUWPrMkU-rA/maxresdefault.jpg" group-title="體育",【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 北一女中vs永仁高中 新竹縣立體育館
 https://www.youtube.com/watch?v=tUWPrMkU-rA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/27jKyxEDr1k/maxresdefault.jpg" group-title="體育",【WCW】LIVE: WCW Watch
-https://www.youtube.com/watch?v=27jKyxEDr1k
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
+https://www.youtube.com/watch?v=34fM2oQgyd4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
 https://www.youtube.com/watch?v=JS94ZmhYUHQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8J3GmIHEdAo/maxresdefault.jpg" group-title="體育",【WWE】Best of PLEs in
@@ -502,6 +500,8 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fGL7aBukD3E/maxresdefault.jpg" group-title="國際",【ANNnewsCH】深夜最新情報厳選届朝
+https://www.youtube.com/watch?v=fGL7aBukD3E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xnpen9KKTMc/maxresdefault.jpg" group-title="國際",【ANNnewsCH】癒熱帯群夜川響昆虫声川朝
 https://www.youtube.com/watch?v=Xnpen9KKTMc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5W548Y-Odlg/maxresdefault.jpg" group-title="國際",【ANNnewsCH】訓練口外万円超支払暴行様子動画撮影朝
@@ -626,8 +626,6 @@ https://www.youtube.com/watch?v=S4iVwElf338
 https://www.youtube.com/watch?v=didkukfD9QA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xbNWkUyxQGM/maxresdefault.jpg" group-title="購物",【momo購物二台】購物二台頻道小時線上
 https://www.youtube.com/watch?v=xbNWkUyxQGM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5Qz4JxWjHs8/maxresdefault.jpg" group-title="購物",【信吉衛視】現正中
-https://www.youtube.com/watch?v=5Qz4JxWjHs8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HBTaw9FD3nM/maxresdefault.jpg" group-title="購物",【信吉衛視】頻道小時
 https://www.youtube.com/watch?v=HBTaw9FD3nM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rc8px6ti8fc/maxresdefault.jpg" group-title="購物",【ViVa TV美好家庭購物】美好購物台線上看

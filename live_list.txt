@@ -26,7 +26,6 @@
 【三立新聞】三立新聞地震,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天12/21即時新聞,https://www.youtube.com/watch?v=tGB56PBKWdw
 【中天新聞】張老大,https://www.youtube.com/watch?v=3WOYSAlDIzw
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=W2ywkBqjjWQ
@@ -210,7 +209,7 @@
 
 體育,#genre#
 【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 北一女中vs永仁高中 新竹縣立體育館,https://www.youtube.com/watch?v=tUWPrMkU-rA
-【WCW】LIVE: WCW Watch,https://www.youtube.com/watch?v=27jKyxEDr1k
+【WCW】Starrcade Watch,https://www.youtube.com/watch?v=34fM2oQgyd4
 【BattleBots】🔴 LIVE Battlebo,https://www.youtube.com/watch?v=JS94ZmhYUHQ
 【WWE】Best of PLEs in,https://www.youtube.com/watch?v=8J3GmIHEdAo
 【WWE Vault】Best of The Att,https://www.youtube.com/watch?v=e4L2JCHy45Y
@@ -264,6 +263,7 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
+【ANNnewsCH】深夜最新情報厳選届朝,https://www.youtube.com/watch?v=fGL7aBukD3E
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=Xnpen9KKTMc
 【ANNnewsCH】訓練口外万円超支払暴行様子動画撮影朝,https://www.youtube.com/watch?v=5W548Y-Odlg
 【ANNnewsCH】関東甲信今季一番積雪雪影響人転倒相次朝,https://www.youtube.com/watch?v=lMcfvANvuDg
@@ -330,7 +330,6 @@
 【桐瑛台南電視臺】「桐瑛台南電視臺」直播,https://www.youtube.com/watch?v=S4iVwElf338
 【momo購物一台】購物一台頻道小時線上,https://www.youtube.com/watch?v=didkukfD9QA
 【momo購物二台】購物二台頻道小時線上,https://www.youtube.com/watch?v=xbNWkUyxQGM
-【信吉衛視】現正中,https://www.youtube.com/watch?v=5Qz4JxWjHs8
 【信吉衛視】頻道小時,https://www.youtube.com/watch?v=HBTaw9FD3nM
 【ViVa TV美好家庭購物】美好購物台線上看,https://www.youtube.com/watch?v=rc8px6ti8fc
 【ViVa TV美好家庭購物】美好購物台線上看2,https://www.youtube.com/watch?v=MHoyggBaFW4
