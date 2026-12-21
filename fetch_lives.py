@@ -520,8 +520,6 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【TPVL 台灣職業排球聯盟】TPVL 26-27 例行賽 G32 台鋼天鷹 vs 桃園獵光雲豹,https://www.youtube.com/watch?v=eeYPBCA7eZM",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 永仁高中vs陽明高中 高雄鳳山體育館,https://www.youtube.com/watch?v=1NjWKzW_5n8",
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
