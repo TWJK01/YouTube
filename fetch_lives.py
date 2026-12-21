@@ -589,7 +589,7 @@ def extract_best_title(v_title, nickname):
                 base = display[:-2] if display.endswith("新聞") else display
                 return f"【{display}】{base}{tag}"
         # 臨時新聞事件直播（標題自帶24小時的才是新聞連播，維持本名；事件型標臨時新聞）
-        if (any(k in v_title for k in ("直播完整版", "LIVE直播", "直播中", "中天直播")) or v_title.strip().startswith(("直播／", "Live／", "LIVE／"))) and "24小時" not in v_title and "24h" not in v_title.lower():
+        if (any(k in v_title for k in ("直播完整版", "LIVE直播", "直播中", "中天直播")) or v_title.strip().lstrip("🔴🟢 ").startswith(("直播／", "Live／", "LIVE／"))) and "24小時" not in v_title and "24h" not in v_title.lower():
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)[／/]\s*", "", topic.strip())
