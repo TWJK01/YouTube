@@ -578,6 +578,12 @@ def extract_best_title(v_title, nickname):
         m2 = re.search(r"([\u4e00-\u9fa5]{1,4}鏡來講)", v_title)
         if m2:
             return f"【{display}】{m2.group(1)}"
+        # 日報/晚報/晨報型節目通則（如東森世界日報）
+        m4 = re.search(r"([\u4e00-\u9fa5]{2,6}(?:日報|晚報|晨報))", v_title)
+        if m4 and "24小時" not in v_title:
+            prog = m4.group(1)
+            base = display[:-2] if display.endswith("新聞") else display
+            return f"【{display}】{prog}" if base in prog else f"【{display}】{base}{prog}"
         # 中天朋友圈開講節目：【中天朋友圈｜董事長開講】用節目名
         m3 = re.search(r"中天朋友圈[｜|]([^】\s]+)", v_title)
         if m3:
