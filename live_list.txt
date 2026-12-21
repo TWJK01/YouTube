@@ -22,17 +22,16 @@
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】有話鏡來講,https://www.youtube.com/watch?v=3o0kQI36_5w
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
-【東森新聞】東森新聞,https://www.youtube.com/watch?v=DCOsJGbioLY
-【東森新聞】東森新聞2,https://www.youtube.com/watch?v=V1p33hqPrUk
+【東森新聞】東森世界日報,https://www.youtube.com/watch?v=DCOsJGbioLY
+【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
 【三立iNEWS】三立iNEWS財經,https://www.youtube.com/watch?v=pF507BLtbqU
+【三立新聞】三立臨時新聞-彩券開獎,https://www.youtube.com/watch?v=53D3MWV0aOE
 【三立新聞】三立新聞地震,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天臨時新聞-何織羽播報最熱門新聞30分鐘,https://www.youtube.com/watch?v=FPvEdVbf_8U
 【中天新聞】董事長開講,https://www.youtube.com/watch?v=UjMRnlg2E9E
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
-【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=lGWIFVLPqUk
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經全球,https://www.youtube.com/watch?v=0an9taQ7OYM
@@ -149,6 +148,7 @@
 【TVBS劇在一起】女兵日記開播囉不斷電時間配信,https://www.youtube.com/watch?v=OZsZJRRkr8g
 【八大劇樂部】我們不能是朋友小時馬拉松劉以豪郭雪芙孫其君夏若妍袁艾菲,https://www.youtube.com/watch?v=OyVa5xhqOAc
 【GTV DRAMA English】惡作劇之吻馬拉松,https://www.youtube.com/watch?v=1ErR9tMU9b8
+【Vidol TV】彩券開獎,https://www.youtube.com/watch?v=dZwFHAHD260
 【精选大剧】代号九哥大结局张嘉益谍战最狠潜伏者代号九哥一张面具骗了所有人张嘉益,https://www.youtube.com/watch?v=wwJpxU6eA3Y
 【精选大剧】代号九哥张嘉益谍战最狠潜伏者代号九哥一张面具骗了所有人张嘉益,https://www.youtube.com/watch?v=UMh7VkNfPXg
 【百纳经典独播剧场】独播高清无静音版经典古装悬疑高分神剧原汁原味的大唐神探传奇梁冠华张子健钱雁秋黄金三角重聚熟悉的配方不可复制的经典狄仁杰智破奇案新增恋爱线,https://www.youtube.com/watch?v=0qRmNE-WWHo
@@ -302,7 +302,6 @@
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2,https://www.youtube.com/watch?v=2f9NOSw-FqM
 【YTN】중국 마비시킨 65년 만의,https://www.youtube.com/watch?v=jvA4khaB22s
-【YTN】"좌파는 매도 우파는 이용,https://www.youtube.com/watch?v=w1vCIoo4r9Y
 【YTN】이란 이미 확보했다 '섬뜩,https://www.youtube.com/watch?v=f__mVa4gRNQ
 【YTN】한국 압박하려다 전 세계 ',https://www.youtube.com/watch?v=08GeXq33wMc
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU

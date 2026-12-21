@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-21 12:26:53
+# Last Update: 2026-12-21 12:39:32
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -42,28 +42,26 @@ https://www.youtube.com/watch?v=QDxRJP-wfeI
 https://www.youtube.com/watch?v=3o0kQI36_5w
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡新聞
 https://www.youtube.com/watch?v=5n0y6b0Q25o
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DCOsJGbioLY/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DCOsJGbioLY/maxresdefault.jpg" group-title="台灣",【東森新聞】東森世界日報
 https://www.youtube.com/watch?v=DCOsJGbioLY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
 https://www.youtube.com/watch?v=V1p33hqPrUk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】EBC東森新聞
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/53D3MWV0aOE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-彩券開獎
+https://www.youtube.com/watch?v=53D3MWV0aOE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞地震
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FPvEdVbf_8U/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-何織羽播報最熱門新聞30分鐘
-https://www.youtube.com/watch?v=FPvEdVbf_8U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UjMRnlg2E9E/maxresdefault.jpg" group-title="台灣",【中天新聞】董事長開講
 https://www.youtube.com/watch?v=UjMRnlg2E9E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lGWIFVLPqUk/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
-https://www.youtube.com/watch?v=lGWIFVLPqUk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSON AIR
@@ -288,6 +286,8 @@ https://www.youtube.com/watch?v=OZsZJRRkr8g
 https://www.youtube.com/watch?v=OyVa5xhqOAc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1ErR9tMU9b8/maxresdefault.jpg" group-title="影劇",【GTV DRAMA English】惡作劇之吻馬拉松
 https://www.youtube.com/watch?v=1ErR9tMU9b8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dZwFHAHD260/maxresdefault.jpg" group-title="影劇",【Vidol TV】彩券開獎
+https://www.youtube.com/watch?v=dZwFHAHD260
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wwJpxU6eA3Y/maxresdefault.jpg" group-title="影劇",【精选大剧】代号九哥大结局张嘉益谍战最狠潜伏者代号九哥一张面具骗了所有人张嘉益
 https://www.youtube.com/watch?v=wwJpxU6eA3Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UMh7VkNfPXg/maxresdefault.jpg" group-title="影劇",【精选大剧】代号九哥张嘉益谍战最狠潜伏者代号九哥一张面具骗了所有人张嘉益
@@ -578,8 +578,6 @@ https://www.youtube.com/watch?v=Anr15FA9OCI
 https://www.youtube.com/watch?v=2f9NOSw-FqM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jvA4khaB22s/maxresdefault.jpg" group-title="國際",【YTN】중국 마비시킨 65년 만의
 https://www.youtube.com/watch?v=jvA4khaB22s
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w1vCIoo4r9Y/maxresdefault.jpg" group-title="國際",【YTN】"좌파는 매도 우파는 이용
-https://www.youtube.com/watch?v=w1vCIoo4r9Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/f__mVa4gRNQ/maxresdefault.jpg" group-title="國際",【YTN】이란 이미 확보했다 '섬뜩
 https://www.youtube.com/watch?v=f__mVa4gRNQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/08GeXq33wMc/maxresdefault.jpg" group-title="國際",【YTN】한국 압박하려다 전 세계 '
