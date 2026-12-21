@@ -520,6 +520,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
+        "【SSUtv Sports】115UBL預賽 臺東大學vs崑山科大 公開一級,https://www.youtube.com/watch?v=jjRIfG4ISOo"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
