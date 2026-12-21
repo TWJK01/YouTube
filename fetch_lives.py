@@ -574,6 +574,10 @@ def extract_best_title(v_title, nickname):
                 if (base and base in prog) or prog in ("新庶民大頭家", "庶民大頭家", "新聞大白話", "少康戰情室", "頭條開講", "新聞龍捲風", "台灣最前線", "年代向錢看", "關鍵時刻", "57爆新聞", "一琪晚餐"):
                     return f"【{display}】{prog}"
                 return f"【{display}】{base}{prog}"
+        # 鏡新聞「XX鏡來講」通則：標題含鏡來講就用節目名，不逐個列名單
+        m2 = re.search(r"([\u4e00-\u9fa5]{1,4}鏡來講)", v_title)
+        if m2:
+            return f"【{display}】{m2.group(1)}"
         # 非新聞類型分開標示：風景即時、喪禮事件等不要跟新聞直播混在一起
         if any(k in v_title for k in ("合歡山", "積雪", "雪景", "即時影像")):
             return f"【{display}】{display}風景"
