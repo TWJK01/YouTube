@@ -567,7 +567,7 @@ def extract_best_title(v_title, nickname):
     if nickname in FIXED_NEWS_DISPLAY:
         display = FIXED_NEWS_DISPLAY[nickname]
         # 臨時節目型直播按標題命名：如民視晚間新聞、東森午間新聞
-        for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報", "私房話", "全視界", "環球大戰線", "有話鏡來講", "賺錢鏡來講", "大選鏡來講", "新庶民大頭家", "庶民大頭家", "新聞大白話", "少康戰情室", "頭條開講", "新聞龍捲風", "台灣最前線", "年代向錢看", "關鍵時刻", "57爆新聞", "一琪晚餐"]:
+        for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報", "私房話", "全視界", "環球大戰線", "有話鏡來講", "賺錢鏡來講", "大選鏡來講", "攏總鏡來講", "新庶民大頭家", "庶民大頭家", "新聞大白話", "少康戰情室", "頭條開講", "新聞龍捲風", "台灣最前線", "年代向錢看", "關鍵時刻", "57爆新聞", "一琪晚餐"]:
             if prog in v_title:
                 base = display[:-2] if display.endswith("新聞") else display
                 # 節目名已含頻道字（如有話鏡來講）就直接用節目名，避免「鏡有話鏡來講」
@@ -588,7 +588,7 @@ def extract_best_title(v_title, nickname):
                 base = display[:-2] if display.endswith("新聞") else display
                 return f"【{display}】{base}{tag}"
         # 臨時新聞事件直播（標題自帶24小時的才是新聞連播，維持本名；事件型標臨時新聞）
-        if ("直播完整版" in v_title or "LIVE直播" in v_title) and "24小時" not in v_title and "24h" not in v_title.lower():
+        if (any(k in v_title for k in ("直播完整版", "LIVE直播", "直播中", "中天直播")) or v_title.strip().startswith(("直播／", "Live／", "LIVE／"))) and "24小時" not in v_title and "24h" not in v_title.lower():
             base = display[:-2] if display.endswith("新聞") else display
             return f"【{display}】{base}臨時新聞"
         qualifier = ""
