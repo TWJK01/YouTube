@@ -440,7 +440,8 @@ CATEGORIES = {
 MANUAL_LINKS = {
     "跨年特別活動,#genre#": [
         "【東森新聞】2027閃耀新北1314跨河煙火(1900),https://www.youtube.com/watch?v=TpoWVegk_-Q",
-        "【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000),https://www.youtube.com/watch?v=nKZtpu-kq9U"
+        "【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000),https://www.youtube.com/watch?v=nKZtpu-kq9U",
+        "【東森新聞】2027大新竹跨年晚會(1900),https://www.youtube.com/watch?v=qi_4frDdrHA"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
@@ -567,7 +568,7 @@ def extract_best_title(v_title, nickname):
     if nickname in FIXED_NEWS_DISPLAY:
         display = FIXED_NEWS_DISPLAY[nickname]
         # 臨時節目型直播按標題命名：如民視晚間新聞、東森午間新聞
-        for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "午間新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報", "私房話", "全視界", "環球大戰線", "有話鏡來講", "賺錢鏡來講", "大選鏡來講", "攏總鏡來講", "新庶民大頭家", "庶民大頭家", "新聞大白話", "少康戰情室", "頭條開講", "新聞龍捲風", "台灣最前線", "年代向錢看", "關鍵時刻", "57爆新聞", "一琪晚餐"]:
+        for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "晚安新聞", "午間新聞", "午安新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報", "私房話", "全視界", "環球大戰線", "有話鏡來講", "賺錢鏡來講", "大選鏡來講", "攏總鏡來講", "新庶民大頭家", "庶民大頭家", "新聞大白話", "少康戰情室", "頭條開講", "新聞龍捲風", "台灣最前線", "年代向錢看", "關鍵時刻", "57爆新聞", "一琪晚餐"]:
             if prog in v_title:
                 base = display[:-2] if display.endswith("新聞") else display
                 # 節目名已含頻道字（如有話鏡來講）就直接用節目名，避免「鏡有話鏡來講」
@@ -590,7 +591,12 @@ def extract_best_title(v_title, nickname):
         # 臨時新聞事件直播（標題自帶24小時的才是新聞連播，維持本名；事件型標臨時新聞）
         if (any(k in v_title for k in ("直播完整版", "LIVE直播", "直播中", "中天直播")) or v_title.strip().startswith(("直播／", "Live／", "LIVE／"))) and "24小時" not in v_title and "24h" not in v_title.lower():
             base = display[:-2] if display.endswith("新聞") else display
-            return f"【{display}】{base}臨時新聞"
+            topic = re.sub(r"【[^】]*】", "", v_title)
+            topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)[／/]\s*", "", topic.strip())
+            topic = re.sub(r"^\d{4}\s*", "", topic)
+            topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
+            topic = re.sub(r"\s+", "", topic)[:14]
+            return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         qualifier = ""
         for q in FIXED_NEWS_QUALIFIERS:
             if q in v_title and q not in display:
