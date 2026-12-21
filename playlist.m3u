@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-21 10:29:58
+# Last Update: 2026-12-21 10:49:43
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -48,17 +48,13 @@ https://www.youtube.com/watch?v=QDxRJP-wfeI
 https://www.youtube.com/watch?v=u1DtX6OG2Rc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dkg0SMiUvPE/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡晚間新聞
 https://www.youtube.com/watch?v=dkg0SMiUvPE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xJjSDuKVW1Q/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞-紀念光榮歷史！蔣萬安發送「光
-https://www.youtube.com/watch?v=xJjSDuKVW1Q
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RyrCuXyWKCA/maxresdefault.jpg" group-title="台灣",【鏡新聞】攏總鏡來講
-https://www.youtube.com/watch?v=RyrCuXyWKCA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡新聞2
 https://www.youtube.com/watch?v=5n0y6b0Q25o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DCOsJGbioLY/maxresdefault.jpg" group-title="台灣",【東森新聞】東森晚安新聞
 https://www.youtube.com/watch?v=DCOsJGbioLY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
 https://www.youtube.com/watch?v=V1p33hqPrUk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】EBC東森新聞
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
@@ -434,8 +430,8 @@ https://www.youtube.com/watch?v=s1Ylmj87gXY
 https://www.youtube.com/watch?v=waiTn8HkI4s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ajdsS2imBa8/maxresdefault.jpg" group-title="體育",【SSUtv Sports】115UBA預賽 健行科大vs北市大學 男一級
 https://www.youtube.com/watch?v=ajdsS2imBa8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FabvcohBLTw/maxresdefault.jpg" group-title="體育",【庫泊運動賽事】年全國總統盃舉重錦標賽月日
-https://www.youtube.com/watch?v=FabvcohBLTw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oL3bEJEQIJg/maxresdefault.jpg" group-title="體育",【庫泊運動賽事】年全國總統盃舉重錦標賽月日下半場
+https://www.youtube.com/watch?v=oL3bEJEQIJg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/27jKyxEDr1k/maxresdefault.jpg" group-title="體育",【WCW】LIVE: WCW Watch
 https://www.youtube.com/watch?v=27jKyxEDr1k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
@@ -554,11 +550,13 @@ https://www.youtube.com/watch?v=Pmdk2kHf-l8
 https://www.youtube.com/watch?v=5B4LmH4JbnY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XsF0rj50eAM/maxresdefault.jpg" group-title="國際",【日テレNEWS】北海道三陸沖後発地震注意情報発表中週間程度巨大地震注意避難準備防寒対策備気象日
+https://www.youtube.com/watch?v=XsF0rj50eAM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E4BpWcR4tX8/maxresdefault.jpg" group-title="國際",【日テレNEWS】日本安保文書改定米国務省歓迎大統領前進国際日
 https://www.youtube.com/watch?v=E4BpWcR4tX8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/17T0lABOV3A/maxresdefault.jpg" group-title="國際",【日テレNEWS】東京都心含関東各地雪道路一時通行止運休東京朝厳冷込気象日
 https://www.youtube.com/watch?v=17T0lABOV3A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FFjnXmF0dpk/maxresdefault.jpg" group-title="國際",【日テレNEWS】私的訓練容疑者側違約金万円支払過去訓練家族話理由日
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FFjnXmF0dpk/maxresdefault.jpg" group-title="國際",【日テレNEWS】無数等小泉防衛相報告通入手私的訓練容疑者側違約金万円支払日
 https://www.youtube.com/watch?v=FFjnXmF0dpk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3lwNt6D77HA/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
 https://www.youtube.com/watch?v=3lwNt6D77HA
@@ -606,6 +604,8 @@ https://www.youtube.com/watch?v=f__mVa4gRNQ
 https://www.youtube.com/watch?v=08GeXq33wMc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y-z4fGLlTo0/maxresdefault.jpg" group-title="國際",【연합뉴스TV】2년 전 '윤석열 퇴진' 울
+https://www.youtube.com/watch?v=Y-z4fGLlTo0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ss66n2Bml9E/maxresdefault.jpg" group-title="國際",【연합뉴스TV】민주 윤리심판원 최민희 재
 https://www.youtube.com/watch?v=ss66n2Bml9E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gWdWeafvmHU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】대법 "대법원장 권한대행
@@ -618,14 +618,16 @@ https://www.youtube.com/watch?v=0ObxlhOqYOQ
 https://www.youtube.com/watch?v=bxjpPeRpVGA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Lp_cbsT3XmY/maxresdefault.jpg" group-title="國際",【JTBC News】숟가락 얹는 국힘·윤어게인…
+https://www.youtube.com/watch?v=Lp_cbsT3XmY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sBDWJFDz4oc/maxresdefault.jpg" group-title="國際",【JTBC News】사건반장 – 친구 바지 벗기
+https://www.youtube.com/watch?v=sBDWJFDz4oc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1804rj-lPTY/maxresdefault.jpg" group-title="國際",【JTBC News】"계엄날 썼다던 성명서 내라
+https://www.youtube.com/watch?v=1804rj-lPTY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2zbKkyFzxUg/maxresdefault.jpg" group-title="國際",【JTBC News】친청계 '최민희 징계 확정'
 https://www.youtube.com/watch?v=2zbKkyFzxUg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/viwUXDGxLJM/maxresdefault.jpg" group-title="國際",【JTBC News】민주당 윤리심판원 최민희
 https://www.youtube.com/watch?v=viwUXDGxLJM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xQf7Jzj5KMY/maxresdefault.jpg" group-title="國際",【JTBC News】뉴스룸 – "소추권 남용
-https://www.youtube.com/watch?v=xQf7Jzj5KMY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wyJkJHM5O7o/maxresdefault.jpg" group-title="國際",【JTBC News】헌재 "조희대 탄핵 소추권남
-https://www.youtube.com/watch?v=wyJkJHM5O7o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
@@ -662,12 +664,8 @@ https://www.youtube.com/watch?v=WhfW5x94Ug0
 https://www.youtube.com/watch?v=vMX5Wk7P8g8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OpugktEwpgw/maxresdefault.jpg" group-title="政論",【前進新台灣】晚間新聞台中轉運中心爆漏水張育萌轟盧秀燕留多少爛攤給何欣純
 https://www.youtube.com/watch?v=OpugktEwpgw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/heC5FbhVF-0/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現盧秀燕不表態藍營急了鄭麗文恐成換柱郭正亮頻道
-https://www.youtube.com/watch?v=heC5FbhVF-0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m45ROLskh-c/maxresdefault.jpg" group-title="政論",【57爆新聞】東森晚安新聞今晨剩耶誕節再急凍下波恐創入冬新低影像曝光槍手行刑式狙殺細漢達達妻在旁全程目擊殺警案掀死刑爭議潘孟安表態挺執死刑
 https://www.youtube.com/watch?v=m45ROLskh-c
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yiqxI0Cv8SI/maxresdefault.jpg" group-title="政論",【郭正亮頻道】小時不斷電為您呈現國民黨只剩各表不敢談一中民調團結度三黨最低國民黨怎麼贏
-https://www.youtube.com/watch?v=yiqxI0Cv8SI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動盧秀燕日拜會白營黃國昌爆藍議員放話與白合作就跑票陳亭妃轟中央協調失當拍屁股走人新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
