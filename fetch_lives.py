@@ -578,6 +578,10 @@ def extract_best_title(v_title, nickname):
         m2 = re.search(r"([\u4e00-\u9fa5]{1,4}鏡來講)", v_title)
         if m2:
             return f"【{display}】{m2.group(1)}"
+        # 中天朋友圈開講節目：【中天朋友圈｜董事長開講】用節目名
+        m3 = re.search(r"中天朋友圈[｜|]([^】\s]+)", v_title)
+        if m3:
+            return f"【{display}】{m3.group(1)}"
         # 非新聞類型分開標示：風景即時、喪禮事件等不要跟新聞直播混在一起
         if any(k in v_title for k in ("合歡山", "積雪", "雪景", "即時影像")):
             return f"【{display}】{display}風景"
