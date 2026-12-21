@@ -520,7 +520,6 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【SSUtv Sports】115UBL預賽 國立體大vs南華大學 公開一級,https://www.youtube.com/watch?v=0guWjByfNDc",
         "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 普門中學vs新竹高商 新竹縣立體育館,https://www.youtube.com/watch?v=nQVdNiJJ2WA",
         "【SSUtv Sports】115UBA預賽 臺灣科大vs中信學院 男一級,https://www.youtube.com/watch?v=zxmLmxroJTE"
     ],
