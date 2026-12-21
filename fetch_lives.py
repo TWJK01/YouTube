@@ -597,6 +597,9 @@ def extract_best_title(v_title, nickname):
             topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
             topic = re.sub(r"\s+", "", topic)[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
+        # 東森兩條24小時連播：一條標題以EBC開頭，標EBC東森新聞區分
+        if display == "東森新聞" and v_title.strip().lstrip("🔴🟢 ").startswith("EBC"):
+            return "【東森新聞】EBC東森新聞"
         qualifier = ""
         for q in FIXED_NEWS_QUALIFIERS:
             if q in v_title and q not in display:
