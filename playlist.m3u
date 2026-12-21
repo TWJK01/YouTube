@@ -1,9 +1,11 @@
 #EXTM3U
-# Last Update: 2026-12-21 10:12:59
+# Last Update: 2026-12-21 10:21:34
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
 https://www.youtube.com/watch?v=nKZtpu-kq9U
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qi_4frDdrHA/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027大新竹跨年晚會(1900)
+https://www.youtube.com/watch?v=qi_4frDdrHA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -30,7 +32,7 @@ https://www.youtube.com/watch?v=KMMHw8rllic
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/I_NlNbjLRn4/maxresdefault.jpg" group-title="台灣",【民視新聞】民視晚間新聞
 https://www.youtube.com/watch?v=I_NlNbjLRn4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ia7gk9JSTx0/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ia7gk9JSTx0/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-藍光榮台灣行動今晚登場蔣萬安
 https://www.youtube.com/watch?v=Ia7gk9JSTx0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞】民視新聞
 https://www.youtube.com/watch?v=ylYJSBUgaMA
@@ -42,17 +44,17 @@ https://www.youtube.com/watch?v=pM-1ytfQhos
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dkg0SMiUvPE/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡晚間新聞
 https://www.youtube.com/watch?v=dkg0SMiUvPE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xJjSDuKVW1Q/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xJjSDuKVW1Q/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞-紀念光榮歷史！蔣萬安發送「光
 https://www.youtube.com/watch?v=xJjSDuKVW1Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RyrCuXyWKCA/maxresdefault.jpg" group-title="台灣",【鏡新聞】攏總鏡來講
 https://www.youtube.com/watch?v=RyrCuXyWKCA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡新聞
 https://www.youtube.com/watch?v=5n0y6b0Q25o
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DCOsJGbioLY/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DCOsJGbioLY/maxresdefault.jpg" group-title="台灣",【東森新聞】東森晚安新聞
 https://www.youtube.com/watch?v=DCOsJGbioLY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
 https://www.youtube.com/watch?v=V1p33hqPrUk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞3
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞2
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
@@ -64,14 +66,12 @@ https://www.youtube.com/watch?v=yeYC0mbSIOo
 https://www.youtube.com/watch?v=hGJkDZDchYI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-AWTGAZrgxY/maxresdefault.jpg" group-title="台灣",【中天新聞】中天辣晚報
 https://www.youtube.com/watch?v=-AWTGAZrgxY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xg3Ki5rQjqc/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xg3Ki5rQjqc/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-光榮台灣首款明信片!蔣萬安.
 https://www.youtube.com/watch?v=Xg3Ki5rQjqc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/up29AVQyPR0/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS晚間整點新聞
 https://www.youtube.com/watch?v=up29AVQyPR0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jOBNJPH3b6w/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
-https://www.youtube.com/watch?v=jOBNJPH3b6w
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSON AIR
@@ -550,6 +550,8 @@ https://www.youtube.com/watch?v=Pmdk2kHf-l8
 https://www.youtube.com/watch?v=5B4LmH4JbnY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/17T0lABOV3A/maxresdefault.jpg" group-title="國際",【日テレNEWS】東京都心含関東各地雪道路一時通行止運休東京朝厳冷込気象日
+https://www.youtube.com/watch?v=17T0lABOV3A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1czDCCRXC-c/maxresdefault.jpg" group-title="國際",【日テレNEWS】週間程度巨大地震注意避難準備防寒対策備地震日
 https://www.youtube.com/watch?v=1czDCCRXC-c
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FFjnXmF0dpk/maxresdefault.jpg" group-title="國際",【日テレNEWS】私的訓練容疑者側違約金万円支払過去訓練家族話理由日
@@ -560,8 +562,6 @@ https://www.youtube.com/watch?v=3lwNt6D77HA
 https://www.youtube.com/watch?v=Ba78cQmSiUg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VyYMCr1KtH8/maxresdefault.jpg" group-title="國際",【日テレNEWS】防衛省荒井陸幕長臨時記者会見私的訓練死亡事件自衛官人逮捕政治日
 https://www.youtube.com/watch?v=VyYMCr1KtH8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/22PG7Ju_upg/maxresdefault.jpg" group-title="國際",【日テレNEWS】関東南部中心昼過冷雨続日広範囲雪路面凍結注意気象日
-https://www.youtube.com/watch?v=22PG7Ju_upg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_7Laaibmrzw/maxresdefault.jpg" group-title="國際",【日テレNEWS】日本安保文書改定米国務省歓迎大統領前進国際日
 https://www.youtube.com/watch?v=_7Laaibmrzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gTkdsCFR2O4/maxresdefault.jpg" group-title="國際",【日テレNEWS】国際日
@@ -622,8 +622,6 @@ https://www.youtube.com/watch?v=2zbKkyFzxUg
 https://www.youtube.com/watch?v=viwUXDGxLJM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xQf7Jzj5KMY/maxresdefault.jpg" group-title="國際",【JTBC News】뉴스룸 – "소추권 남용
 https://www.youtube.com/watch?v=xQf7Jzj5KMY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BdJiwrZY4I0/maxresdefault.jpg" group-title="國際",【JTBC News】민주당 윤리심판원 최민희2
-https://www.youtube.com/watch?v=BdJiwrZY4I0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wyJkJHM5O7o/maxresdefault.jpg" group-title="國際",【JTBC News】헌재 "조희대 탄핵 소추권남
 https://www.youtube.com/watch?v=wyJkJHM5O7o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
@@ -658,8 +656,6 @@ https://www.youtube.com/watch?v=KUv6poLq4aM
 https://www.youtube.com/watch?v=ddCsdWRfGfo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WhfW5x94Ug0/maxresdefault.jpg" group-title="政論",【國民大會】國民大會｜20261221
 https://www.youtube.com/watch?v=WhfW5x94Ug0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pyZe9bdQ0zU/maxresdefault.jpg" group-title="政論",【國民大會】台南殺警案二審死刑改無期砍刀還逃死群情激憤藍白合示範區選票未如預期嘉義市合作問題出在哪樊啓明張啓楷
-https://www.youtube.com/watch?v=pyZe9bdQ0zU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vMX5Wk7P8g8/maxresdefault.jpg" group-title="政論",【中天深喉嚨】光榮台灣首款明信片蔣萬安羅智強忠孝復興捷運站發送
 https://www.youtube.com/watch?v=vMX5Wk7P8g8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OpugktEwpgw/maxresdefault.jpg" group-title="政論",【前進新台灣】晚間新聞台中轉運中心爆漏水張育萌轟盧秀燕留多少爛攤給何欣純
@@ -670,8 +666,6 @@ https://www.youtube.com/watch?v=heC5FbhVF-0
 https://www.youtube.com/watch?v=m45ROLskh-c
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yiqxI0Cv8SI/maxresdefault.jpg" group-title="政論",【郭正亮頻道】小時不斷電為您呈現國民黨只剩各表不敢談一中民調團結度三黨最低國民黨怎麼贏
 https://www.youtube.com/watch?v=yiqxI0Cv8SI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Nwb7X0vfTKM/maxresdefault.jpg" group-title="政論",【少康戰情室】台南殺警案二審死刑改無期砍刀還逃死群情激憤藍白合示範區選票未如預期嘉義市合作問題出在哪樊啓明張啓楷
-https://www.youtube.com/watch?v=Nwb7X0vfTKM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動盧秀燕日拜會白營黃國昌爆藍議員放話與白合作就跑票陳亭妃轟中央協調失當拍屁股走人新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
