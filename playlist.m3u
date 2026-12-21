@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-21 21:12:57
+# Last Update: 2026-12-21 22:11:59
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -94,6 +94,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QH2pTILhWY8/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台
+https://www.youtube.com/watch?v=QH2pTILhWY8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/n8KgNwOdciM/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -552,6 +554,10 @@ https://www.youtube.com/watch?v=31b7ZzlN41M
 https://www.youtube.com/watch?v=jvA4khaB22s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AR6gguGC40Q/maxresdefault.jpg" group-title="國際",【연합뉴스TV】뉴욕증시 나흘째 상승…빅테크
+https://www.youtube.com/watch?v=AR6gguGC40Q
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1G12OfIZuUg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】연세대 학생총회 '대법원장
+https://www.youtube.com/watch?v=1G12OfIZuUg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/T4Ynx3ZipXY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】중앙대 학생총회서 대법원장
 https://www.youtube.com/watch?v=T4Ynx3ZipXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8lHqWkSz9EY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】2384명 정족수 넘었다…
@@ -560,12 +566,10 @@ https://www.youtube.com/watch?v=8lHqWkSz9EY
 https://www.youtube.com/watch?v=-TWM7PHHU3c
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YqbVNBouROQ/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
+https://www.youtube.com/watch?v=YqbVNBouROQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WgcbVrV3lNc/maxresdefault.jpg" group-title="國際",【JTBC News】정청래 최민희 중징계에 "
 https://www.youtube.com/watch?v=WgcbVrV3lNc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K4f52G9USfk/maxresdefault.jpg" group-title="國際",【JTBC News】이 와중에 "성장통 과표집
-https://www.youtube.com/watch?v=K4f52G9USfk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Lp_cbsT3XmY/maxresdefault.jpg" group-title="國際",【JTBC News】숟가락 얹는 국힘·윤어게인…
-https://www.youtube.com/watch?v=Lp_cbsT3XmY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1804rj-lPTY/maxresdefault.jpg" group-title="國際",【JTBC News】"계엄날 썼다던 성명서 내라
 https://www.youtube.com/watch?v=1804rj-lPTY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
@@ -608,6 +612,8 @@ https://www.youtube.com/watch?v=S4iVwElf338
 https://www.youtube.com/watch?v=didkukfD9QA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xbNWkUyxQGM/maxresdefault.jpg" group-title="購物",【momo購物二台】購物二台頻道小時線上
 https://www.youtube.com/watch?v=xbNWkUyxQGM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5Qz4JxWjHs8/maxresdefault.jpg" group-title="購物",【信吉衛視】現正中
+https://www.youtube.com/watch?v=5Qz4JxWjHs8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HBTaw9FD3nM/maxresdefault.jpg" group-title="購物",【信吉衛視】頻道小時
 https://www.youtube.com/watch?v=HBTaw9FD3nM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rc8px6ti8fc/maxresdefault.jpg" group-title="購物",【ViVa TV美好家庭購物】美好購物台線上看
