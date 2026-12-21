@@ -22,8 +22,8 @@
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
-【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=u1DtX6OG2Rc
-【鏡新聞】鏡新聞2,https://www.youtube.com/watch?v=5n0y6b0Q25o
+【鏡新聞】下班鏡來講,https://www.youtube.com/watch?v=u1DtX6OG2Rc
+【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森晚安新聞,https://www.youtube.com/watch?v=DCOsJGbioLY
 【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -32,7 +32,6 @@
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天辣晚報,https://www.youtube.com/watch?v=-AWTGAZrgxY
-【中天新聞】中天中天朋友圈｜哏傳媒,https://www.youtube.com/watch?v=2TPUzIMOZhI
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS新聞】TVBS晚間整點新聞,https://www.youtube.com/watch?v=up29AVQyPR0
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
@@ -310,6 +309,7 @@
 【YTN】이란 이미 확보했다 '섬뜩,https://www.youtube.com/watch?v=f__mVa4gRNQ
 【YTN】한국 압박하려다 전 세계 ',https://www.youtube.com/watch?v=08GeXq33wMc
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
+【연합뉴스TV】동탄에서 파주까지 드디어 한,https://www.youtube.com/watch?v=Mnw3ERbmee8
 【연합뉴스TV】검사 0명에 위헌 소송까지…,https://www.youtube.com/watch?v=qkXqKQKhdrc
 【연합뉴스TV】2년 전 '윤석열 퇴진' 울,https://www.youtube.com/watch?v=Y-z4fGLlTo0
 【연합뉴스TV】민주 윤리심판원 최민희 재,https://www.youtube.com/watch?v=ss66n2Bml9E
@@ -317,6 +317,7 @@
 【연합뉴스TV】내일부터 추위 풀린다는데 딱,https://www.youtube.com/watch?v=0ObxlhOqYOQ
 【연합뉴스TV】'대통령 모교' 중앙대 학생,https://www.youtube.com/watch?v=bxjpPeRpVGA
 【연합뉴스TV】24시간 현장을 전합니다 /,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】이 와중에 "성장통 과표집,https://www.youtube.com/watch?v=K4f52G9USfk
 【JTBC News】숟가락 얹는 국힘·윤어게인…,https://www.youtube.com/watch?v=Lp_cbsT3XmY
 【JTBC News】사건반장 – 친구 바지 벗기,https://www.youtube.com/watch?v=sBDWJFDz4oc
 【JTBC News】"계엄날 썼다던 성명서 내라,https://www.youtube.com/watch?v=1804rj-lPTY
