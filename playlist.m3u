@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-22 04:17:27
+# Last Update: 2026-12-22 04:36:11
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -38,9 +38,9 @@ https://www.youtube.com/watch?v=MYDhYodK8fI
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞】公視新聞
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視午安新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視一臺
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視午安新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視午安新聞二臺
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K3BAFOqhXIY/maxresdefault.jpg" group-title="台灣",【鏡新聞】中午鏡來講
 https://www.youtube.com/watch?v=K3BAFOqhXIY
@@ -96,9 +96,9 @@ https://www.youtube.com/watch?v=w87VGpgd90U
 https://www.youtube.com/watch?v=6IquAgfvYmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LqIMxdJiztU/maxresdefault.jpg" group-title="台灣",【寰宇全視界】寰宇全視界
 https://www.youtube.com/watch?v=LqIMxdJiztU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VeX0t6pExfc/maxresdefault.jpg" group-title="台灣",【匯流新聞】匯流新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VeX0t6pExfc/maxresdefault.jpg" group-title="台灣",【匯流新聞】中午來開匯
 https://www.youtube.com/watch?v=VeX0t6pExfc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RiTh4lOTSHA/maxresdefault.jpg" group-title="台灣",【匯流新聞】匯流新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RiTh4lOTSHA/maxresdefault.jpg" group-title="台灣",【匯流新聞】匯流臨時新聞-立法院第11屆第6會期第11
 https://www.youtube.com/watch?v=RiTh4lOTSHA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bhp_V7H5QoY/maxresdefault.jpg" group-title="台灣",【新唐人亞太台】新唐人亞太台
 https://www.youtube.com/watch?v=Bhp_V7H5QoY
@@ -132,8 +132,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/P1n4WhiJsXw/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台
-https://www.youtube.com/watch?v=P1n4WhiJsXw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dDvZt2kVWZs/maxresdefault.jpg" group-title="台灣",【八度空间华语新闻】八度空间华语新闻
+https://www.youtube.com/watch?v=dDvZt2kVWZs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/n8KgNwOdciM/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -568,6 +568,8 @@ https://www.youtube.com/watch?v=Pmdk2kHf-l8
 https://www.youtube.com/watch?v=5B4LmH4JbnY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7k5Bt6BMQ20/maxresdefault.jpg" group-title="國際",【日テレNEWS】参議院政治改革特別委員会定数削減法案審議入政治年月日午後日
+https://www.youtube.com/watch?v=7k5Bt6BMQ20
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2HbH47mwsaE/maxresdefault.jpg" group-title="國際",【日テレNEWS】小泉防衛相集団暴行結通報告野党追及釈明私的訓練陸自隊員死亡日
 https://www.youtube.com/watch?v=2HbH47mwsaE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PoTBs4Mqn5w/maxresdefault.jpg" group-title="國際",【日テレNEWS】北海道三陸沖後発地震注意情報発表中週間程度巨大地震注意避難準備防寒対策備気象日
@@ -628,14 +630,16 @@ https://www.youtube.com/watch?v=QVv-vJvq4Jg
 https://www.youtube.com/watch?v=1G12OfIZuUg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y652yL-Lrjg/maxresdefault.jpg" group-title="國際",【JTBC News】국민의힘 의원총회 "지도부
-https://www.youtube.com/watch?v=Y652yL-Lrjg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uew4ife9KtI/maxresdefault.jpg" group-title="國際",【JTBC News】국회 탄핵소추단 기자회견 /
+https://www.youtube.com/watch?v=uew4ife9KtI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZbayWs-uKyY/maxresdefault.jpg" group-title="國際",【JTBC News】김정관 "마지막까지 러트닉
 https://www.youtube.com/watch?v=ZbayWs-uKyY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dsYFtfL94mE/maxresdefault.jpg" group-title="國際",【JTBC News】숟가락 얹는 국힘·윤어게인…
 https://www.youtube.com/watch?v=dsYFtfL94mE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wWEnDn-6IsI/maxresdefault.jpg" group-title="國際",【JTBC News】전국 대학 총학생회 23일
 https://www.youtube.com/watch?v=wWEnDn-6IsI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gSmi-ayIzCE/maxresdefault.jpg" group-title="國際",【Arirang TV】REPORT TO THE P
+https://www.youtube.com/watch?v=gSmi-ayIzCE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
@@ -678,7 +682,7 @@ https://www.youtube.com/watch?v=R7gdFfvT4a4
 https://www.youtube.com/watch?v=9gNVNDTAinQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/W3amn68pUII/maxresdefault.jpg" group-title="政論",【57爆新聞】東森午安新聞耶誕冷氣團強度直逼寒流中部以北宜花最低度殺警案判無期引爆全民怒火法務部我國未廢死美眾議院通過晶片管制法川普可能否決
 https://www.youtube.com/watch?v=W3amn68pUII
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動盧秀燕日拜會白營黃國昌爆藍議員放話與白合作就跑票陳亭妃轟中央協調失當拍屁股走人新聞大白話國民大會國民開小會
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動賴清德上任後僅槍決人全台名死囚近成等待執行破年耶誕節冷空氣殺到台北探度新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-Ms9LFaXLUE/maxresdefault.jpg" group-title="政論",【品觀點】立法院第屆第會期第次會議對行政院長施政報告繼續質詢
 https://www.youtube.com/watch?v=-Ms9LFaXLUE
