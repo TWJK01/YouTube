@@ -578,10 +578,12 @@ def extract_best_title(v_title, nickname):
         for prog in ["晚間整點新聞", "晚間重點新聞", "午間整點新聞", "整點新聞", "重點新聞", "晚間新聞", "晚安新聞", "午間新聞", "午安新聞", "晨間新聞", "早安新聞", "夜間新聞", "深夜新聞", "夜線新聞", "十點不一樣", "辣晚報", "私房話", "全視界", "環球大戰線", "有話鏡來講", "賺錢鏡來講", "大選鏡來講", "攏總鏡來講", "下班鏡來講", "新庶民大頭家", "庶民大頭家", "新聞大白話", "少康戰情室", "頭條開講", "新聞龍捲風", "台灣最前線", "年代向錢看", "關鍵時刻", "57爆新聞", "一琪晚餐"]:
             if prog in v_title:
                 base = display[:-2] if display.endswith("新聞") else display
+                # 同台一臺/二臺等版別區別字要保留，否則同播同一節目會撞名編號（如大愛一臺/二臺同播午安新聞）
+                chan_qual = next((q for q in ("一臺", "二臺", "一台", "二台", "海外版") if q in v_title), "")
                 # 節目名已含頻道字（如有話鏡來講）就直接用節目名，避免「鏡有話鏡來講」
                 if (base and base in prog) or prog in ("新庶民大頭家", "庶民大頭家", "新聞大白話", "少康戰情室", "頭條開講", "新聞龍捲風", "台灣最前線", "年代向錢看", "關鍵時刻", "57爆新聞", "一琪晚餐"):
-                    return f"【{display}】{prog}"
-                return f"【{display}】{base}{prog}"
+                    return f"【{display}】{prog}{chan_qual}"
+                return f"【{display}】{base}{prog}{chan_qual}"
         # 鏡新聞「XX鏡來講」通則：標題含鏡來講就用節目名，不逐個列名單
         m2 = re.search(r"([\u4e00-\u9fa5]{1,4}鏡來講)", v_title)
         if m2:
@@ -628,6 +630,17 @@ def extract_best_title(v_title, nickname):
             topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)[／/]\s*", "", topic.strip())
             topic = re.sub(r"^\d{4}\s*", "", topic)
+            topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
+            topic = re.sub(r"\s+", "", topic)[:14]
+            return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
+        # 開匯類談話節目按節目命名（如匯流中午來開匯），不可佔新聞台本名
+        m5 = re.search(r"([\u4e00-\u9fa5]{2,6}開匯)", v_title)
+        if m5 and "24小時" not in v_title:
+            return f"【{display}】{m5.group(1)}"
+        # 立法院會議等事件直播標臨時新聞-主題，不可佔本名把其他直播擠成編號（24小時連播除外）
+        if any(k in v_title for k in ("立法院", "立院")) and "24小時" not in v_title:
+            base = display[:-2] if display.endswith("新聞") else display
+            topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
             topic = re.sub(r"\s+", "", topic)[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
