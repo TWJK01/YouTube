@@ -523,10 +523,8 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【SSUtv Sports】115UBL預賽 開南大學vs臺東大學 公開一級 UBL大專棒球聯賽,https://www.youtube.com/watch?v=3QJjJtqhzGw",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 南湖高中 vs 普門中學 新竹縣立體育館,https://www.youtube.com/watch?v=XKmnO4YZ-q0",
-        "【智林體育台】諸羅山盃少年棒球 高年級組八強戰 桃園龜山 vs 竹市西門,https://www.youtube.com/watch?v=TRdpkEVXcxY",
-        "【SSUtv Sports】115UBA預賽 台鋼科大vs健行科大 男一級 UBA大專籃球聯賽,https://www.youtube.com/watch?v=J9ZiTvAj-Mo"
+        "【SSUtv Sports】115UBA預賽 台鋼科大vs健行科大 男一級 UBA大專籃球聯賽,https://www.youtube.com/watch?v=J9ZiTvAj-Mo",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 南山高中 vs 永仁高中 新竹縣立體育館,https://www.youtube.com/watch?v=znWpfZxyqUc"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
