@@ -476,7 +476,6 @@ MANUAL_LINKS = {
     "少兒,#genre#": [
         "【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE",
         "【Muse木棉花】家庭教師,https://www.youtube.com/watch?v=IOANZL3Srmg",
-        "【Muse木棉花】無職轉生,https://www.youtube.com/watch?v=RB-xxTf9Oxw",
         "【Muse木棉花】葬送的芙莉蓮,https://www.youtube.com/watch?v=8bEMj5DOujQ",
         "【Muse木棉花】異世界流浪美食家,https://www.youtube.com/watch?v=VVbBKvZEBOI",
         "【Muse木棉花】膽大黨,https://www.youtube.com/watch?v=iph2WPcUuxg",
@@ -492,7 +491,8 @@ MANUAL_LINKS = {
         "【Ani-Mi動漫迷】天官賜福,https://www.youtube.com/watch?v=w8ZxSg3Io2Q",
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
-        "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk"
+        "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk",
+        "【Muse木棉花】詭秘之主,https://www.youtube.com/watch?v=8jI-FMhe4ko"
     ],
     "影劇,#genre#": [
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
@@ -501,7 +501,7 @@ MANUAL_LINKS = {
         "【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY",
         "【Vidol TV】命中注定我愛你,https://www.youtube.com/watch?v=LbA6ncKcUX0",
         "【八大劇樂部】微微一笑很傾城,https://www.youtube.com/watch?v=cqIqvb-E_yw",
-        "【八大劇樂部】華麗的挑戰,https://www.youtube.com/watch?v=pofUZ9aMAK4",
+        "【八大劇樂部】我們不能是朋友,https://www.youtube.com/watch?v=OyVa5xhqOAc",
         "【八大劇樂部】琅琊榜,https://www.youtube.com/watch?v=18ypxNBbMYY",
         "【八大劇樂部】知否知否應是綠肥紅瘦,https://www.youtube.com/watch?v=dgnnYeyqbRU",
         "【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ",
@@ -512,6 +512,8 @@ MANUAL_LINKS = {
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0",
         "【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw",
         "【四季線上4gTV】夜市人生,https://www.youtube.com/watch?v=CUmdyNBtuCw",
+        "【四季線上4gTV】豬哥亮豬哥秀,https://www.youtube.com/watch?v=DFqBPb7EW5g",
+        "【四季線上4gTV】親戚不計較,https://www.youtube.com/watch?v=GjXBXz5dl6E",
         "【中天快點看劇】錦繡南歌,https://www.youtube.com/live/lLJdt9I2JEA",
         "【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI",
         "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/live/iP7T4Om1T-w?si=rFcmgvWjvFntMMxR",
@@ -521,7 +523,8 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 北一女中vs永仁高中 新竹縣立體育館,https://www.youtube.com/watch?v=tUWPrMkU-rA"
+        "【智林體育台】諸羅山盃少年棒球 高年級組十六強 新北新埔紅vs桃園龍安紅,https://www.youtube.com/watch?v=1Xrlg-1W5ic",
+        "【智林體育台】諸羅山盃少年棒球 低年級組八強戰 竹市關東vs竹縣關西,https://www.youtube.com/watch?v=ZEL247U-5Uw"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
