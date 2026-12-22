@@ -15,13 +15,10 @@
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
 【華視新聞】華視新聞地震,https://www.youtube.com/watch?v=KMMHw8rllic
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
-【民視新聞】民視臨時新聞-《HAPPYㄅ’SDAY》上,https://www.youtube.com/watch?v=jXtighaE2rs
 【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
-【鏡新聞】鏡臨時新聞-沈伯洋戶外直播登場！《HAP,https://www.youtube.com/watch?v=BVzqmK1sqwo
-【鏡新聞】有話鏡來講,https://www.youtube.com/watch?v=-Ek7lYv7CyM
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -30,8 +27,10 @@
 【三立新聞】三立臨時新聞-🔴全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
+【中天新聞】中天臨時新聞-伊朗宣稱再襲美軍基地科威特警,https://www.youtube.com/watch?v=di70YKl0ISs
+【中天新聞】張老大,https://www.youtube.com/watch?v=71vVJzEp3DA
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
-【TVBS新聞】TVBS臨時新聞-混血網紅"英國"涉案未到庭！,https://www.youtube.com/watch?v=3PPfuVzK0kU
+【TVBS新聞】TVBS十點不一樣,https://www.youtube.com/watch?v=_QWDb5JiXic
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
@@ -55,7 +54,6 @@
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
-【HOY資訊台】HOY資訊台臨時新聞-#有線新聞,https://www.youtube.com/watch?v=jm4LlMHbw-Y
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -78,10 +76,10 @@
 【東森綜合台】頻道小時台湾番組時間放送,https://www.youtube.com/watch?v=cimbpAZUjzw
 【57怪奇物語】怪奇物語頻道小時線上精選合集,https://www.youtube.com/watch?v=5sFglcMEm7I
 【明星下班路】大小愛吃經典馬拉松明星下廚爆笑訪談重溫台灣綜藝黃金年代,https://www.youtube.com/watch?v=ZwFYsUBueB0
+【關鍵時刻】火速執行死刑平息民怨司法民怨海嘯民進黨府院黨罕見接連表態,https://www.youtube.com/watch?v=8uZO3OSNGBo
 【非凡大探索】台北美食篇不間斷,https://www.youtube.com/watch?v=xyCB4q1wM_o
 【非凡大探索】台中美食篇不間斷,https://www.youtube.com/watch?v=Xz5nXSzKQLI
 【非凡大探索】高雄美食篇不間斷,https://www.youtube.com/watch?v=yInGNjLYFjI
-【原視 TITV】晚點聊丨把自信穿上身走自己的伸展台原民模特兒的故事,https://www.youtube.com/watch?v=HPM9Hc6OcmA
 【Taste The World】BEST Street Foo,https://www.youtube.com/watch?v=HpcpD9-s2iM
 【Lemon Films】Asian Foods 24/,https://www.youtube.com/watch?v=FmNEEe7pSOE
 【灿星官方频道】ЛЮБОВЬ ВОПРЕКИ,https://www.youtube.com/watch?v=bO61Xk0eSD8
@@ -148,7 +146,6 @@
 【TVBS劇在一起】女兵日記開播囉不斷電時間配信,https://www.youtube.com/watch?v=OZsZJRRkr8g
 【GTV DRAMA English】惡作劇之吻馬拉松,https://www.youtube.com/watch?v=1ErR9tMU9b8
 【精选大剧】晋商风云一把算盘走三晋一腔热血赴山河晋商小伙计踏乱世半生风雨书写一代传奇,https://www.youtube.com/watch?v=ccFJco4-NNc
-【精选大剧】晋商风云一把算盘走三晋一腔热血赴山河晋商小伙计踏乱世半生风雨书写一代传奇2,https://www.youtube.com/watch?v=_B4LWG4J5wA
 【百纳经典独播剧场】独播高清无静音版经典古装悬疑高分神剧原汁原味的大唐神探传奇梁冠华张子健钱雁秋黄金三角重聚熟悉的配方不可复制的经典狄仁杰智破奇案新增恋爱线,https://www.youtube.com/watch?v=0qRmNE-WWHo
 【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场,https://www.youtube.com/watch?v=uuxP8pEyKDw
 【华录百納熱播劇場】马拉松品味红学致敬经典高清不卡一镜到底沉浸体验百纳热播剧场,https://www.youtube.com/watch?v=dajZzqYzDsc
@@ -270,19 +267,17 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
-【ANNnewsCH】世界最大発射塔朝,https://www.youtube.com/watch?v=sEsok93rUlA
-【ANNnewsCH】夜最新情報厳選届朝,https://www.youtube.com/watch?v=GWQHYeqtvQQ
 【ANNnewsCH】蔵内前議長金銭授受一切証人尋問私責任覚連発朝,https://www.youtube.com/watch?v=RfmxPZCM2nY
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=fRllLGrJ2W4
 【ANNnewsCH】報告追加確認判断至小泉大臣特別速報全身無数等朝,https://www.youtube.com/watch?v=28QWE04g2OA
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】渋谷交差点朝,https://www.youtube.com/watch?v=5B4LmH4JbnY
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=eE_UdbVl2bE
+【日テレNEWS】氏率米国子万人株式無償配布国際日,https://www.youtube.com/watch?v=MkK0KWqu4Z8
+【日テレNEWS】高市首相大統領首脳会談新安保関連文書策定支持共同声明発表政治日,https://www.youtube.com/watch?v=2oQgoYg8gg8
 【日テレNEWS】小泉大臣報告認識通想像日,https://www.youtube.com/watch?v=WiynAcYft04
 【日テレNEWS】北海道三陸沖後発地震注意情報発表中週間程度巨大地震注意避難準備防寒対策備気象日,https://www.youtube.com/watch?v=56bKCxIIV2s
-【日テレNEWS】定数削減法案参院審議入会期末迫中成立政治日,https://www.youtube.com/watch?v=etZBoo9SP7E
-【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=rUFKsxRPu3U
-【日テレNEWS】氏率米国子万人株式無償配布国際日,https://www.youtube.com/watch?v=USMBVLAWLMI
 【日テレNEWS】国際日,https://www.youtube.com/watch?v=8dqLLb8uNyk
 【日テレNEWS】羽田空港日,https://www.youtube.com/watch?v=2PIdi3Xa7TY
 【日テレNEWS】最新配信中日,https://www.youtube.com/watch?v=t9kwjZBLI-A
@@ -292,15 +287,14 @@
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
 【TBS NEWS DIG Powered by JNN】最新月日,https://www.youtube.com/watch?v=ahELTHasgQw
-【TBS NEWS DIG Powered by JNN】集団暴行結小泉大臣追及拷問想定訓練元自衛官男主導逮捕元自衛官違約金万円支払,https://www.youtube.com/watch?v=RiR1pYL4GUE
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2,https://www.youtube.com/watch?v=2f9NOSw-FqM
+【YTN】성탄절 이후 순식간에 얼어붙,https://www.youtube.com/watch?v=g6Zasac8yfw
 【YTN】"미국 어마어마한 손실 입,https://www.youtube.com/watch?v=gIw1PBhciWo
 【YTN】조희대 대법원장 탄핵소추 후,https://www.youtube.com/watch?v=892POBGj1RY
 【YTN】호남마저 심상찮게 돌아섰다.,https://www.youtube.com/watch?v=_g_yPgglvN8
-【YTN】분명 눈보다 비 가능성 높았,https://www.youtube.com/watch?v=2bnVWU9K-_g
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
 【연합뉴스TV】트럼프 시진핑에 전면전?…,https://www.youtube.com/watch?v=n-VSC5R0qEA
 【연합뉴스TV】'얼어 죽어도 코트'는 잠시,https://www.youtube.com/watch?v=Qcs7nR_OZYc
@@ -314,25 +308,26 @@
 【JTBC News】'키세스 비닐' 두르고 밤샘,https://www.youtube.com/watch?v=_5TQVEbRuvU
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
+【TVB Sitcom 處境喜劇】喜劇線上看愛回家之開心速遞劉丹堅持報仇原則化危機周嘉洛吳偉豪林淑敏許家傑粵語中字,https://www.youtube.com/watch?v=7Y0eSDpAePo
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=qy5xMgcSsLI
 
 政論,#genre#
 【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
-【台灣ON AIR】打不贏就加入今晚改沈伯洋走出攝影棚玩露營選上還在複製貼上蔣萬安類連背景海報都被指模仿沈伯洋許貴雅主持,https://www.youtube.com/watch?v=moXmqPS_kuQ
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=eEvMO8zGIeI
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
-【民視讚夯】Live直播2026.12.2,https://www.youtube.com/watch?v=ZinYYyL8Zhc
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
+【新台派上線】流量巨獸再出閘沈伯洋星期二來了今晚解鎖新場所台南殺警案二審逆轉從死刑改判無期國民黨撿槍炒作廢死李正皓主持,https://www.youtube.com/watch?v=se08_DX729o
 【新台派上線】冬至特別企劃沈伯洋第三彈外景玩遊戲互動,https://www.youtube.com/watch?v=-W7PKsB_x6Y
+【94要客訴】冬至吃湯圓沈伯洋堅持加東泉今晚是戶外露營蔣萬安喊戰鬥為市民李乾龍陪陳炳甫拜會議員張麗善饒慶鈴都傳出北漂盧喊大里不是垃圾山沙警案藍白撿槍雙標,https://www.youtube.com/watch?v=i4RvOn3QSZE
 【94要客訴】冬至特別企劃沈伯洋第三彈外景玩遊戲互動三立新聞網,https://www.youtube.com/watch?v=TH6pzX39mlQ
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
+【哏傳媒】談天說地論台灣,https://www.youtube.com/watch?v=0tILDcfHe44
 【哏傳媒】小時不斷電為您呈現完整版網友問答台南殺警案刀改判無期綠營喊上訴都在演戲郭正亮頻道,https://www.youtube.com/watch?v=sH3loIDQeG0
-【頭條開講】美晶片管制法案打壓中國全面開戰安倍晉三銅像太噁心日本罵台獨完整版,https://www.youtube.com/watch?v=alocnAMLvEk
-【少康戰情室】盧鄭會卡關藍營陷三大難題盧秀燕拜會黃國昌添藍白合籌碼,https://www.youtube.com/watch?v=OMpYB_gJJVk
 【少康戰情室】政經說政論小時互動賴清德上任後僅槍決人全台名死囚近成等待執行破年耶誕節冷空氣殺到台北探度新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
+【觀點】'26.12.22,https://www.youtube.com/watch?v=x-_UDyFEccA
 
 購物,#genre#
 【海豚多媒體】海豚綜合台線上,https://www.youtube.com/watch?v=3RRR02WOoSY
