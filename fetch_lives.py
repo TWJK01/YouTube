@@ -524,12 +524,10 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【SSUtv Sports】115UBL預賽 文化大學vs國立體大 公開一級 UBL大專棒球聯賽,https://www.youtube.com/watch?v=9sHfbXm11Gc",
-        "【getwin_sport】2026年爆米花棒球聯盟 A104 台灣電力 vs 臺南市 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=2vPYx8Rgg8Y",
-        "【SSUtv Sports】115UBA預賽 虎尾科大vs中原大學 男一級 UBA大專籃球聯賽,https://www.youtube.com/watch?v=iMi_3EwQ-6w",
-        "【智林體育台】諸羅山盃少年棒球 低年級組四強戰 熊快樂嘻嘻隊 vs 竹縣關西,https://www.youtube.com/watch?v=vP3Xyzjlf9g",
-        "【getwin_sport】2026臺北城市盃青少棒邀請賽 G50 韓國京畿道 vs 日本大阪 新生公園棒球場,https://www.youtube.com/watch?v=iK2DQ-Ve0yY",
-        "【智林體育台】諸羅山盃少年棒球 高年級組十六強 日本新潟 vs 竹縣關西,https://www.youtube.com/watch?v=UXsTjuExl_A",
-        "【煜清棒球直播】2026屏東盃曾紀恩全國青棒錦標賽 馬祖高中vs白河商工 G5 屏東縣立棒球場,https://www.youtube.com/watch?v=FZ2YCysNWwQ"
+        "【煜清棒球直播】2026屏東盃曾紀恩全國青棒錦標賽 馬祖高中vs白河商工 G5 屏東縣立棒球場,https://www.youtube.com/watch?v=FZ2YCysNWwQ",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 永平高中 vs 淡水商工 新竹縣立體育館,https://www.youtube.com/watch?v=axZMFln0KAA",
+        "【SSUtv Sports】115UBA預賽 輔仁大學vs臺灣科大 男一級 UBA大專籃球聯賽,https://www.youtube.com/watch?v=UltRMOiqRn0",
+        "【智林體育台】諸羅山盃少年棒球 高年級組十六強 臺中春安 vs 竹市西門,https://www.youtube.com/watch?v=ygnFg46aomQ"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
