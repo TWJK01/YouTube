@@ -527,7 +527,7 @@ MANUAL_LINKS = {
         "【SSUtv Sports】115UBA預賽 中信學院vs文化大學 男一級 UBA大專籃球聯賽,https://www.youtube.com/watch?v=GcrK5OF3CHE",
         "【getwin_sport】2026年爆米花棒球聯盟 A105 屏東紅尾 vs 桃園市 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=zfED3sXpgBY",
         "【SSUtv Sports】115UBL預賽 開南大學vs臺東大學 公開一級 UBL大專棒球聯賽,https://www.youtube.com/watch?v=3QJjJtqhzGw",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 新竹高商 vs 莊敬高職 新竹縣立體育館,https://www.youtube.com/watch?v=0G8lrJ-oiic"
+        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 南湖高中 vs 普門中學 新竹縣立體育館,https://www.youtube.com/watch?v=XKmnO4YZ-q0"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
