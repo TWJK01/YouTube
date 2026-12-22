@@ -524,9 +524,11 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【SSUtv Sports】115UBL預賽 文化大學vs國立體大 公開一級 UBL大專棒球聯賽,https://www.youtube.com/watch?v=9sHfbXm11Gc",
-        "【智林體育台】諸羅山盃少年棒球 低年級組八強戰 熊快樂嘻嘻隊 vs 小小馬,https://www.youtube.com/watch?v=yuiXcSGx9q4",
         "【getwin_sport】2026年爆米花棒球聯盟 A104 台灣電力 vs 臺南市 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=2vPYx8Rgg8Y",
-        "【智林體育台】諸羅山盃少年棒球 高年級組十六強 桃園龜山 vs 臺南立人,https://www.youtube.com/watch?v=B_T-UQBH01k"
+        "【智林體育台】諸羅山盃少年棒球 高年級組十六強 桃園龜山 vs 臺南立人,https://www.youtube.com/watch?v=B_T-UQBH01k",
+        "【SSUtv Sports】115UBA預賽 虎尾科大vs中原大學 男一級 UBA大專籃球聯賽,https://www.youtube.com/watch?v=iMi_3EwQ-6w",
+        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 苗栗高商vs金甌女中 新竹縣立體育館,https://www.youtube.com/watch?v=78cvx2t6eVw",
+        "【智林體育台】諸羅山盃少年棒球 低年級組四強戰 熊快樂嘻嘻隊 vs 竹縣關西,https://www.youtube.com/watch?v=vP3Xyzjlf9g"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
