@@ -638,6 +638,13 @@ def extract_best_title(v_title, nickname):
             topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
             topic = re.sub(r"\s+", "", topic)[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
+        # 原音呈現型事件直播（如美股開盤原音呈現LIVE）標臨時新聞-主題，不可佔本名把24小時連播擠成編號
+        if "原音呈現" in v_title and "24小時" not in v_title:
+            base = display[:-2] if display.endswith("新聞") else display
+            topic = re.sub(r"【[^】]*】", "", v_title)
+            topic = re.split(r"[｜|／/\s]", topic.strip())[0].strip(" ！!？?。")
+            topic = re.sub(r"\s+", "", topic)[:14]
+            return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 節目/主題型直播通則：原始標題完全沒有24小時/直播/LIVE等連播標記、也沒寫頻道名，
         # 多半是節目或主題直播（如TVBS財經股市主題句），標臨時新聞-主題，不可佔本名把24小時連播擠成編號
         if not any(k in v_title for k in ("24小時", "24 小時", "24H", "24h", "直播", "LIVE", "Live", "live", "不斷電", "線上看", "新聞台")) and display not in v_title:
