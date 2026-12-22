@@ -608,9 +608,12 @@ def extract_best_title(v_title, nickname):
         # 標籤前可能有🔴LIVE等標記，先剝掉；標題自帶24小時的是新聞連播，不套節目標籤
         stripped = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)?\s*", "", v_title.strip())
         m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', stripped)
-        if m and "24小時" not in v_title and "24h" not in v_title.lower():
+        if m:
             tag = m.group(1).strip().lstrip('#')
-            if not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display:
+            # 標題自帶24小時的是新聞連播維持本名；但看盤不中斷/不間斷是財經節目品牌，即使自帶24小時也按節目命名，避免兩條24小時撞名編號。英文24h後綴不算連播標記（事件標題常帶）
+            if "24小時" in v_title and tag not in ("看盤不中斷", "看盤不間斷"):
+                pass
+            elif not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display:
                 base = display[:-2] if display.endswith("新聞") else display
                 return f"【{display}】{base}{tag}"
         # 臨時新聞事件直播（標題自帶24小時的才是新聞連播，維持本名；事件型標臨時新聞）
