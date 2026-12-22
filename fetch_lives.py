@@ -523,10 +523,10 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】2026臺北城市盃青少棒邀請賽 G49 複1 vs 複2 新生公園棒球場,https://www.youtube.com/watch?v=B0rreRlZfrs",
         "【SSUtv Sports】115UBL預賽 文化大學vs國立體大 公開一級 UBL大專棒球聯賽,https://www.youtube.com/watch?v=9sHfbXm11Gc",
         "【智林體育台】諸羅山盃少年棒球 低年級組八強戰 熊快樂嘻嘻隊 vs 小小馬,https://www.youtube.com/watch?v=yuiXcSGx9q4",
-        "【getwin_sport】2026年爆米花棒球聯盟 A104 台灣電力 vs 臺南市 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=2vPYx8Rgg8Y"
+        "【getwin_sport】2026年爆米花棒球聯盟 A104 台灣電力 vs 臺南市 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=2vPYx8Rgg8Y",
+        "【智林體育台】諸羅山盃少年棒球 高年級組十六強 桃園龜山 vs 臺南立人,https://www.youtube.com/watch?v=B_T-UQBH01k"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
