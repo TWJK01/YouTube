@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-22 02:36:54
+# Last Update: 2026-12-22 02:55:22
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=pF507BLtbqU
 https://www.youtube.com/watch?v=n7IMVP7-uuk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y9YZGH4YKy4/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-殺2警卻逃死！在野黨緊咬「廢
 https://www.youtube.com/watch?v=Y9YZGH4YKy4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞地震
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-🔴全台灣地震即時監測
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
 https://www.youtube.com/watch?v=yeYC0mbSIOo
@@ -102,9 +102,9 @@ https://www.youtube.com/watch?v=w87VGpgd90U
 https://www.youtube.com/watch?v=6IquAgfvYmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LqIMxdJiztU/maxresdefault.jpg" group-title="台灣",【寰宇全視界】寰宇全視界
 https://www.youtube.com/watch?v=LqIMxdJiztU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/llJE8yRXEb8/maxresdefault.jpg" group-title="台灣",【udn新聞】udn新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/llJE8yRXEb8/maxresdefault.jpg" group-title="台灣",【udn新聞】udn臨時新聞-殺警案二審免死台南高檢提三審
 https://www.youtube.com/watch?v=llJE8yRXEb8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xu0GIyni8n0/maxresdefault.jpg" group-title="台灣",【udn新聞】udn新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xu0GIyni8n0/maxresdefault.jpg" group-title="台灣",【udn新聞】udn臨時新聞-藍綠大咖同場!韓國瑜陳水扁王
 https://www.youtube.com/watch?v=xu0GIyni8n0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RiTh4lOTSHA/maxresdefault.jpg" group-title="台灣",【匯流新聞】匯流新聞
 https://www.youtube.com/watch?v=RiTh4lOTSHA
@@ -612,10 +612,10 @@ https://www.youtube.com/watch?v=1k4VovqZ_y0
 https://www.youtube.com/watch?v=8u6n2KGc5Lw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zdkvcTf1Ig4/maxresdefault.jpg" group-title="國際",【YTN】돌연 '기밀 해제' 예고 미
 https://www.youtube.com/watch?v=zdkvcTf1Ig4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hy02qqU1HPE/maxresdefault.jpg" group-title="國際",【YTN】"주한미군 철수 시 전 세계
-https://www.youtube.com/watch?v=hy02qqU1HPE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3IFpwy_7AkM/maxresdefault.jpg" group-title="國際",【연합뉴스TV】중대·부산대·연대도 '曺 탄
+https://www.youtube.com/watch?v=3IFpwy_7AkM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z6949gSkAyk/maxresdefault.jpg" group-title="國際",【연합뉴스TV】추위 주춤한 사이 비집고 들
 https://www.youtube.com/watch?v=z6949gSkAyk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QVv-vJvq4Jg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】이 대통령-한준호 장관 임
@@ -630,8 +630,6 @@ https://www.youtube.com/watch?v=andQQhR6ruA
 https://www.youtube.com/watch?v=jl2Igo4qnqM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8GWJbscqFBA/maxresdefault.jpg" group-title="國際",【JTBC News】이란 "미국이 영공 침범해…
 https://www.youtube.com/watch?v=8GWJbscqFBA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gNlhd14ANvI/maxresdefault.jpg" group-title="國際",【JTBC News】'탄핵심판' 본격화…조희대
-https://www.youtube.com/watch?v=gNlhd14ANvI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-X_DsyY8RwY/maxresdefault.jpg" group-title="國際",【JTBC News】이재명 대통령 주재 제54
 https://www.youtube.com/watch?v=-X_DsyY8RwY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
@@ -682,8 +680,6 @@ https://www.youtube.com/watch?v=TOX0KQyikMY
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-Ms9LFaXLUE/maxresdefault.jpg" group-title="政論",【品觀點】立法院第屆第會期第次會議對行政院長施政報告繼續質詢
 https://www.youtube.com/watch?v=-Ms9LFaXLUE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8ZdoQUJvn80/maxresdefault.jpg" group-title="政論",【觀點】美國急了但來不及了
-https://www.youtube.com/watch?v=8ZdoQUJvn80
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
 https://www.youtube.com/watch?v=3RRR02WOoSY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AD0jFOt4iDo/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
