@@ -596,10 +596,19 @@ def extract_best_title(v_title, nickname):
             return f"【{display}】{display}風景"
         if any(k in v_title for k in ("喪禮", "弔唁", "追思", "告別式")):
             return f"【{display}】{display}喪禮"
+        # 全程跟播型事件直播標臨時新聞-主題，不可佔新聞台本名
+        if "全程跟播" in v_title and "24小時" not in v_title:
+            base = display[:-2] if display.endswith("新聞") else display
+            topic = re.sub(r"【[^】]*】", "", v_title)
+            topic = re.split(r"[｜|／/!！]", topic)[0].strip(" ！!？?。")
+            topic = re.sub(r"\s+", "", topic)[:14]
+            return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 事件/討論型直播用標題開頭的節目標籤命名，避免跟24小時新聞台混淆
         # 例：【問題在晶片】...寰宇新聞台 -> 【寰宇新聞】寰宇問題在晶片
-        m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', v_title.strip())
-        if m:
+        # 標籤前可能有🔴LIVE等標記，先剝掉；標題自帶24小時的是新聞連播，不套節目標籤
+        stripped = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)?\s*", "", v_title.strip())
+        m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', stripped)
+        if m and "24小時" not in v_title and "24h" not in v_title.lower():
             tag = m.group(1).strip().lstrip('#')
             if not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display:
                 base = display[:-2] if display.endswith("新聞") else display
@@ -618,6 +627,8 @@ def extract_best_title(v_title, nickname):
             return "【東森新聞】EBC東森新聞"
         qualifier = ""
         for q in FIXED_NEWS_QUALIFIERS:
+            if q == "全球" and "全球股市" in v_title:
+                continue
             if q in v_title and q not in display:
                 qualifier = q
                 break
