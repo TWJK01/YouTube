@@ -598,10 +598,11 @@ def extract_best_title(v_title, nickname):
             return f"【{display}】{display}風景"
         if any(k in v_title for k in ("喪禮", "弔唁", "追思", "告別式")):
             return f"【{display}】{display}喪禮"
-        # 全程跟播型事件直播標臨時新聞-主題，不可佔新聞台本名
-        if "全程跟播" in v_title and "24小時" not in v_title:
+        # 全程跟播/完整公開型事件直播標臨時新聞-主題，不可佔新聞台本名、不可只用標籤名撞名編號
+        if any(k in v_title for k in ("全程跟播", "完整公開")) and "24小時" not in v_title:
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
+            topic = re.sub(r"^[🔴🟢\sA-Za-z]*?(LIVE|Live|直播)\s*[／/]?\s*", "", topic.strip())
             topic = re.split(r"[｜|／/!！]", topic)[0].strip(" ！!？?。")
             topic = re.sub(r"\s+", "", topic)[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
