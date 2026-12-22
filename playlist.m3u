@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-22 11:13:52
+# Last Update: 2026-12-22 11:26:59
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -20,8 +20,6 @@ https://www.youtube.com/watch?v=SgRKSTXk5cc
 https://www.youtube.com/watch?v=_-25RVVJANI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/miIY8cD23PU/maxresdefault.jpg" group-title="台灣",【台視新聞】台視晚間新聞
 https://www.youtube.com/watch?v=miIY8cD23PU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EykigC9F4sQ/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-賴總統出席台灣社會福利總盟聯
-https://www.youtube.com/watch?v=EykigC9F4sQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
@@ -34,8 +32,6 @@ https://www.youtube.com/watch?v=KMMHw8rllic
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/doG_d2-4yVo/maxresdefault.jpg" group-title="台灣",【民視新聞】一琪晚餐
 https://www.youtube.com/watch?v=doG_d2-4yVo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NSGxL605Qio/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-社福總盟感恩餐會賴清德出席談
-https://www.youtube.com/watch?v=NSGxL605Qio
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ts9FEwH9XEs/maxresdefault.jpg" group-title="台灣",【民視新聞】民視晚間新聞
 https://www.youtube.com/watch?v=ts9FEwH9XEs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞】民視新聞
@@ -48,8 +44,6 @@ https://www.youtube.com/watch?v=pM-1ytfQhos
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uoHR7WyxeQw/maxresdefault.jpg" group-title="台灣",【鏡新聞】下班鏡來講
 https://www.youtube.com/watch?v=uoHR7WyxeQw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_VN73N6R03A/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞-台灣社會福利總盟聯合感恩餐會
-https://www.youtube.com/watch?v=_VN73N6R03A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡新聞
 https://www.youtube.com/watch?v=5n0y6b0Q25o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u4hO9enHWxM/maxresdefault.jpg" group-title="台灣",【東森新聞】東森晚安新聞
@@ -70,8 +64,6 @@ https://www.youtube.com/watch?v=hGJkDZDchYI
 https://www.youtube.com/watch?v=AefJupCF3T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8UBSpSUSwp0/maxresdefault.jpg" group-title="台灣",【中天新聞】哏傳媒
 https://www.youtube.com/watch?v=8UBSpSUSwp0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uraNcKuQoIs/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-總統賴清德出席台灣社會福利總
-https://www.youtube.com/watch?v=uraNcKuQoIs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KrdtkOaMeiA/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS晚間整點新聞
@@ -594,6 +586,8 @@ https://www.youtube.com/watch?v=_g_yPgglvN8
 https://www.youtube.com/watch?v=2bnVWU9K-_g
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/N4WOUasg6uY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'조희대 탄핵 찬성 단체'
+https://www.youtube.com/watch?v=N4WOUasg6uY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/e1JUYHj3wzw/maxresdefault.jpg" group-title="國際",【연합뉴스TV】대학총학 공동행동 집회로 2
 https://www.youtube.com/watch?v=e1JUYHj3wzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7pGZeg5ot8I/maxresdefault.jpg" group-title="國際",【연합뉴스TV】경희대 등 3개 대학 연합시
@@ -604,14 +598,14 @@ https://www.youtube.com/watch?v=TsOzE4z42FM
 https://www.youtube.com/watch?v=O20w9-QZ7oo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O_UfPZ7TFeM/maxresdefault.jpg" group-title="國際",【JTBC News】이 시각 서울대학교 학생총회
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xR8pbdRJiLw/maxresdefault.jpg" group-title="國際",【JTBC News】이 대통령 "어떤 바람에도
+https://www.youtube.com/watch?v=xR8pbdRJiLw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O_UfPZ7TFeM/maxresdefault.jpg" group-title="國際",【JTBC News】서울대 정족수 충족...이
 https://www.youtube.com/watch?v=O_UfPZ7TFeM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dI0uay4LQT0/maxresdefault.jpg" group-title="國際",【JTBC News】사건반장 – 잠시 후 8시
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dI0uay4LQT0/maxresdefault.jpg" group-title="國際",【JTBC News】사건반장 – 가는 길이 겹쳤
 https://www.youtube.com/watch?v=dI0uay4LQT0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_5TQVEbRuvU/maxresdefault.jpg" group-title="國際",【JTBC News】"저는 극우입니다"…술렁임과
 https://www.youtube.com/watch?v=_5TQVEbRuvU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yHbH6bJNb0w/maxresdefault.jpg" group-title="國際",【JTBC News】빽투빽｜"나만 빼고? 예외
-https://www.youtube.com/watch?v=yHbH6bJNb0w
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ykpssKZQmqg/maxresdefault.jpg" group-title="國際",【JTBC News】국회 본회의/ JTBC Ne
 https://www.youtube.com/watch?v=ykpssKZQmqg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
