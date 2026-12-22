@@ -10,7 +10,6 @@
 【台灣颱風論壇】花蓮吉安即時天氣影像台湾花蓮県吉安駅付近,https://www.youtube.com/watch?v=fRkNAZwF4rU
 【台灣颱風論壇】台灣天氣即時監測,https://www.youtube.com/watch?v=SgRKSTXk5cc
 【台灣颱風論壇】花蓮萬里溪堰塞湖,https://www.youtube.com/watch?v=_-25RVVJANI
-【台視新聞】台視晨間新聞,https://www.youtube.com/watch?v=_HFDwKojBpQ
 【台視新聞】台視新聞,https://www.youtube.com/watch?v=9iRAqBMakXY
 【中視新聞】中視新聞,https://www.youtube.com/watch?v=baDV1O5EBP0
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
@@ -18,7 +17,7 @@
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
 【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
-【大愛電視】大愛電視早安新聞,https://www.youtube.com/watch?v=pM-1ytfQhos
+【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森早安新聞,https://www.youtube.com/watch?v=dbwFmSCnkIE
@@ -33,14 +32,16 @@
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
-【TVBS財經】TVBS財經全球,https://www.youtube.com/watch?v=0an9taQ7OYM
-【寰宇新聞】寰宇國際大現場,https://www.youtube.com/watch?v=MCou0o3QlTo
-【寰宇新聞】寰宇「晶」天動地,https://www.youtube.com/watch?v=Y8eZYHy8BDc
+【TVBS財經】TVBS財經全球,https://www.youtube.com/watch?v=kACO4cPsWbw
+【TVBS財經】TVBS財經全球2,https://www.youtube.com/watch?v=0an9taQ7OYM
+【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=I0sjF0mL518
+【寰宇新聞】寰宇監管鐵網大開,https://www.youtube.com/watch?v=MCou0o3QlTo
+【寰宇新聞】寰宇美日動盪,https://www.youtube.com/watch?v=Y8eZYHy8BDc
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
-【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
+【寰宇新聞】寰宇新聞2,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
-【新唐人亞太台】新唐人亞太台新唐人全球晨報,https://www.youtube.com/watch?v=B1YpzhDDl7k
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
+【飛碟聯播網】飛碟聯播網新聞時事評析,https://www.youtube.com/watch?v=D9W1gd-C6h0
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
 【東森財經】東森財經看盤不中斷,https://www.youtube.com/watch?v=AEBeWMM1atA
@@ -50,7 +51,7 @@
 【運通財經台】運通財經台,https://www.youtube.com/watch?v=KB_unQmF_YI
 【AI主播倪珍】AI主播倪珍氣象,https://www.youtube.com/watch?v=E-o2F-45izE
 【AI主播倪珍】AI主播倪珍,https://www.youtube.com/watch?v=qXlJxKm7-ws
-【POP Radio】POP Radio,https://www.youtube.com/watch?v=b3NBHXk89oY
+【POP Radio】POP Radio,https://www.youtube.com/watch?v=NxV9C6YObKA
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
@@ -93,7 +94,7 @@
 【Vidol TV】真愛趁現在+真愛黑白配,https://www.youtube.com/watch?v=Z0Nz1cAAUIY
 【Vidol TV】命中注定我愛你,https://www.youtube.com/watch?v=LbA6ncKcUX0
 【八大劇樂部】微微一笑很傾城,https://www.youtube.com/watch?v=cqIqvb-E_yw
-【八大劇樂部】華麗的挑戰,https://www.youtube.com/watch?v=pofUZ9aMAK4
+【八大劇樂部】我們不能是朋友,https://www.youtube.com/watch?v=OyVa5xhqOAc
 【八大劇樂部】琅琊榜,https://www.youtube.com/watch?v=18ypxNBbMYY
 【八大劇樂部】知否知否應是綠肥紅瘦,https://www.youtube.com/watch?v=dgnnYeyqbRU
 【愛爾達綜合台】倚天屠龍記,https://www.youtube.com/watch?v=W1x4qb3f6XQ
@@ -104,6 +105,8 @@
 【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0
 【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw
 【四季線上4gTV】夜市人生,https://www.youtube.com/watch?v=CUmdyNBtuCw
+【四季線上4gTV】豬哥亮豬哥秀,https://www.youtube.com/watch?v=DFqBPb7EW5g
+【四季線上4gTV】親戚不計較,https://www.youtube.com/watch?v=GjXBXz5dl6E
 【中天快點看劇】錦繡南歌,https://www.youtube.com/live/lLJdt9I2JEA
 【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI
 【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/live/iP7T4Om1T-w?si=rFcmgvWjvFntMMxR
@@ -131,8 +134,6 @@
 【民視戲劇館】中我的老師叫小賀馬拉松不間斷,https://www.youtube.com/watch?v=FOrcD6iEUso
 【民視戲劇館】台灣奇案民視戲劇馬拉松,https://www.youtube.com/watch?v=NyrdWXddfR4
 【民視戲劇館】廉政英雄民視戲劇馬拉松,https://www.youtube.com/watch?v=TXKWbIPgD_8
-【四季線上4gTV】豬哥亮回來啦豬哥亮豬哥秀馬拉松四季線上,https://www.youtube.com/watch?v=DFqBPb7EW5g
-【四季線上4gTV】陪你鬥嘴鼓不斷電馬拉松卓勝利李王羅潘麗麗沛小嵐四季線上,https://www.youtube.com/watch?v=GjXBXz5dl6E
 【三立電視 SET TV】誰的青春裡沒有番仔火劉文聰經典台詞再起重溫陳昭榮張鳳書締造的八點檔收視神話三立娛樂,https://www.youtube.com/watch?v=P6_vlmrVpLk
 【三立電視 SET TV】對自由有多大的理解就有多大的自由初次邂逅從城東宿舍開始,https://www.youtube.com/watch?v=BmMw93cWGfI
 【三立電視 SET TV】洗嘞哈囉連體嬰姊妹墜入愛河她們該如何談戀愛呢集不間斷中三立電視,https://www.youtube.com/watch?v=a6iZ0DiM9pQ
@@ -143,7 +144,6 @@
 【終極系列】馬拉松,https://www.youtube.com/watch?v=HKDuzWlyGts
 【TVBS劇在一起】機智校園生活第四季開播囉不斷電時間配信,https://www.youtube.com/watch?v=RdXlNJ2Y8Q8
 【TVBS劇在一起】女兵日記開播囉不斷電時間配信,https://www.youtube.com/watch?v=OZsZJRRkr8g
-【八大劇樂部】我們不能是朋友小時馬拉松劉以豪郭雪芙孫其君夏若妍袁艾菲,https://www.youtube.com/watch?v=OyVa5xhqOAc
 【GTV DRAMA English】惡作劇之吻馬拉松,https://www.youtube.com/watch?v=1ErR9tMU9b8
 【百纳经典独播剧场】独播高清无静音版经典古装悬疑高分神剧原汁原味的大唐神探传奇梁冠华张子健钱雁秋黄金三角重聚熟悉的配方不可复制的经典狄仁杰智破奇案新增恋爱线,https://www.youtube.com/watch?v=0qRmNE-WWHo
 【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场,https://www.youtube.com/watch?v=uuxP8pEyKDw
@@ -165,7 +165,6 @@
 少兒,#genre#
 【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE
 【Muse木棉花】家庭教師,https://www.youtube.com/watch?v=IOANZL3Srmg
-【Muse木棉花】無職轉生,https://www.youtube.com/watch?v=RB-xxTf9Oxw
 【Muse木棉花】葬送的芙莉蓮,https://www.youtube.com/watch?v=8bEMj5DOujQ
 【Muse木棉花】異世界流浪美食家,https://www.youtube.com/watch?v=VVbBKvZEBOI
 【Muse木棉花】膽大黨,https://www.youtube.com/watch?v=iph2WPcUuxg
@@ -182,6 +181,7 @@
 【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo
 【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI
 【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk
+【Muse木棉花】詭秘之主,https://www.youtube.com/watch?v=8jI-FMhe4ko
 【YOYOTV】馬不停蹄金曲熱門卡通不間斷唱跳金曲兒歌,https://www.youtube.com/watch?v=oWpPsfaX9o0
 【momokids親子台】家事小達人哥哥姐姐陪你做家事還家事小妙招整理清潔打掃秘訣大公開,https://www.youtube.com/watch?v=8s6WrYhHPKA
 【momokids親子台】歡樂谷首合輯歡樂歌曲不間斷帶小孩塞車神曲小朋友跳舞兒歌童兒童律動幼兒舞蹈愛唱歌,https://www.youtube.com/watch?v=xJ6ySzzvnno
@@ -210,7 +210,8 @@
 【Disney Channel】🔴LIVE 24/7! Wiz,https://www.youtube.com/watch?v=s1Ylmj87gXY
 
 體育,#genre#
-【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 北一女中vs永仁高中 新竹縣立體育館,https://www.youtube.com/watch?v=tUWPrMkU-rA
+【智林體育台】諸羅山盃少年棒球 高年級組十六強 新北新埔紅vs桃園龍安紅,https://www.youtube.com/watch?v=1Xrlg-1W5ic
+【智林體育台】諸羅山盃少年棒球 低年級組八強戰 竹市關東vs竹縣關西,https://www.youtube.com/watch?v=ZEL247U-5Uw
 【WCW】Starrcade Watch,https://www.youtube.com/watch?v=34fM2oQgyd4
 【BattleBots】🔴 LIVE Battlebo,https://www.youtube.com/watch?v=JS94ZmhYUHQ
 【WWE】Best of PLEs in,https://www.youtube.com/watch?v=8J3GmIHEdAo
@@ -233,6 +234,7 @@
 【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA
 【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A
 【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8
+【4kTQ-music】華語單曲排行週榜愛就一個字總會有人花海最偉大的作品如果可以孤勇者門沒鎖周杰倫王嘉尔周興哲林俊傑鄧紫棋,https://www.youtube.com/watch?v=T4ChU_B_hiw
 【心动 Radio】最孤單的夜裡有你留下的聲音超好聽中文原創情歌夜晚放鬆閱讀學習助眠,https://www.youtube.com/watch?v=itvBk3ZDV2s
 【Eight无限】无限线上收听无限,https://www.youtube.com/watch?v=UEEz82qypHo
 【JL Music Channel】Rainy Seoul Caf,https://www.youtube.com/watch?v=VnqzUVYfJCQ
@@ -266,12 +268,12 @@
 
 國際,#genre#
 【ANNnewsCH】朝最新情報厳選届朝,https://www.youtube.com/watch?v=NcMts68C3yo
-【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=Xnpen9KKTMc
 【ANNnewsCH】訓練口外万円超支払暴行様子動画撮影朝,https://www.youtube.com/watch?v=5W548Y-Odlg
-【ANNnewsCH】関東甲信今季一番積雪雪影響人転倒相次朝,https://www.youtube.com/watch?v=lMcfvANvuDg
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】渋谷交差点朝,https://www.youtube.com/watch?v=5B4LmH4JbnY
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】小泉防衛相閣議後会見政治日,https://www.youtube.com/watch?v=3t7JtJH6cdo
+【日テレNEWS】国際日,https://www.youtube.com/watch?v=8dqLLb8uNyk
 【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=4rFdWv8V94k
 【日テレNEWS】無数等小泉防衛相報告通入手私的訓練容疑者側違約金万円支払日,https://www.youtube.com/watch?v=9Ay_BO-1DPM
 【日テレNEWS】小泉防衛相報告通内容判明特別速報無数等政治日,https://www.youtube.com/watch?v=DQ-soa9qwNo
@@ -293,17 +295,13 @@
 【YTN】연세대서 밤샘 학생총회…중앙,https://www.youtube.com/watch?v=hPYmId1ujCw
 【YTN】"주한미군 철수 시 전 세계,https://www.youtube.com/watch?v=hy02qqU1HPE
 【YTN】북한에 손 내밀더니 '핵 뇌,https://www.youtube.com/watch?v=31b7ZzlN41M
-【YTN】중국 마비시킨 65년 만의,https://www.youtube.com/watch?v=jvA4khaB22s
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
-【연합뉴스TV】뉴욕증시 나흘째 상승…빅테크,https://www.youtube.com/watch?v=AR6gguGC40Q
+【연합뉴스TV】김민석 전국 대학 총학생회,https://www.youtube.com/watch?v=jzeZK2INplk
 【연합뉴스TV】연세대 학생총회 '대법원장,https://www.youtube.com/watch?v=1G12OfIZuUg
-【연합뉴스TV】중앙대 학생총회서 대법원장,https://www.youtube.com/watch?v=T4Ynx3ZipXY
-【연합뉴스TV】2384명 정족수 넘었다…,https://www.youtube.com/watch?v=8lHqWkSz9EY
 【연합뉴스TV】한파 끝이 아닌 예고편?…,https://www.youtube.com/watch?v=-TWM7PHHU3c
 【연합뉴스TV】24시간 현장을 전합니다 /,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】김민석 대학총학 공동행동에,https://www.youtube.com/watch?v=FbHIkK8OFPY
 【JTBC News】"무역적자" 한국이 덜 사서,https://www.youtube.com/watch?v=z6IH8DZ-lpk
-【JTBC News】정청래 최민희 중징계에 ",https://www.youtube.com/watch?v=WgcbVrV3lNc
-【JTBC News】"계엄날 썼다던 성명서 내라,https://www.youtube.com/watch?v=1804rj-lPTY
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=9Uq4FCSwYQE
@@ -331,7 +329,7 @@
 【桐瑛台南電視臺】「桐瑛台南電視臺」直播,https://www.youtube.com/watch?v=S4iVwElf338
 【momo購物一台】購物一台頻道小時線上,https://www.youtube.com/watch?v=didkukfD9QA
 【momo購物二台】購物二台頻道小時線上,https://www.youtube.com/watch?v=xbNWkUyxQGM
-【信吉衛視】現正中,https://www.youtube.com/watch?v=5Qz4JxWjHs8
+【信吉衛視】早安土豆仁宏仁,https://www.youtube.com/watch?v=5Qz4JxWjHs8
 【信吉衛視】頻道小時,https://www.youtube.com/watch?v=HBTaw9FD3nM
 【ViVa TV美好家庭購物】美好購物台線上看,https://www.youtube.com/watch?v=rc8px6ti8fc
 【ViVa TV美好家庭購物】美好購物台線上看2,https://www.youtube.com/watch?v=MHoyggBaFW4
