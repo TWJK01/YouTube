@@ -614,7 +614,7 @@ def extract_best_title(v_title, nickname):
         stripped = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)?\s*", "", v_title.strip())
         m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', stripped)
         if m:
-            tag = m.group(1).strip().lstrip('#')
+            tag = re.sub(r"\s*(LIVE|Live|live|直播)\s*$", "", m.group(1).strip().lstrip('#')).strip()
             # 標題自帶24小時的是新聞連播維持本名；但看盤不中斷/不間斷是財經節目品牌，即使自帶24小時也按節目命名，避免兩條24小時撞名編號。英文24h後綴不算連播標記（事件標題常帶）
             if "24小時" in v_title and tag not in ("看盤不中斷", "看盤不間斷"):
                 pass
