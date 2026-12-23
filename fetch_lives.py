@@ -488,6 +488,7 @@ MANUAL_LINKS = {
         "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=R2A_UNPQz4Y",
         "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=u35HWCV5Huc",
         "【Ani-One】遊戲人生,https://www.youtube.com/watch?v=102Krakp6Q8",
+        "【Ani-One】機動戰士鋼彈00,https://www.youtube.com/watch?v=Bf81D93D9xc",
         "【Ani-Mi動漫迷】天官賜福,https://www.youtube.com/watch?v=w8ZxSg3Io2Q",
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
@@ -523,7 +524,8 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 北一女中 vs 陽明高中 新竹縣立體育館,https://www.youtube.com/watch?v=mKm3WTWZlMY"
+        "【智林體育台】2026年第29屆諸羅山盃少年棒球 高年級組四強戰 桃園龜山vs日本新潟,https://www.youtube.com/watch?v=fKW3wv9muJc",
+        "【getwin_sport】2026臺北城市盃青少棒邀請賽 G61四強戰 G51勝vsG54勝 新生公園棒球場,https://www.youtube.com/watch?v=Rn4cZ529DZg"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
