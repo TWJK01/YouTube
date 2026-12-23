@@ -524,7 +524,9 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【民視新聞網】2026-27東亞超級聯賽 台北富邦勇士VS長崎維爾卡,https://www.youtube.com/watch?v=EsNLY5QgHgg"
+        "【民視新聞網】2026-27東亞超級聯賽 台北富邦勇士VS長崎維爾卡,https://www.youtube.com/watch?v=EsNLY5QgHgg",
+        "【TPBL】蝦皮購物 TPBL 2026-27 例行賽 G035 新北國王 vs. 桃園台啤永豐雲豹,https://www.youtube.com/watch?v=Md_j0jiEte8",
+        "【民視新聞網】2026-27東亞超級聯賽 東京電擊VS南戈壁野馬,https://www.youtube.com/watch?v=rXMlCk2FkWs"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
