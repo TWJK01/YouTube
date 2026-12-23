@@ -524,7 +524,6 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【getwin_sport】2026年爆米花棒球聯盟 A107 桃園市vs新竹市 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=OknYg3M8Enw"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
