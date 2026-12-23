@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-23 10:12:44
+# Last Update: 2026-12-23 10:29:46
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -20,8 +20,6 @@ https://www.youtube.com/watch?v=SgRKSTXk5cc
 https://www.youtube.com/watch?v=_-25RVVJANI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xEAw77iR9f0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-🔴聲援殉職員警號召千人路過台
-https://www.youtube.com/watch?v=xEAw77iR9f0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
 https://www.youtube.com/watch?v=baDV1O5EBP0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCnaIE_SAtM/maxresdefault.jpg" group-title="台灣",【中視新聞HD】中視新聞HD
@@ -30,6 +28,8 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】華視新聞
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MT5Dtk2Z2oA/maxresdefault.jpg" group-title="台灣",【民視新聞】一琪晚餐
+https://www.youtube.com/watch?v=MT5Dtk2Z2oA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LclTDCKhnMs/maxresdefault.jpg" group-title="台灣",【民視新聞】民視晚間新聞
 https://www.youtube.com/watch?v=LclTDCKhnMs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞】民視新聞
@@ -40,6 +40,8 @@ https://www.youtube.com/watch?v=hg4nYb3jE9A
 https://www.youtube.com/watch?v=pM-1ytfQhos
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視二臺
 https://www.youtube.com/watch?v=QDxRJP-wfeI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_DLtFB3Z_Oo/maxresdefault.jpg" group-title="台灣",【鏡新聞】下班鏡來講
+https://www.youtube.com/watch?v=_DLtFB3Z_Oo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9St-tXJHTLQ/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡晚間新聞
 https://www.youtube.com/watch?v=9St-tXJHTLQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ebAOhMbOCwQ/maxresdefault.jpg" group-title="台灣",【鏡新聞】攏總鏡來講
@@ -72,8 +74,6 @@ https://www.youtube.com/watch?v=yFkWcc3v5MA
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rNWq9t3CSs8/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS晚間整點新聞
 https://www.youtube.com/watch?v=rNWq9t3CSs8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sZAPTon9Ijo/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSTVBS18氣象站
-https://www.youtube.com/watch?v=sZAPTon9Ijo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5p8I0udmq24/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-南韓司法獨立爭議
 https://www.youtube.com/watch?v=5p8I0udmq24
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
@@ -434,6 +434,8 @@ https://www.youtube.com/watch?v=plafD4-z-DE
 https://www.youtube.com/watch?v=dt6dEz1rDzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s1Ylmj87gXY/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴LIVE 24/7! Wiz
 https://www.youtube.com/watch?v=s1Ylmj87gXY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EsNLY5QgHgg/maxresdefault.jpg" group-title="體育",【民視新聞網】2026-27東亞超級聯賽 台北富邦勇士VS長崎維爾卡
+https://www.youtube.com/watch?v=EsNLY5QgHgg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uL5DK3n-ctc/maxresdefault.jpg" group-title="體育",【庫泊運動賽事】年全國總統盃舉重錦標賽月日
 https://www.youtube.com/watch?v=uL5DK3n-ctc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
@@ -556,8 +558,6 @@ https://www.youtube.com/watch?v=coYw-eVU0Ks
 https://www.youtube.com/watch?v=G_RG2JTYXEM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JIxIjm8JXnk/maxresdefault.jpg" group-title="國際",【日テレNEWS】参議院本会議定数削減法案審議採決政治年月日午後日
 https://www.youtube.com/watch?v=JIxIjm8JXnk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yPtjA1knB6M/maxresdefault.jpg" group-title="國際",【日テレNEWS】京成電鉄脱線事故運輸安全委社会日
-https://www.youtube.com/watch?v=yPtjA1knB6M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bqXwnAtI7-8/maxresdefault.jpg" group-title="國際",【日テレNEWS】大統領新首相会談軍事作戦当面具体的計画国際日
 https://www.youtube.com/watch?v=bqXwnAtI7-8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/l9WON6402bM/maxresdefault.jpg" group-title="國際",【日テレNEWS】小泉防衛相通想像重大事案特別速報国会追及続陸自隊員死亡社会日
@@ -580,6 +580,8 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/niR8FWKNQC0/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】近隣住民脱線専門家見解乗客男女人腰骨折重傷上運転士感異変
+https://www.youtube.com/watch?v=niR8FWKNQC0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O7GbLJDk5I0/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】夜最新情報月日
 https://www.youtube.com/watch?v=O7GbLJDk5I0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9htVSAf1_wM/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】訓練企画人物暴行動画複数容疑者件名特別速報拷問想定訓練元自衛官男主導
@@ -662,12 +664,8 @@ https://www.youtube.com/watch?v=KUv6poLq4aM
 https://www.youtube.com/watch?v=dtd4677n0e8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZlrdaHCo5Qg/maxresdefault.jpg" group-title="政論",【國民大會】國民大會｜20261223
 https://www.youtube.com/watch?v=ZlrdaHCo5Qg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O8B3WXtiRRk/maxresdefault.jpg" group-title="政論",【中時新聞網】聲援殉職員警號召千人路過台南高分院
-https://www.youtube.com/watch?v=O8B3WXtiRRk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/79dho3F-GKg/maxresdefault.jpg" group-title="政論",【前進新台灣】晚間新聞印度移工要來了洪申翰認有持續溝通再曝最新進度
 https://www.youtube.com/watch?v=79dho3F-GKg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sH3loIDQeG0/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現完整版網友問答台南殺警案刀改判無期綠營喊上訴都在演戲郭正亮頻道
-https://www.youtube.com/watch?v=sH3loIDQeG0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oansAYWwW6Q/maxresdefault.jpg" group-title="政論",【57爆新聞】東森晚安新聞挑戰今冬最冷強度直逼寒流耶誕假期超寒冷男大生遭闖燈警車撞死家屬痛哭沒任何道歉線上登記領萬最快現領須等過年後
 https://www.youtube.com/watch?v=oansAYWwW6Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VQXcpl-Ad5Q/maxresdefault.jpg" group-title="政論",【57爆新聞】殺警二審逃死家屬心碎被打入地獄凃明誠曹瑞傑回不了家千人今晚正義守夜點燭討公道家屬泣訴我們要的不是同情是公平正義
