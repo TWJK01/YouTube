@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-23 14:54:10
+# Last Update: 2026-12-23 15:11:55
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -50,14 +50,8 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qnvl9mwO4tQ/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台南雙警命案嫌犯逃死民眾"路
-https://www.youtube.com/watch?v=qnvl9mwO4tQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0-WGcoey8O0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-國民黨團為"正義守夜"向台南
-https://www.youtube.com/watch?v=0-WGcoey8O0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3ktrqi2A4r8/maxresdefault.jpg" group-title="台灣",【中天新聞】張老大
 https://www.youtube.com/watch?v=3ktrqi2A4r8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VjWr4gR9v2U/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-國民黨團為"正義守夜"向台南2
-https://www.youtube.com/watch?v=VjWr4gR9v2U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fG-_skoih5w/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-11月PCE通膨數據揭曉
@@ -514,6 +508,8 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nXSIItGBVsA/maxresdefault.jpg" group-title="國際",【ANNnewsCH】深夜最新情報厳選届朝
+https://www.youtube.com/watch?v=nXSIItGBVsA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vFXQJMQwbow/maxresdefault.jpg" group-title="國際",【ANNnewsCH】高市総理衆議院議員定数削減法成立与党国民賛成比例代表削減臨時国会閉会朝
 https://www.youtube.com/watch?v=vFXQJMQwbow
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WsNmJQ7rSjI/maxresdefault.jpg" group-title="國際",【ANNnewsCH】京成押上線脱線事故運輸安全委員会京成電鉄朝
@@ -574,10 +570,6 @@ https://www.youtube.com/watch?v=FMVUFx8SpXg
 https://www.youtube.com/watch?v=VOhF2PGC-fE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fOBz54d6XoY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】미군 공격한 이란 드론 뜯어
-https://www.youtube.com/watch?v=fOBz54d6XoY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/myy5vHERkNM/maxresdefault.jpg" group-title="國際",【연합뉴스TV】실리콘밸리에 불안 확산...
-https://www.youtube.com/watch?v=myy5vHERkNM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kQgkOyTDDo0/maxresdefault.jpg" group-title="國際",【연합뉴스TV】행진 끝에 국회 앞으로…전국
 https://www.youtube.com/watch?v=kQgkOyTDDo0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5NH62BV60mk/maxresdefault.jpg" group-title="國際",【연합뉴스TV】영하 40도 북극 한기 투하
@@ -614,20 +606,18 @@ https://www.youtube.com/watch?v=3en97Xuqnq4
 https://www.youtube.com/watch?v=eEvMO8zGIeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
 https://www.youtube.com/watch?v=HiI-7_jeKxo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NrO5N5xuFJ0/maxresdefault.jpg" group-title="政論",【全球大視野】伊朗高超音速導彈打爆美軍愛國者系統普丁滑翔轟炸加管線滲透雙殺烏軍遼寧艦天不靠港搭萬噸補給艦戰力暴漲完整版
+https://www.youtube.com/watch?v=NrO5N5xuFJ0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5Aq1Ho_4aAo/maxresdefault.jpg" group-title="政論",【新台派上線】沈伯洋冬至預告見小水滴興奮聯想再戰一次藍白揪為殺警案守夜歷史哥提階段行動別今天公祭明天忘記李正皓主持
 https://www.youtube.com/watch?v=5Aq1Ho_4aAo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/S9yc0jkPa5Y/maxresdefault.jpg" group-title="政論",【94要客訴】撲馬露營錄播吸萬人狠甩蔣滴基金加倍奉還沈伯洋政見有望遍地開花蔣選贏仍學人精蔣萬安喊戰鬥為市民跑馬拉松都烙賽翁曉玲投共非投降被罵翻普發萬要來了
-https://www.youtube.com/watch?v=S9yc0jkPa5Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yoesZty0VnA/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】國民黨團為正義守夜向台南雙警案警察致敬中天新聞
-https://www.youtube.com/watch?v=yoesZty0VnA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qScdmK5cjC4/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】心肌梗塞冬天致命警訊章家瑄歲製片老公心肌梗塞猝逝洋流造勢民眾為何昏迷送醫用力壓這一處能救命跟死神搶人林謂文洪素卿邱文仁宜亮中陳潮宗汪潔民
 https://www.youtube.com/watch?v=qScdmK5cjC4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ImRNcwQIfpM/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現川普喊台灣就是中國青鳥怎麼還不出征郭正亮頻道
