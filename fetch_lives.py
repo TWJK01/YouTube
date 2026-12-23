@@ -524,9 +524,9 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【智林體育台】2026年第29屆諸羅山盃少年棒球 低年級組冠軍戰 桃園龜山vs熊快樂嘻嘻隊,https://www.youtube.com/watch?v=g01C9H9eCvs",
-        "【getwin_sport】2026年爆米花棒球聯盟 A106 列特博生技vs全越運動 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=quny0I9FgxA",
-        "【getwin_sport】2026臺北城市盃青少棒邀請賽 G63冠軍戰 G61勝vsG62勝 新生公園棒球場,https://www.youtube.com/watch?v=j5ja4UeEkKg"
+        "【getwin_sport】2026臺北城市盃青少棒邀請賽 G63冠軍戰 新北二重vs桃園新明 新生公園棒球場,https://www.youtube.com/watch?v=j5ja4UeEkKg",
+        "【getwin_sport】115學年度高級中等學校籃球甲級聯賽 女生組預賽 普門中學vs莊敬高職 新竹縣立體育館,https://www.youtube.com/watch?v=zV_HxQPUkBU",
+        "【getwin_sport】2026年爆米花棒球聯盟 A107 桃園市vs新竹市 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=OknYg3M8Enw"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
