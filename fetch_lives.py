@@ -526,7 +526,7 @@ MANUAL_LINKS = {
     "體育,#genre#": [
         "【智林體育台】2026年第29屆諸羅山盃少年棒球 低年級組冠軍戰 桃園龜山vs熊快樂嘻嘻隊,https://www.youtube.com/watch?v=g01C9H9eCvs",
         "【getwin_sport】2026年爆米花棒球聯盟 A106 列特博生技vs全越運動 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=quny0I9FgxA",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 新竹高商vs南湖高中,https://www.youtube.com/watch?v=SOwMUaR2Rd8"
+        "【getwin_sport】2026臺北城市盃青少棒邀請賽 G63冠軍戰 G61勝vsG62勝 新生公園棒球場,https://www.youtube.com/watch?v=j5ja4UeEkKg"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
