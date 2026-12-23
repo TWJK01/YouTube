@@ -591,6 +591,11 @@ def extract_best_title(v_title, nickname):
             prog = m4.group(1)
             base = display[:-2] if display.endswith("新聞") else display
             return f"【{display}】{prog}" if base in prog else f"【{display}】{base}{prog}"
+        # 《節目名》型節目通則（如 2026-12-24《POP撞新聞》謝寒冰評論時事）：
+        # 用書名號內節目名命名，不可落入臨時新聞-日期截斷主題；24小時連播不套用
+        m6 = re.search(r"《([^《》]{2,12})》", v_title)
+        if m6 and "24小時" not in v_title and "," not in m6.group(1):
+            return f"【{display}】{m6.group(1).strip()}"
         # 中天朋友圈開講節目：【中天朋友圈｜董事長開講】用節目名
         m3 = re.search(r"中天朋友圈[｜|]([^】\s]+)", v_title)
         if m3:
