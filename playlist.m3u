@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-23 00:16:23
+# Last Update: 2026-12-23 00:26:29
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -64,13 +64,13 @@ https://www.youtube.com/watch?v=2mCSYvcfhtc
 https://www.youtube.com/watch?v=zQy440baI7s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9eIEJ5R5RaQ/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-以色列新任總理艾森科特首會川
-https://www.youtube.com/watch?v=9eIEJ5R5RaQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yTsbxf4I5aM/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-首次!星艦第16次飛行成功雙
+https://www.youtube.com/watch?v=yTsbxf4I5aM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pYgkQ0AuR1A/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-荷莫茲海峽船舶通行處高度受限
 https://www.youtube.com/watch?v=pYgkQ0AuR1A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MCou0o3QlTo/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-美國會一致通過晶片出口管制，
 https://www.youtube.com/watch?v=MCou0o3QlTo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y8eZYHy8BDc/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇美日動盪
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y8eZYHy8BDc/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇"晶"世駭俗
 https://www.youtube.com/watch?v=Y8eZYHy8BDc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w87VGpgd90U/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇新聞台灣台
 https://www.youtube.com/watch?v=w87VGpgd90U
@@ -518,8 +518,6 @@ https://www.youtube.com/watch?v=VgnVqk8xwo8
 https://www.youtube.com/watch?v=xtRlLEGO6ak
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RfmxPZCM2nY/maxresdefault.jpg" group-title="國際",【ANNnewsCH】蔵内前議長金銭授受一切証人尋問私責任覚連発朝
 https://www.youtube.com/watch?v=RfmxPZCM2nY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fRllLGrJ2W4/maxresdefault.jpg" group-title="國際",【ANNnewsCH】癒熱帯群夜川響昆虫声川朝
-https://www.youtube.com/watch?v=fRllLGrJ2W4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/28QWE04g2OA/maxresdefault.jpg" group-title="國際",【ANNnewsCH】報告追加確認判断至小泉大臣特別速報全身無数等朝
 https://www.youtube.com/watch?v=28QWE04g2OA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Pmdk2kHf-l8/maxresdefault.jpg" group-title="國際",【ANNnewsCH】羽田空港第時間配信中朝
@@ -568,6 +566,8 @@ https://www.youtube.com/watch?v=u7kCTaCX_J4
 https://www.youtube.com/watch?v=Anr15FA9OCI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2f9NOSw-FqM/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2
 https://www.youtube.com/watch?v=2f9NOSw-FqM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YfyzuYH4Ymc/maxresdefault.jpg" group-title="國際",【YTN】외국산에 의존하던 우크라가
+https://www.youtube.com/watch?v=YfyzuYH4Ymc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s_FDPogoigY/maxresdefault.jpg" group-title="國際",【YTN】트럼프 믿었던 측근들마저
 https://www.youtube.com/watch?v=s_FDPogoigY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cufalQuotkI/maxresdefault.jpg" group-title="國際",【YTN】학생들 눈앞에 펼쳐진 '난장
