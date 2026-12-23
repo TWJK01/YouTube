@@ -524,6 +524,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
+        "【民視新聞網】2026-27東亞超級聯賽 台北富邦勇士VS長崎維爾卡,https://www.youtube.com/watch?v=EsNLY5QgHgg"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
