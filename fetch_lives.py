@@ -612,15 +612,23 @@ def extract_best_title(v_title, nickname):
         # 事件/討論型直播用標題開頭的節目標籤命名，避免跟24小時新聞台混淆
         # 例：【問題在晶片】...寰宇新聞台 -> 【寰宇新聞】寰宇問題在晶片
         # 標籤前可能有🔴LIVE等標記，先剝掉；標題自帶24小時的是新聞連播，不套節目標籤
-        stripped = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)?\s*", "", v_title.strip())
+        # Live／【標籤】事件型直播維持臨時新聞-主題；但標題帶英文24h時臨時規則不套用，
+        # 節目（如寰宇【國際眾點】...24h live news）會佔本名把24小時連播擠成編號，故此時改按節目標籤命名
+        had_live_slash = bool(re.match(r"^(🔴|🟢)?\s*(LIVE|Live|直播)\s*[／/]", v_title.strip()))
+        stripped = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)?\s*[／/]?\s*", "", v_title.strip())
+        # 節目標籤前可能有日期（如 2026-12-24【POP撞新聞】...），先剝掉再認標籤
+        stripped = re.sub(r"^\d{4}[-/]\d{1,2}[-/]\d{1,2}\s*", "", stripped)
         m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', stripped)
         if m:
             tag = re.sub(r"\s*(LIVE|Live|live|直播)\s*$", "", m.group(1).strip().lstrip('#')).strip()
             # 標題自帶24小時的是新聞連播維持本名；但看盤不中斷/不間斷是財經節目品牌，即使自帶24小時也按節目命名，避免兩條24小時撞名編號。英文24h後綴不算連播標記（事件標題常帶）
             if "24小時" in v_title and tag not in ("看盤不中斷", "看盤不間斷"):
                 pass
-            elif not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display:
+            elif not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display and (not had_live_slash or "24h" in v_title.lower()):
                 base = display[:-2] if display.endswith("新聞") else display
+                # 節目名已含頻道字（如 POP撞新聞）就直接用節目名，避免「POP RadioPOP撞新聞」
+                if base in tag or tag.startswith(base.split()[0]):
+                    return f"【{display}】{tag}"
                 return f"【{display}】{base}{tag}"
         # 臨時新聞事件直播（標題自帶24小時的才是新聞連播，維持本名；事件型標臨時新聞）
         if (any(k in v_title for k in ("直播完整版", "LIVE直播", "直播中", "中天直播")) or v_title.strip().lstrip("🔴🟢 ").startswith(("直播／", "Live／", "LIVE／", "【LIVE】", "【Live】", "[LIVE]", "【直播】"))) and "24小時" not in v_title and "24h" not in v_title.lower():
