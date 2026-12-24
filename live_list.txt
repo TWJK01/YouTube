@@ -11,7 +11,6 @@
 【台灣颱風論壇】台灣天氣即時監測,https://www.youtube.com/watch?v=SgRKSTXk5cc
 【台灣颱風論壇】花蓮萬里溪堰塞湖,https://www.youtube.com/watch?v=_-25RVVJANI
 【台視新聞】台視新聞,https://www.youtube.com/watch?v=9iRAqBMakXY
-【中視新聞】新庶民大頭家,https://www.youtube.com/watch?v=PG0JC0E8MlE
 【中視新聞】中視新聞,https://www.youtube.com/watch?v=baDV1O5EBP0
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
 【華視新聞】華視新聞地震,https://www.youtube.com/watch?v=KMMHw8rllic
@@ -19,16 +18,23 @@
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
+【鏡新聞】鏡晚間新聞,https://www.youtube.com/watch?v=SsyDJDqL9uQ
 【鏡新聞】攏總鏡來講,https://www.youtube.com/watch?v=IyPFj3czjkI
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
+【東森新聞】東森晚安新聞,https://www.youtube.com/watch?v=QXHI2RCghc8
 【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
 【三立iNEWS】三立iNEWS財經,https://www.youtube.com/watch?v=pF507BLtbqU
 【三立新聞】三立臨時新聞-🔴全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天臨時新聞-殉職警化療嬤悼孫惹哭旁人莊瑞,https://www.youtube.com/watch?v=4qCmspNTQV0
+【中天新聞】中天辣晚報,https://www.youtube.com/watch?v=kTNBTWsdaE8
+【中天新聞】中天臨時新聞-台北101平安夜為警察點燈願,https://www.youtube.com/watch?v=TAYTj8NJeuc
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
+【TVBS新聞】TVBS臨時新聞-平安夜送暖！宋逸民偕藝人警署,https://www.youtube.com/watch?v=sy2f-F5DSIk
+【TVBS新聞】TVBS晚間整點新聞,https://www.youtube.com/watch?v=d6YtmsU3iIk
+【TVBS新聞】TVBS18氣象站,https://www.youtube.com/watch?v=LOOcAJldkao
+【TVBS新聞】TVBS臨時新聞-台南好YOUNG搖滾耶誕演唱,https://www.youtube.com/watch?v=4jlgIYu_A24
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
@@ -39,6 +45,7 @@
 【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
+【飛碟聯播網】飛碟晚餐 王淺秋時間,https://www.youtube.com/watch?v=mxO16Y39izk
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
 【東森財經】東森財經看盤不中斷,https://www.youtube.com/watch?v=AEBeWMM1atA
@@ -46,19 +53,18 @@
 【非凡電視】非凡電視財經,https://www.youtube.com/watch?v=eA6Aczd3FZM
 【非凡商業台】非凡商業台財經,https://www.youtube.com/watch?v=xLqt2p6Dowo
 【運通財經台】運通財經台,https://www.youtube.com/watch?v=KB_unQmF_YI
-【AI主播倪珍】AI主播倪珍氣象,https://www.youtube.com/watch?v=E-o2F-45izE
-【AI主播倪珍】AI主播倪珍,https://www.youtube.com/watch?v=qXlJxKm7-ws
-【POP Radio】POP大國民,https://www.youtube.com/watch?v=IhvvnvZpIdQ
+【POP Radio】POP大國民,https://www.youtube.com/watch?v=gI0jP1Qpbag
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
+【HOY資訊台】HOY資訊台臨時新聞-#有線新聞六點新聞報道,https://www.youtube.com/watch?v=N4BCSrph3W0
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
 【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=n8KgNwOdciM
 【大陸尋奇】跨越五千年的歷史遺跡尋遍大陸各地奇風異俗人文軼事小時不斷電,https://www.youtube.com/watch?v=5H0bJf3gcH8
 【中視經典綜藝】豬哥亮陳亞蘭萬秀豬王爆笑劇場小時馬拉松不間斷豬哥亮陳亞蘭呂雪鳳,https://www.youtube.com/watch?v=ADDSmXoPDY8
-【綜藝一級棒】小時歡樂不停播讓一級棒陪伴你的每時每刻,https://www.youtube.com/watch?v=9gx5EIyHmsw
+【綜藝一級棒】小時歡樂不停播讓一級棒陪伴你的每時每刻,https://www.youtube.com/watch?v=I7HskOaRbQM
 【民視 超級冰冰Show】馬拉松大咖雲集金曲不斷,https://www.youtube.com/watch?v=H7HIw9E6AHI
 【民視綜藝娛樂 Formosa TV Entertainments】綜藝大集合線上胡瓜阿翔經典外景綜藝,https://www.youtube.com/watch?v=xQwzLc7hWOI
 【民視生活資訊 Formosa TV Life】姊妹亮起來梁赫群嚴立婷爆笑開聊婚姻家庭兩性話題明星生活趣事民視,https://www.youtube.com/watch?v=_4as5cttnSk
@@ -67,13 +73,14 @@
 【華視綜藝頻道】現代嘉慶君不間斷馬拉松豬哥亮陳亞蘭呂雪鳳,https://www.youtube.com/watch?v=OhA_G0s9pqw
 【綜藝大熱門】經典片段回顧笑聲不打烊快樂不間斷不間斷吳宗憲陳漢典,https://www.youtube.com/watch?v=jizB2UFtsKc
 【綜藝玩很大】小時把不可能變可能回顧精彩片段,https://www.youtube.com/watch?v=3z9GqAqjsO8
-【11點熱吵店】點熱吵店小時不間斷時間配信,https://www.youtube.com/watch?v=gPtcGRhIhbw
 【飢餓遊戲】一次播到飽孫協志王仁甫許孟哲蔡黃汝峮峮林莎邊荷律小時不斷電,https://www.youtube.com/watch?v=HOlP1Vff4Gg
 【飢餓遊戲】點閱人氣榜孫協志王仁甫許孟哲蔡黃汝峮峮林莎邊荷律完整版馬拉松,https://www.youtube.com/watch?v=UJgN7q6jpns
 【豬哥會社】馬拉松不間斷,https://www.youtube.com/watch?v=v8MUGB4vst8
 【東森綜合台】頻道小時台湾番組時間放送,https://www.youtube.com/watch?v=cimbpAZUjzw
 【57怪奇物語】怪奇物語頻道小時線上精選合集,https://www.youtube.com/watch?v=5sFglcMEm7I
+【TVBS娛樂頭條】平安夜送暖宋逸民偕藝人警署報佳音,https://www.youtube.com/watch?v=hYbPuTC9CGs
 【明星下班路】大小愛吃經典馬拉松明星下廚爆笑訪談重溫台灣綜藝黃金年代,https://www.youtube.com/watch?v=ZwFYsUBueB0
+【關鍵時刻】東森晚安新聞今平安夜迎超級月亮明入冬首波寒流襲殺警逃死民眾不滿判決藍消耗司法信任台股耶誕紅重返台積電漲元,https://www.youtube.com/watch?v=kqxSWilf0IA
 【非凡大探索】台北美食篇不間斷,https://www.youtube.com/watch?v=xyCB4q1wM_o
 【非凡大探索】台中美食篇不間斷,https://www.youtube.com/watch?v=Xz5nXSzKQLI
 【非凡大探索】高雄美食篇不間斷,https://www.youtube.com/watch?v=yInGNjLYFjI
@@ -139,8 +146,6 @@
 【三立華劇 SET Drama】小資女孩第一年的社畜人生新鮮的肝記得要下班不加班柯佳嬿邱澤温昇豪蔡淑臻李沛旭郭書瑤小時不間斷三立戲劇,https://www.youtube.com/watch?v=G8CKPKEXNf4
 【終極系列】終極三國小時不間斷馬拉松,https://www.youtube.com/watch?v=_XrgiTb4B40
 【終極系列】馬拉松,https://www.youtube.com/watch?v=HKDuzWlyGts
-【TVBS劇在一起】機智校園生活第四季開播囉不斷電時間配信,https://www.youtube.com/watch?v=RdXlNJ2Y8Q8
-【TVBS劇在一起】女兵日記開播囉不斷電時間配信,https://www.youtube.com/watch?v=OZsZJRRkr8g
 【GTV DRAMA English】惡作劇之吻馬拉松,https://www.youtube.com/watch?v=1ErR9tMU9b8
 【CCTV电视剧】大圣归来经典再现版西游记带你感受原版魅力西游记,https://www.youtube.com/watch?v=lGH0j_YDf7w
 【CCTV电视剧】马拉松三国英雄集结权谋与忠义的较量三国演义带你领略英雄传奇,https://www.youtube.com/watch?v=xKUou8u6Fgs
@@ -235,7 +240,7 @@
 【Eight无限】无限线上收听无限,https://www.youtube.com/watch?v=UEEz82qypHo
 【JL Music Channel】Rainy Seoul Caf,https://www.youtube.com/watch?v=VnqzUVYfJCQ
 【Hot TV】🔥🎵 #KJJadiDJ 🎧,https://www.youtube.com/watch?v=jfPMPTrfi1c
-【FOR FUN RADIO TIME Music channel】音樂不間斷陪伴讀書工作專注專屬背景音樂陪你每一天,https://www.youtube.com/watch?v=geaWl5hMHlQ
+【FOR FUN RADIO TIME Music channel】音樂不間斷陪伴讀書工作專注專屬背景音樂陪你每一天,https://www.youtube.com/watch?v=r5CBWoWZpG0
 【The Good Life Radio x Sensual Musique】Deep House Radi,https://www.youtube.com/watch?v=IkmLXvBfVv0
 【The Good Life Radio x Sensual Musique】Chill Out Music,https://www.youtube.com/watch?v=m52ynxt1mOo
 【The Good Life Radio x Sensual Musique】Chillout Lounge,https://www.youtube.com/watch?v=9UMxZofMNbA
@@ -272,11 +277,10 @@
 【ANNnewsCH】京成押上線脱線一夜明現場様子両目両目切断撤去朝,https://www.youtube.com/watch?v=BlSg3BMTRag
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】米中貿易休戦月間延長合意氏良好関係良国際日,https://www.youtube.com/watch?v=6u0vmpJ2JkU
+【日テレNEWS】民主改革会事実上解党結党月政治日,https://www.youtube.com/watch?v=ez78tpjlevg
+【日テレNEWS】私的訓練背後集中的暴行駐屯地立入判明社会日,https://www.youtube.com/watch?v=3t-B59akfBc
 【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=DTxJ-EkO44Y
-【日テレNEWS】米中貿易休戦月間延長合意氏良好関係良国際日,https://www.youtube.com/watch?v=YQlTy7wKl5E
-【日テレNEWS】高齢者医療費窓口負担結論先送年明以降引続協議政治日,https://www.youtube.com/watch?v=rOYkzpAJ6oE
-【日テレNEWS】京成押上線脱線事故一夜明事故現場様子社会日,https://www.youtube.com/watch?v=O58EACOcTlA
-【日テレNEWS】小泉防衛相通想像重大事案特別速報国会追及続陸自隊員死亡社会日,https://www.youtube.com/watch?v=Y9ZyQnddyow
 【日テレNEWS】国際日,https://www.youtube.com/watch?v=YWyJ4IdjIII
 【日テレNEWS】北海道三陸沖後発地震注意情報発表週間程度巨大地震注意避難準備防寒対策備気象日,https://www.youtube.com/watch?v=GZtVhGKPhkU
 【日テレNEWS】羽田空港日,https://www.youtube.com/watch?v=2PIdi3Xa7TY
@@ -305,7 +309,7 @@
 【연합뉴스TV】멈추지 않는 '탄핵소추 규탄,https://www.youtube.com/watch?v=4U2YyTcx3iE
 【연합뉴스TV】크리스마스 이브 추위 대신,https://www.youtube.com/watch?v=dlZP0RKTXrI
 【연합뉴스TV】24시간 현장을 전합니다 /,https://www.youtube.com/watch?v=6QZ_qc75ihU
-【JTBC News】이가혁 라이브 – "민주주의,https://www.youtube.com/watch?v=aUc9au-Uj40
+【JTBC News】뉴스룸 – 한학자 15억,https://www.youtube.com/watch?v=QDhS7R3kEI0
 【JTBC News】'정교유착' 한학자 통일교,https://www.youtube.com/watch?v=x3CIk834HKI
 【JTBC News】더불어민주당 서영교 현안 관,https://www.youtube.com/watch?v=mLBmecv7_8g
 【JTBC News】조희대 측 재판관 기피 신,https://www.youtube.com/watch?v=WmFzOPH51l0
@@ -316,17 +320,18 @@
 政論,#genre#
 【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
-【庶民大頭家】新民為殺警案正義守夜綠拿順金牌笑開懷元旦小物送御守飄帶響應安倍銅像洋流,https://www.youtube.com/watch?v=p2uFn6qBA7c
-【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=eEvMO8zGIeI
+【台灣ON AIR】晚間新聞蔣萬安出手藍白合半套黃國昌令議長投藍副議長投張志豪,https://www.youtube.com/watch?v=SnBzRD87a1o
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
-【全球大視野】川普公開指控納坦破壞新政府以色列千億軍援恐斷北京出重手家日企違規出口鎵遭重罰,https://www.youtube.com/watch?v=spbCDL5XY4k
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
+【新台派上線】晚間新聞吳克群跪迎中國老兵骨灰梁文傑認不理解照台灣習俗僅尊親屬才會跪,https://www.youtube.com/watch?v=mG7shENIMvk
 【94要客訴】三重警撞死男大生遭家屬控沒道歉劉世芳全力提供法律協助三立新聞網,https://www.youtube.com/watch?v=w6z-CUY9QTE
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
-【新聞大白話】🔴LIVE：2026.12.2,https://www.youtube.com/watch?v=VMXhH5UkNvs
+【國民大會】國民大會｜20261224,https://www.youtube.com/watch?v=WpZYIfXh2Y4
+【前進新台灣】晚間新聞中國又派艘船逼近台灣東部海域海巡署反擊了,https://www.youtube.com/watch?v=30oMJ4dpAVQ
 【哏傳媒】小時不斷電為您呈現川普喊台灣就是中國青鳥怎麼還不出征郭正亮頻道,https://www.youtube.com/watch?v=ImRNcwQIfpM
+【57爆新聞】東森晚安新聞今平安夜迎超級月亮明入冬首波寒流襲殺警逃死民眾不滿判決藍消耗司法信任台股耶誕紅重返台積電漲元,https://www.youtube.com/watch?v=MPbZCSI_X7w
 【少康戰情室】政經說政論小時互動林信吾殺警逃死劉世芳表態一定要上訴政府出律師費普發萬來了簡訊別亂點也可能是假新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
 購物,#genre#
