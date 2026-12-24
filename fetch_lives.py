@@ -523,9 +523,7 @@ MANUAL_LINKS = {
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
-    "體育,#genre#": [
-        "【getwin_sport】2026年爆米花棒球聯盟 新竹市 vs 臺北興富發,https://www.youtube.com/watch?v=LblNCHo1vZ4"
-    ],
+    "體育,#genre#": [],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
