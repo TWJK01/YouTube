@@ -493,7 +493,7 @@ MANUAL_LINKS = {
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk",
-        "【Muse木棉花】詭秘之主,https://www.youtube.com/watch?v=8jI-FMhe4ko"
+        "【Muse木棉花】世界頂尖的暗殺者轉生為異世界貴族,https://www.youtube.com/watch?v=JnIWDnqeGG8"
     ],
     "影劇,#genre#": [
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
@@ -523,11 +523,7 @@ MANUAL_LINKS = {
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
-    "體育,#genre#": [
-        "【民視新聞網】2026-27東亞超級聯賽 台北富邦勇士VS長崎維爾卡,https://www.youtube.com/watch?v=EsNLY5QgHgg",
-        "【TPBL】蝦皮購物 TPBL 2026-27 例行賽 G035 新北國王 vs. 桃園台啤永豐雲豹,https://www.youtube.com/watch?v=Md_j0jiEte8",
-        "【民視新聞網】2026-27東亞超級聯賽 東京電擊VS南戈壁野馬,https://www.youtube.com/watch?v=rXMlCk2FkWs"
-    ],
+    "體育,#genre#": [],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
