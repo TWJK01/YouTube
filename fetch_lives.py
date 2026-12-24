@@ -456,6 +456,7 @@ MANUAL_LINKS = {
         "【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw"
     ],
 	"音樂,#genre#": [
+        "【TVBS新聞】聖誕愛無限藝起來感恩(2200),https://www.youtube.com/watch?v=Z3ysjZiJZMg",
         "【周杰倫】音樂時光機,https://www.youtube.com/watch?v=q8hw5oKCDp4",
 	    "【派偉俊】音樂全天候派送,https://www.youtube.com/watch?v=fnowh-gCdd4",
         "【告五人】唱出你的人生BGM,https://www.youtube.com/watch?v=B7EliniYUrQ",		
