@@ -26,11 +26,9 @@
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
-【TVBS新聞】TVBS臨時新聞-耶誕老人送禮到哪了,https://www.youtube.com/watch?v=rreVsYnQHOc
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
-【Focus全球新聞】Focus全球臨時新聞-耶誕老人送禮到哪了,https://www.youtube.com/watch?v=nWYDJtaKPvo
 【寰宇新聞】寰宇臨時新聞-耶誕連假即將開始桃機旅運量可,https://www.youtube.com/watch?v=H5Lbe3HHg5E
 【寰宇新聞】寰宇臨時新聞-中國擬擴大限制稀土出口反制美,https://www.youtube.com/watch?v=MCou0o3QlTo
 【寰宇新聞】寰宇國際眾點,https://www.youtube.com/watch?v=Y8eZYHy8BDc
@@ -48,7 +46,6 @@
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
-【HOY資訊台】HOY資訊台晚間新聞,https://www.youtube.com/watch?v=xK8lUuXuHis
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -256,16 +253,14 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
-【ANNnewsCH】深夜最新情報厳選届朝,https://www.youtube.com/watch?v=aF3xp_bEx_c
-【ANNnewsCH】京成押上線脱線車両分割撤去日日中運転再開目指朝,https://www.youtube.com/watch?v=RJq2VU9icfA
-【ANNnewsCH】今夜年最大満月共演朝,https://www.youtube.com/watch?v=ranyNWbNOig
+【ANNnewsCH】朝最新情報厳選届朝,https://www.youtube.com/watch?v=_uH2lqECBpo
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=wQab8_FDG6c
 【ANNnewsCH】人破損車輪一部前方飛脱線車両切断撤去朝,https://www.youtube.com/watch?v=0geY_SQHRmo
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=WtYdQNbVG2s
 【日テレNEWS】私的訓練背後集中的暴行駐屯地立入判明社会日,https://www.youtube.com/watch?v=X-2fYHaCza4
 【日テレNEWS】特別防衛監察初期報告概要判明日記者会見内容公表私的訓練陸自隊員死亡政治日,https://www.youtube.com/watch?v=lPgdok-AwiU
-【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=iqw6ZmyuGgk
 【日テレNEWS】米中貿易休戦月間延長合意氏良好関係良国際日,https://www.youtube.com/watch?v=YHc12vMKI0c
 【日テレNEWS】国際日,https://www.youtube.com/watch?v=YWyJ4IdjIII
 【日テレNEWS】北海道三陸沖後発地震注意情報発表週間程度巨大地震注意避難準備防寒対策備気象日,https://www.youtube.com/watch?v=GZtVhGKPhkU
@@ -277,7 +272,7 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
-【TBS NEWS DIG Powered by JNN】最新月日,https://www.youtube.com/watch?v=qWY5BCPhOiY
+【TBS NEWS DIG Powered by JNN】朝最新情報月日,https://www.youtube.com/watch?v=-tXAW7bqNn8
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
@@ -301,7 +296,6 @@
 政論,#genre#
 【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
-【TVBS 優選頻道】耶誕老人送禮到哪了北美防空司令部追蹤原音呈現,https://www.youtube.com/watch?v=UNiB0U_snU8
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
