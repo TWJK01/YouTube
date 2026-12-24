@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-24 13:13:51
+# Last Update: 2026-12-24 13:24:45
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -414,6 +414,8 @@ https://www.youtube.com/watch?v=JS94ZmhYUHQ
 https://www.youtube.com/watch?v=8J3GmIHEdAo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/e4L2JCHy45Y/maxresdefault.jpg" group-title="體育",【WWE Vault】Best of The Att
 https://www.youtube.com/watch?v=e4L2JCHy45Y
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Z3ysjZiJZMg/maxresdefault.jpg" group-title="音樂",【TVBS新聞】聖誕愛無限藝起來感恩(2200)
+https://www.youtube.com/watch?v=Z3ysjZiJZMg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/q8hw5oKCDp4/maxresdefault.jpg" group-title="音樂",【周杰倫】音樂時光機
 https://www.youtube.com/watch?v=q8hw5oKCDp4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fnowh-gCdd4/maxresdefault.jpg" group-title="音樂",【派偉俊】音樂全天候派送
@@ -526,8 +528,10 @@ https://www.youtube.com/watch?v=0geY_SQHRmo
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6u0vmpJ2JkU/maxresdefault.jpg" group-title="國際",【日テレNEWS】米中貿易休戦月間延長合意氏良好関係良国際日
-https://www.youtube.com/watch?v=6u0vmpJ2JkU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YHc12vMKI0c/maxresdefault.jpg" group-title="國際",【日テレNEWS】米中貿易休戦月間延長合意氏良好関係良国際日
+https://www.youtube.com/watch?v=YHc12vMKI0c
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LolBbBg2qlc/maxresdefault.jpg" group-title="國際",【日テレNEWS】民主改革会事実上解党結党月政治日
+https://www.youtube.com/watch?v=LolBbBg2qlc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3t-B59akfBc/maxresdefault.jpg" group-title="國際",【日テレNEWS】私的訓練背後集中的暴行駐屯地立入判明社会日
 https://www.youtube.com/watch?v=3t-B59akfBc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DTxJ-EkO44Y/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
