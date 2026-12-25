@@ -471,7 +471,8 @@ MANUAL_LINKS = {
 		"【滾石唱片】ROCK Radio,https://www.youtube.com/watch?v=inNs_XHIOo8",
         "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
 		"【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A",		
-		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8"
+		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8",
+		"【中視新聞】苗栗耶誕城主題曲之夜(1830),https://www.youtube.com/watch?v=tvoPOsH9KkI"
     ],
     "少兒,#genre#": [
         "【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE",
