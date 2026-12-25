@@ -528,10 +528,8 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【煜清棒球直播】屏東盃曾紀恩全國青棒錦標賽8強決賽善化高中vs臺東體中,https://www.youtube.com/watch?v=aIEXdCmInhE",
         "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=Bk3C03Yt8Ls",
-        "【智林體育台】迷你棒球亞太城市邀請賽U10臺灣NEW TAIPEI CITY vs 香港HONG KONG,https://www.youtube.com/watch?v=1Jce_BOPCic",
-        "【getwin_sport】2026年爆米花棒球聯盟G2台北興富發vs新北凱撒,https://www.youtube.com/watch?v=FVBDE_TPctg"
+        "【智林體育台】迷你棒球亞太城市邀請賽U10日本MIYAKOJIMA vs 南韓SEONGNAM,https://www.youtube.com/watch?v=6qHD6jIxRhg"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
