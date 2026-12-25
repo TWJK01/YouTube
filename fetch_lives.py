@@ -449,14 +449,13 @@ MANUAL_LINKS = {
     ],
     "綜藝,#genre#": [
         "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4",
-        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=n8KgNwOdciM"
+        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=rCEnjhhgPXc"
     ],
     "政論,#genre#": [
         "【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ",
         "【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw"
     ],
 	"音樂,#genre#": [
-        "【TVBS新聞】聖誕愛無限藝起來感恩(2200),https://www.youtube.com/watch?v=Z3ysjZiJZMg",
         "【周杰倫】音樂時光機,https://www.youtube.com/watch?v=q8hw5oKCDp4",
 	    "【派偉俊】音樂全天候派送,https://www.youtube.com/watch?v=fnowh-gCdd4",
         "【告五人】唱出你的人生BGM,https://www.youtube.com/watch?v=B7EliniYUrQ",		
@@ -494,7 +493,10 @@ MANUAL_LINKS = {
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk",
-        "【Muse木棉花】世界頂尖的暗殺者轉生為異世界貴族,https://www.youtube.com/watch?v=JnIWDnqeGG8"
+        "【Muse木棉花】世界頂尖的暗殺者轉生為異世界貴族,https://www.youtube.com/watch?v=JnIWDnqeGG8",
+        "【Muse木棉花】婚姻劇毒,https://www.youtube.com/watch?v=xFGAgmONcIc",
+        "【Ani-One】小市民系列,https://www.youtube.com/watch?v=FDvvXn-q2eo",
+        "【Ani-One】貓與龍,https://www.youtube.com/watch?v=MgFDPEQZ8gs"
     ],
     "影劇,#genre#": [
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
@@ -524,7 +526,9 @@ MANUAL_LINKS = {
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
-    "體育,#genre#": [],
+    "體育,#genre#": [
+        "【智林體育台】迷你棒球亞太城市邀請賽U8新北市vs日本沖繩,https://www.youtube.com/watch?v=eFIuxsJo2KY"
+    ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
