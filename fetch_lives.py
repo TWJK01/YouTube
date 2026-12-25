@@ -527,7 +527,9 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g",
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
-        "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
+        "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk",
+        "【FAST免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=BmBjCx8_1vg",
+        "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI"
     ],
     "體育,#genre#": [],
     "風景,#genre#": [
