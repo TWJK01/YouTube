@@ -528,9 +528,8 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【智林體育台】迷你棒球亞太城市邀請賽開幕儀式,https://www.youtube.com/watch?v=3zxqSWj782w",
+        "【智林體育台】迷你棒球亞太城市邀請賽U8日本OKINAWA vs 臺灣TAICHUNG,https://www.youtube.com/watch?v=uWQvnc34Npc",
         "【煜清棒球直播】屏東盃曾紀恩全國青棒錦標賽8強決賽善化高中vs大同高中,https://www.youtube.com/watch?v=UWDLerfA7mU",
-        "【SSUtv Sports】115UBL預賽南華大學vs中信科大公開一級,https://www.youtube.com/watch?v=k0twZ-AqpIM",
         "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=Bk3C03Yt8Ls",
         "【憨三直播】115學年度大專棒球聯賽公開一級文化大學vs台鋼科大,https://www.youtube.com/watch?v=WCLX34kFxfY"
     ],
