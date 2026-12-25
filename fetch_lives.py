@@ -527,7 +527,8 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【智林體育台】迷你棒球亞太城市邀請賽U8新北市vs日本沖繩,https://www.youtube.com/watch?v=eFIuxsJo2KY"
+        "【智林體育台】迷你棒球亞太城市邀請賽U8新北市vs日本沖繩,https://www.youtube.com/watch?v=eFIuxsJo2KY",
+        "【SSUtv Sports】115UBL預賽南華大學vs中信科大公開一級,https://www.youtube.com/watch?v=k0twZ-AqpIM"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
