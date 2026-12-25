@@ -528,8 +528,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
     "體育,#genre#": [
-        "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=Bk3C03Yt8Ls",
-        "【智林體育台】迷你棒球亞太城市邀請賽U10日本MIYAKOJIMA vs 南韓SEONGNAM,https://www.youtube.com/watch?v=6qHD6jIxRhg"
+        "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=Bk3C03Yt8Ls"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
