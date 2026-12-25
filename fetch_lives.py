@@ -613,7 +613,7 @@ def extract_best_title(v_title, nickname):
             topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.sub(r"^[🔴🟢\sA-Za-z]*?(LIVE|Live|直播)\s*[／/]?\s*", "", topic.strip())
             topic = re.split(r"[｜|／/!！]", topic)[0].strip(" ！!？?。")
-            topic = re.sub(r"\s+", "", topic)[:14]
+            topic = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", re.sub(r"\s+", "", topic))[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 事件/討論型直播用標題開頭的節目標籤命名，避免跟24小時新聞台混淆
         # 例：【問題在晶片】...寰宇新聞台 -> 【寰宇新聞】寰宇問題在晶片
@@ -643,7 +643,7 @@ def extract_best_title(v_title, nickname):
             topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)[／/]\s*", "", topic.strip())
             topic = re.sub(r"^\d{4}\s*", "", topic)
             topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
-            topic = re.sub(r"\s+", "", topic)[:14]
+            topic = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", re.sub(r"\s+", "", topic))[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 開匯類談話節目按節目命名（如匯流中午來開匯），不可佔新聞台本名
         m5 = re.search(r"([\u4e00-\u9fa5]{2,6}開匯)", v_title)
@@ -654,14 +654,14 @@ def extract_best_title(v_title, nickname):
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
-            topic = re.sub(r"\s+", "", topic)[:14]
+            topic = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", re.sub(r"\s+", "", topic))[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 原音呈現型事件直播（如美股開盤原音呈現LIVE）標臨時新聞-主題，不可佔本名把24小時連播擠成編號
         if "原音呈現" in v_title and "24小時" not in v_title:
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.split(r"[｜|／/\s]", topic.strip())[0].strip(" ！!？?。")
-            topic = re.sub(r"\s+", "", topic)[:14]
+            topic = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", re.sub(r"\s+", "", topic))[:14]
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 事件直播標題以｜LIVE結尾（如國安基金...財委會審修法草案｜LIVE）標臨時新聞-主題，
         # 不可佔本名把24小時連播擠成編號；標題自帶24小時/24H的連播不套用
@@ -669,7 +669,7 @@ def extract_best_title(v_title, nickname):
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
-            topic = re.sub(r"\s+", "", topic)[:14]
+            topic = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", re.sub(r"\s+", "", topic))[:14]
             if len(topic) >= 4:
                 return f"【{display}】{base}臨時新聞-{topic}"
         # 節目/主題型直播通則：原始標題完全沒有24小時/直播/LIVE等連播標記、也沒寫頻道名，
@@ -680,7 +680,7 @@ def extract_best_title(v_title, nickname):
                 topic = re.sub(r"【[^】]*】", "", v_title)
                 # 首段太短（如「台股 輝達...」首段僅2字）時併入後續段落湊主題，避免落回本名擠編號
                 topic = re.split(r"[｜|／/]", topic.strip())[0].strip(" ！!？?。")
-                topic = re.sub(r"\s+", "", topic)[:14]
+                topic = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", re.sub(r"\s+", "", topic))[:14]
                 if len(topic) >= 4:
                     return f"【{display}】{base}臨時新聞-{topic}"
         # 東森兩條24小時連播：一條標題以EBC開頭，標EBC東森新聞區分
