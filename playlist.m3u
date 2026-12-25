@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-25 01:13:17
+# Last Update: 2026-12-25 01:32:57
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -18,6 +18,8 @@ https://www.youtube.com/watch?v=fRkNAZwF4rU
 https://www.youtube.com/watch?v=SgRKSTXk5cc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_-25RVVJANI/maxresdefault.jpg" group-title="台灣",【台灣颱風論壇】花蓮萬里溪堰塞湖
 https://www.youtube.com/watch?v=_-25RVVJANI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/of7hGYPpnoQ/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-北市議員宣誓就職正副議長藍白
+https://www.youtube.com/watch?v=of7hGYPpnoQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CQuzicYA11M/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-連任台北市長蔣萬安宣誓就職
 https://www.youtube.com/watch?v=CQuzicYA11M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EJ_Y0MogySc/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-新北議會藍綠不過半龍頭之爭登
@@ -28,14 +30,12 @@ https://www.youtube.com/watch?v=JE_pdlZKGQw
 https://www.youtube.com/watch?v=7HNarbtPsw4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CopM7yewBL8/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-🔴陳亭妃宣誓就職台南市長率妃
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CopM7yewBL8/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-陳亭妃宣誓就職台南市長率妃系
 https://www.youtube.com/watch?v=CopM7yewBL8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xnLiHTnB-HU/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-‬🔴蔣萬安連任宣誓就職台北市
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xnLiHTnB-HU/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-蔣萬安連任宣誓就職台北市議長
 https://www.youtube.com/watch?v=xnLiHTnB-HU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gBqQKJFaky8/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-🔴李四川就職新北市長張麗善任
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gBqQKJFaky8/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-李四川就職新北市長張麗善任新
 https://www.youtube.com/watch?v=gBqQKJFaky8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ReM0fi6Gi1I/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-🔴何欣純就職典禮藏彩蛋台中正
-https://www.youtube.com/watch?v=ReM0fi6Gi1I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
 https://www.youtube.com/watch?v=baDV1O5EBP0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCnaIE_SAtM/maxresdefault.jpg" group-title="台灣",【中視新聞HD】中視新聞HD
@@ -44,6 +44,8 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】華視新聞
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YU3V5_OqAFo/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-新北市議員宣誓就職！議會龍頭
+https://www.youtube.com/watch?v=YU3V5_OqAFo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XsEowFEmcnI/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-勇敢轉型新雲林！新科縣長劉建
 https://www.youtube.com/watch?v=XsEowFEmcnI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5HdQL7-2LTI/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-接棒侯友宜！黃國昌、鄭麗文出
@@ -74,8 +76,6 @@ https://www.youtube.com/watch?v=2DSY17JAao4
 https://www.youtube.com/watch?v=2gG7KmM5XCA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K4MRYd9B6KQ/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞-高雄領航、榮耀南方賴瑞隆宣誓
 https://www.youtube.com/watch?v=K4MRYd9B6KQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PJbTr2B-zuk/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞-台中迎新氣象！何欣純宣誓就職
-https://www.youtube.com/watch?v=PJbTr2B-zuk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡新聞
 https://www.youtube.com/watch?v=5n0y6b0Q25o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
@@ -84,9 +84,11 @@ https://www.youtube.com/watch?v=V1p33hqPrUk
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PIZoHz487lg/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-新任議員宣誓就職全台議會龍頭
+https://www.youtube.com/watch?v=PIZoHz487lg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CScEsKblZp8/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台縣市長今宣誓就職直擊各地
 https://www.youtube.com/watch?v=CScEsKblZp8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-🔴全台灣地震即時監測
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台灣地震即時監測
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
 https://www.youtube.com/watch?v=yeYC0mbSIOo
@@ -118,20 +120,20 @@ https://www.youtube.com/watch?v=3-6Mun5wZi4
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tZQ0ExrCcdo/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-新任新北市長李四川今日正式宣
 https://www.youtube.com/watch?v=tZQ0ExrCcdo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JeuGT9MQ8gs/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-蔣萬安北市第二任期今日正式宣
-https://www.youtube.com/watch?v=JeuGT9MQ8gs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/riLakdxuxio/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-新任台南市長陳亭妃今日正式宣
 https://www.youtube.com/watch?v=riLakdxuxio
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q3rGrzb8T4k/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-新任高雄市長賴瑞隆今日正式宣
 https://www.youtube.com/watch?v=Q3rGrzb8T4k
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o9kGIK7a5_I/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-新任台中市長何欣純今日正式宣
-https://www.youtube.com/watch?v=o9kGIK7a5_I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSON AIR
 https://www.youtube.com/watch?v=2mCSYvcfhtc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sJonaGv2vGg/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-蔣萬安宣誓就職第九屆臺北市長
+https://www.youtube.com/watch?v=sJonaGv2vGg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O2EgFpuGGgM/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-張善政連任！桃園市第四屆市長
+https://www.youtube.com/watch?v=O2EgFpuGGgM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/H5Lbe3HHg5E/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-耶誕連假即將開始桃機旅運量可
 https://www.youtube.com/watch?v=H5Lbe3HHg5E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MCou0o3QlTo/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-中國擬擴大限制稀土出口反制美
@@ -170,6 +172,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bjn7sgAl3bc/maxresdefault.jpg" group-title="台灣",【八度空间华语新闻】八度空间华语新闻
+https://www.youtube.com/watch?v=bjn7sgAl3bc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rCEnjhhgPXc/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -470,6 +474,8 @@ https://www.youtube.com/watch?v=s1Ylmj87gXY
 https://www.youtube.com/watch?v=eFIuxsJo2KY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/k0twZ-AqpIM/maxresdefault.jpg" group-title="體育",【SSUtv Sports】115UBL預賽南華大學vs中信科大公開一級
 https://www.youtube.com/watch?v=k0twZ-AqpIM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BFNRsV2c_9o/maxresdefault.jpg" group-title="體育",【getwin_sport】年爆米花棒球聯盟臺中台壽霸龍列特博生技台南亞太棒球園區成棒副球場
+https://www.youtube.com/watch?v=BFNRsV2c_9o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CZDDN6ncdpg/maxresdefault.jpg" group-title="體育",【庫泊運動賽事】年全國總統盃舉重錦標賽月日
 https://www.youtube.com/watch?v=CZDDN6ncdpg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
@@ -572,6 +578,10 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KV9YwH-FhVY/maxresdefault.jpg" group-title="國際",【ANNnewsCH】昼最新情報厳選届朝
+https://www.youtube.com/watch?v=KV9YwH-FhVY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hyBRzmk8Khk/maxresdefault.jpg" group-title="國際",【ANNnewsCH】上野厚労大臣閣議後会見朝
+https://www.youtube.com/watch?v=hyBRzmk8Khk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PqOFfajjnJ4/maxresdefault.jpg" group-title="國際",【ANNnewsCH】細野復興大臣閣議後会見朝
 https://www.youtube.com/watch?v=PqOFfajjnJ4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mK2_OpZs20c/maxresdefault.jpg" group-title="國際",【ANNnewsCH】京成押上線脱線発生日目車両分割撤去日日中運転再開目指朝
@@ -620,6 +630,8 @@ https://www.youtube.com/watch?v=u7kCTaCX_J4
 https://www.youtube.com/watch?v=Anr15FA9OCI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2f9NOSw-FqM/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2
 https://www.youtube.com/watch?v=2f9NOSw-FqM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XOyMD3A9Fpw/maxresdefault.jpg" group-title="國際",【YTN】과거 정권까지 뒤흔들었던 학
+https://www.youtube.com/watch?v=XOyMD3A9Fpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0zGYXHexwG8/maxresdefault.jpg" group-title="國際",【YTN】하늘길도 땅길도 속수무책..
 https://www.youtube.com/watch?v=0zGYXHexwG8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dJLxeq1tjx8/maxresdefault.jpg" group-title="國際",【YTN】결국 대규모 무역전쟁 다시
@@ -664,6 +676,8 @@ https://www.youtube.com/watch?v=HiI-7_jeKxo
 https://www.youtube.com/watch?v=xvbDsoLcMIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YnAtGRdnzlg/maxresdefault.jpg" group-title="政論",【新台派上線】全台縣市長今宣誓就職直擊各地交接典禮現場
 https://www.youtube.com/watch?v=YnAtGRdnzlg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uSyGefPWMIo/maxresdefault.jpg" group-title="政論",【94要客訴】新任議員宣誓就職全台議會龍頭之爭登場三立新聞網
+https://www.youtube.com/watch?v=uSyGefPWMIo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kKLaC9Q9SgA/maxresdefault.jpg" group-title="政論",【94要客訴】全台縣市長今宣誓就職直擊各地交接典禮現場三立新聞網
 https://www.youtube.com/watch?v=kKLaC9Q9SgA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
@@ -684,34 +698,26 @@ https://www.youtube.com/watch?v=8roap_LUGdo
 https://www.youtube.com/watch?v=-iXdhz39caw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mVb_oLR0ZIM/maxresdefault.jpg" group-title="政論",【新聞大白話】新任新北市長李四川今日正式宣誓就職
 https://www.youtube.com/watch?v=mVb_oLR0ZIM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ByM14BCjRDM/maxresdefault.jpg" group-title="政論",【新聞大白話】新任台南市長陳亭妃今日正式宣誓就職
-https://www.youtube.com/watch?v=ByM14BCjRDM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IKp7EYRG-dc/maxresdefault.jpg" group-title="政論",【新聞大白話】新任高雄市長賴瑞隆今日正式宣誓就職
 https://www.youtube.com/watch?v=IKp7EYRG-dc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/i8tUAdHxqso/maxresdefault.jpg" group-title="政論",【新聞大白話】新任台中市長何欣純今日正式宣誓就職
-https://www.youtube.com/watch?v=i8tUAdHxqso
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z-Yi69UWOKs/maxresdefault.jpg" group-title="政論",【中時新聞網】陳亭妃宣誓就職台南市長率妃系議員歸隊挺黨中央
 https://www.youtube.com/watch?v=z-Yi69UWOKs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nlZUhwKIjAs/maxresdefault.jpg" group-title="政論",【中時新聞網】蔣萬安連任宣誓就職台北市議長選舉動向受矚目
 https://www.youtube.com/watch?v=nlZUhwKIjAs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WcZYVV4pShc/maxresdefault.jpg" group-title="政論",【中時新聞網】李四川就職新北市長延攬張麗善任新北副市長
 https://www.youtube.com/watch?v=WcZYVV4pShc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/U02ADoPPed8/maxresdefault.jpg" group-title="政論",【中時新聞網】何欣純就職典禮藏彩蛋台中正副議長選舉登場
-https://www.youtube.com/watch?v=U02ADoPPed8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K-9QgNLLAeA/maxresdefault.jpg" group-title="政論",【中天深喉嚨】新北正副議長選舉登場陳世軒角逐副議長中天新聞
 https://www.youtube.com/watch?v=K-9QgNLLAeA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/l3aOgvNvkn8/maxresdefault.jpg" group-title="政論",【中天深喉嚨】李四川就職新北市長張麗善北漂任副手中天新聞
 https://www.youtube.com/watch?v=l3aOgvNvkn8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wCKCDVr0rRo/maxresdefault.jpg" group-title="政論",【少康戰情室】新任新北市長李四川今日正式宣誓就職
 https://www.youtube.com/watch?v=wCKCDVr0rRo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o5bxU0gSgQw/maxresdefault.jpg" group-title="政論",【少康戰情室】新任台南市長陳亭妃今日正式宣誓就職
-https://www.youtube.com/watch?v=o5bxU0gSgQw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xm39VzIrYlA/maxresdefault.jpg" group-title="政論",【少康戰情室】新任高雄市長賴瑞隆今日正式宣誓就職
 https://www.youtube.com/watch?v=Xm39VzIrYlA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OHbM-_X8xso/maxresdefault.jpg" group-title="政論",【少康戰情室】新任台中市長何欣純今日正式宣誓就職
-https://www.youtube.com/watch?v=OHbM-_X8xso
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動林信吾殺警逃死劉世芳表態一定要上訴政府出律師費普發萬來了簡訊別亂點也可能是假新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_jt7BN65UxE/maxresdefault.jpg" group-title="政論",【觀點】大戰前的一年
+https://www.youtube.com/watch?v=_jt7BN65UxE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
 https://www.youtube.com/watch?v=3RRR02WOoSY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/q_zvYwoG_YA/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
