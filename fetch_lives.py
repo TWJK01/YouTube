@@ -527,9 +527,7 @@ MANUAL_LINKS = {
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk"
     ],
-    "體育,#genre#": [
-        "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=Bk3C03Yt8Ls"
-    ],
+    "體育,#genre#": [],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
