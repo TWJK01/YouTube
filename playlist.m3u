@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-25 10:13:03
+# Last Update: 2026-12-25 10:19:32
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -70,8 +70,6 @@ https://www.youtube.com/watch?v=zA2i4wclhGU
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lhyPPlHCQ6E/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS晚間整點新聞
 https://www.youtube.com/watch?v=lhyPPlHCQ6E
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IfagB-qemkY/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS18氣象站
-https://www.youtube.com/watch?v=IfagB-qemkY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSON AIR
@@ -576,8 +574,6 @@ https://www.youtube.com/watch?v=2f9NOSw-FqM
 https://www.youtube.com/watch?v=BzOc_SpUd08
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lV5qqwIUOkM/maxresdefault.jpg" group-title="國際",【YTN】명분도 실익도 마땅치 않은데
 https://www.youtube.com/watch?v=lV5qqwIUOkM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g_boxjTv2H8/maxresdefault.jpg" group-title="國際",【YTN】기온 무려 20도나 떨어진다
-https://www.youtube.com/watch?v=g_boxjTv2H8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0zGYXHexwG8/maxresdefault.jpg" group-title="國際",【YTN】하늘길도 땅길도 속수무책..
 https://www.youtube.com/watch?v=0zGYXHexwG8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dJLxeq1tjx8/maxresdefault.jpg" group-title="國際",【YTN】결국 대규모 무역전쟁 다시
