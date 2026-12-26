@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-26 08:15:28
+# Last Update: 2026-12-26 08:34:19
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -28,8 +28,6 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】華視新聞
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ocrAMPUNT40/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-2026台北101夢想舞台音
-https://www.youtube.com/watch?v=ocrAMPUNT40
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞】民視新聞
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞】公視新聞
@@ -46,15 +44,13 @@ https://www.youtube.com/watch?v=V1p33hqPrUk
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9Y673CJQ4PM/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-寒流來襲！連假北返車潮提早湧
-https://www.youtube.com/watch?v=9Y673CJQ4PM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台灣地震即時監測
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_vmB7ehI5Ao/maxresdefault.jpg" group-title="台灣",【中天新聞】中天全球大爆卦#
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_vmB7ehI5Ao/maxresdefault.jpg" group-title="台灣",【中天新聞】中天全球大爆卦
 https://www.youtube.com/watch?v=_vmB7ehI5Ao
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u52w6yKOb0Q/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-盧秀燕"聽台灣"首站基隆拜訪
 https://www.youtube.com/watch?v=u52w6yKOb0Q
@@ -66,6 +62,8 @@ https://www.youtube.com/watch?v=u86W0HLMumM
 https://www.youtube.com/watch?v=h35yY7w2tJ4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hCX5eUA7JiY/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-遊客中心下探至5度民眾衝陽明
+https://www.youtube.com/watch?v=hCX5eUA7JiY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSON AIR
@@ -106,8 +104,6 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AuAZOFv8CbM/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台臨時新聞-有線新聞430新聞報道
-https://www.youtube.com/watch?v=AuAZOFv8CbM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rCEnjhhgPXc/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -424,8 +420,12 @@ https://www.youtube.com/watch?v=0HSnl1Kgqz0
 https://www.youtube.com/watch?v=7rw6DRI18zg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ettC9gPYkWw/maxresdefault.jpg" group-title="體育",【HOP Sports】例行賽高雄台電新北中纖企業年甲級男女排球聯賽
 https://www.youtube.com/watch?v=ettC9gPYkWw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/h9iKmDXyTmQ/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新北國王臺北台新戰神
+https://www.youtube.com/watch?v=h9iKmDXyTmQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MRdlla8miDQ/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新竹御嵿攻城獅高雄全家海神
 https://www.youtube.com/watch?v=MRdlla8miDQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RffifMcVl2Q/maxresdefault.jpg" group-title="體育",【TPVL 台灣職業排球聯盟】例行賽桃園獵光雲豹臺中連莊敢闖
+https://www.youtube.com/watch?v=RffifMcVl2Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-eTkZfkoVJc/maxresdefault.jpg" group-title="體育",【日本B聯盟】KYOTO HANNARYZ
 https://www.youtube.com/watch?v=-eTkZfkoVJc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
@@ -542,8 +542,6 @@ https://www.youtube.com/watch?v=-RogqxfnBdg
 https://www.youtube.com/watch?v=1NMZt3jS1zo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PP0Af6WDWo8/maxresdefault.jpg" group-title="國際",【ANNnewsCH】年末年始渋滞状況高速道路様子時間配信東名中央道関越道東北道朝
 https://www.youtube.com/watch?v=PP0Af6WDWo8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SRtteUo9-mg/maxresdefault.jpg" group-title="國際",【ANNnewsCH】京成押上線脱線発生日目現場様子運転再開朝
-https://www.youtube.com/watch?v=SRtteUo9-mg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Pmdk2kHf-l8/maxresdefault.jpg" group-title="國際",【ANNnewsCH】羽田空港第時間配信中朝
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
@@ -642,8 +640,6 @@ https://www.youtube.com/watch?v=HiI-7_jeKxo
 https://www.youtube.com/watch?v=xvbDsoLcMIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JaltrePMoFU/maxresdefault.jpg" group-title="政論",【新台派上線】週末不斷線精彩一次看李正皓主持三立新聞台
 https://www.youtube.com/watch?v=JaltrePMoFU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-Vi2KDwVXkY/maxresdefault.jpg" group-title="政論",【94要客訴】寒流來襲連假北返車潮提早湧現最新國道必塞路段出爐三立新聞網
-https://www.youtube.com/watch?v=-Vi2KDwVXkY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_u2G1CLdf5U/maxresdefault.jpg" group-title="政論",【94要客訴】現在不是最冷寒流凍到下週一這區低溫剩度元旦冷氣團再發威三立新聞網
 https://www.youtube.com/watch?v=_u2G1CLdf5U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OMu-GS90ZBU/maxresdefault.jpg" group-title="政論",【94要客訴】信徒文化季六西螺福興宮三立新聞網
@@ -656,6 +652,8 @@ https://www.youtube.com/watch?v=w_dqgeGTlpw
 https://www.youtube.com/watch?v=KUv6poLq4aM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WNok6ZzKLUQ/maxresdefault.jpg" group-title="政論",【新聞大白話】特報
 https://www.youtube.com/watch?v=WNok6ZzKLUQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5V72Rr-wOhI/maxresdefault.jpg" group-title="政論",【國民大會】遊客中心下探至度民眾衝陽明山等雪
+https://www.youtube.com/watch?v=5V72Rr-wOhI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sX54xcBUi88/maxresdefault.jpg" group-title="政論",【中時新聞網】粉紅超跑南下屏東大神尊齊聚東港
 https://www.youtube.com/watch?v=sX54xcBUi88
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jY7S7fipac4/maxresdefault.jpg" group-title="政論",【中天深喉嚨】盧秀燕聽台灣首站基隆拜訪謝國樑林沛祥
