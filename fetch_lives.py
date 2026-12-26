@@ -665,7 +665,7 @@ def extract_best_title(v_title, nickname):
             topic = re.sub(r"【[^】]*】", "", v_title)
             topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)[／/]\s*", "", topic.strip())
             topic = re.sub(r"^\d{4}\s*", "", topic)
-            topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
+            topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic)[0].strip(" ！!？?。")
             topic = clean_topic(topic)
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 開匯類談話節目按節目命名（如匯流中午來開匯），不可佔新聞台本名
@@ -676,7 +676,7 @@ def extract_best_title(v_title, nickname):
         if any(k in v_title for k in ("立法院", "立院")) and "24小時" not in v_title:
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
-            topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
+            topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic)[0].strip(" ！!？?。")
             topic = clean_topic(topic)
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 原音呈現型事件直播（如美股開盤原音呈現LIVE）標臨時新聞-主題，不可佔本名把24小時連播擠成編號
@@ -691,7 +691,7 @@ def extract_best_title(v_title, nickname):
         if re.search(r"[｜|]\s*(LIVE|Live|live)\s*$", v_title.strip()) and "24小時" not in v_title and "24H" not in v_title and "24h" not in v_title:
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
-            topic = re.split(r"[｜|／/]", topic)[0].strip(" ！!？?。")
+            topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic)[0].strip(" ！!？?。")
             topic = clean_topic(topic)
             if len(topic) >= 4:
                 return f"【{display}】{base}臨時新聞-{topic}"
@@ -702,7 +702,7 @@ def extract_best_title(v_title, nickname):
             if base not in v_title:
                 topic = re.sub(r"【[^】]*】", "", v_title)
                 # 首段太短（如「台股 輝達...」首段僅2字）時併入後續段落湊主題，避免落回本名擠編號
-                topic = re.split(r"[｜|／/]", topic.strip())[0].strip(" ！!？?。")
+                topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic.strip())[0].strip(" ！!？?。")
                 topic = clean_topic(topic)
                 if len(topic) >= 4:
                     return f"【{display}】{base}臨時新聞-{topic}"
