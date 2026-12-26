@@ -534,11 +534,10 @@ MANUAL_LINKS = {
         "【公視體育】2026年第七屆臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=nr3vZvlqiKY",
         "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=3vrbmT9K0is",
         "【getwin_sport】2026年第七屆臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=rDH-wQGNtBw",
-        "【運動部 Taiwan Sports】2026 NORTHWEST FINALS年終八強賽,https://www.youtube.com/watch?v=6QLiVnWaaCg",
-        "【SSUtv Sports】115UBL預賽 台鋼科大vs美和科大 公開一級,https://www.youtube.com/watch?v=Touaj_HSeJ8",
         "【getwin_sport】2026年台日高中棒球交流賽 穀保家商 vs 明治神宮 新北市新莊棒球場,https://www.youtube.com/watch?v=6rxVlH5rMGA",
         "【公視體育】2026臺日高中棒球交流賽 穀保家商 vs 神奈川聯隊,https://www.youtube.com/watch?v=DExa-ZsDowo",
-        "【智林體育台】2026迷你棒球亞太城市邀請賽 U10 FINAL 日本沖繩OKINAWA vs 臺灣NEW TAIPEI CITY,https://www.youtube.com/watch?v=U19H5bLB5dw"
+        "【智林體育台】2026迷你棒球亞太城市邀請賽 U10 FINAL 日本沖繩OKINAWA vs 臺灣NEW TAIPEI CITY,https://www.youtube.com/watch?v=U19H5bLB5dw",
+        "【四季線上4gTV】EASL東亞超級聯賽 香港東方VS桃園璞園領航猿,https://www.youtube.com/watch?v=0HSnl1Kgqz0"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
