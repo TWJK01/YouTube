@@ -538,7 +538,7 @@ MANUAL_LINKS = {
         "【SSUtv Sports】115UBL預賽 台鋼科大vs美和科大 公開一級,https://www.youtube.com/watch?v=Touaj_HSeJ8",
         "【getwin_sport】2026年台日高中棒球交流賽 穀保家商 vs 明治神宮 新北市新莊棒球場,https://www.youtube.com/watch?v=6rxVlH5rMGA",
         "【公視體育】2026臺日高中棒球交流賽 穀保家商 vs 神奈川聯隊,https://www.youtube.com/watch?v=DExa-ZsDowo",
-        "【智林體育台】2026迷你棒球亞太城市邀請賽 U10 香港HONG KONG vs 日本MIYAKOJIMA,https://www.youtube.com/watch?v=Y5IseN06GRo"
+        "【智林體育台】2026迷你棒球亞太城市邀請賽 U10 FINAL 日本沖繩OKINAWA vs 臺灣NEW TAIPEI CITY,https://www.youtube.com/watch?v=U19H5bLB5dw"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
