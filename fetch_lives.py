@@ -578,7 +578,11 @@ def clean_topic(topic):
     t = re.sub(r"(?<=[\u4e00-\u9fa5])[A-Za-z]+(?=[\u4e00-\u9fa5])", "", t)
     parts = re.split(r"[－—-]", t)
     if len(parts) > 1 and re.search(r"[\u4e00-\u9fa5]", parts[-1]):
-        t = parts[0] + parts[-1]
+        head = re.sub(r"[A-Za-z]+", "", parts[0]) if re.search(r"[\u4e00-\u9fa5]", parts[0]) else parts[0]
+        head = re.sub(r"\d{1,2}/\d{1,2}", "", head)
+        tail = re.sub(r"@.*$", "", parts[-1])
+        # 主題尾段(如金曲之夜)優先保留,太長就截前段不要截掉尾段
+        t = head[:max(0, 14 - len(tail))] + tail
     t = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", t)
     if len(t) > 14:
         t = t[:14]
