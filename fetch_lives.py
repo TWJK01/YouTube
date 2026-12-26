@@ -536,7 +536,8 @@ MANUAL_LINKS = {
         "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=3vrbmT9K0is",
         "【getwin_sport】2026年第七屆臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=rDH-wQGNtBw",
         "【智林體育台】2026迷你棒球亞太城市邀請賽 U8 FINAL 臺灣NEW TAIPEI CITY vs 臺灣TAICHUNG,https://www.youtube.com/watch?v=qC4V8L1k5dc",
-        "【getwin_sport】2026年爆米花棒球聯盟 G3 臺中台壽霸龍 vs 新北凱撒 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=bFLkE__544M"
+        "【getwin_sport】2026年爆米花棒球聯盟 G3 臺中台壽霸龍 vs 新北凱撒 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=bFLkE__544M",
+        "【運動部 Taiwan Sports】2026 NORTHWEST FINALS年終八強賽,https://www.youtube.com/watch?v=6QLiVnWaaCg"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
