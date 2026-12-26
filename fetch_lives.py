@@ -631,7 +631,8 @@ def extract_best_title(v_title, nickname):
         # Live／【標籤】事件型直播維持臨時新聞-主題；但標題帶英文24h時臨時規則不套用，
         # 節目（如寰宇【國際眾點】...24h live news）會佔本名把24小時連播擠成編號，故此時改按節目標籤命名
         had_live_slash = bool(re.match(r"^(🔴|🟢)?\s*(LIVE|Live|直播)\s*[／/]", v_title.strip()))
-        stripped = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|直播)?\s*[／/]?\s*", "", v_title.strip())
+        # 標籤前也可能有 #LIVE（如 #LIVE【54陪審團】...），# 要一併剝掉才認得到節目標籤
+        stripped = re.sub(r"^(🔴|🟢)?\s*#?\s*(LIVE|Live|直播)?\s*[／/]?\s*", "", v_title.strip())
         # 節目標籤前可能有日期（如 2026-12-24【POP撞新聞】...），先剝掉再認標籤
         stripped = re.sub(r"^\d{4}[-/]\d{1,2}[-/]\d{1,2}\s*", "", stripped)
         m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', stripped)
