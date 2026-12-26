@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-26 12:11:56
+# Last Update: 2026-12-26 12:50:31
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=SgRKSTXk5cc
 https://www.youtube.com/watch?v=_-25RVVJANI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cXpnSa2orVw/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-2026苗栗耶誕城CHILL
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cXpnSa2orVw/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-2026苗栗耶誕城今晚回聲中
 https://www.youtube.com/watch?v=cXpnSa2orVw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
 https://www.youtube.com/watch?v=baDV1O5EBP0
@@ -48,6 +48,8 @@ https://www.youtube.com/watch?v=V1p33hqPrUk
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/x0IXS5WcSLM/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-彩券開獎
+https://www.youtube.com/watch?v=x0IXS5WcSLM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台灣地震即時監測
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
@@ -62,12 +64,10 @@ https://www.youtube.com/watch?v=pqRJ5mtYwAg
 https://www.youtube.com/watch?v=WXNijwyww_I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g6QkZVw_NjI/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞風景
 https://www.youtube.com/watch?v=g6QkZVw_NjI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K0NeSu45ZVY/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-苗栗耶誕城CHILLTONI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K0NeSu45ZVY/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-苗栗耶誕城
 https://www.youtube.com/watch?v=K0NeSu45ZVY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lXqA4dzr9RY/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-台灣好行觀光巴士「追撞砂石車
-https://www.youtube.com/watch?v=lXqA4dzr9RY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hCX5eUA7JiY/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-遊客中心下探至5度民眾衝陽明
 https://www.youtube.com/watch?v=hCX5eUA7JiY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
@@ -280,6 +280,8 @@ https://www.youtube.com/watch?v=_XrgiTb4B40
 https://www.youtube.com/watch?v=HKDuzWlyGts
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1ErR9tMU9b8/maxresdefault.jpg" group-title="影劇",【GTV DRAMA English】惡作劇之吻馬拉松
 https://www.youtube.com/watch?v=1ErR9tMU9b8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cScRn-_3iRY/maxresdefault.jpg" group-title="影劇",【Vidol TV】彩券開獎
+https://www.youtube.com/watch?v=cScRn-_3iRY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6U-1OjMLKFo/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场
 https://www.youtube.com/watch?v=6U-1OjMLKFo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lGH0j_YDf7w/maxresdefault.jpg" group-title="影劇",【CCTV电视剧】大圣归来经典再现版西游记带你感受原版魅力西游记
@@ -304,8 +306,6 @@ https://www.youtube.com/watch?v=4nD6K-13eBg
 https://www.youtube.com/watch?v=vitAWknI4K4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/icKtNs2kUcY/maxresdefault.jpg" group-title="影劇",【China Zone 流金岁月】西遊記齊天大聖孫悟空降妖除魔師徒四人歷經九九八十一難修得正果流金岁月
 https://www.youtube.com/watch?v=icKtNs2kUcY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5eAU_DkkrCo/maxresdefault.jpg" group-title="影劇",【China Zone梦想剧场】The CEO Finally
-https://www.youtube.com/watch?v=5eAU_DkkrCo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EYWCfX0lNiA/maxresdefault.jpg" group-title="影劇",【乐视视频官方频道】甄嬛传小时可持续马拉松循环
 https://www.youtube.com/watch?v=EYWCfX0lNiA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MInEZiFehrU/maxresdefault.jpg" group-title="影劇",【乐视视频官方频道】芈月传小时全集循环
@@ -410,8 +410,8 @@ https://www.youtube.com/watch?v=plafD4-z-DE
 https://www.youtube.com/watch?v=dt6dEz1rDzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s1Ylmj87gXY/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴LIVE 24/7! Wiz
 https://www.youtube.com/watch?v=s1Ylmj87gXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FsKzv6sRgdg/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽伍冠捌壹鑄慕室內設計
-https://www.youtube.com/watch?v=FsKzv6sRgdg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Z_7esMzc20Y/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽南強聯隊
+https://www.youtube.com/watch?v=Z_7esMzc20Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
 https://www.youtube.com/watch?v=34fM2oQgyd4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
@@ -512,8 +512,6 @@ https://www.youtube.com/watch?v=40GqAOnQGoA
 https://www.youtube.com/watch?v=3MOrgUjiigE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4xKQcLax56Y/maxresdefault.jpg" group-title="音樂",【Dark City Sounds】Best Hip Hop &
 https://www.youtube.com/watch?v=4xKQcLax56Y
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yLymAc953o8/maxresdefault.jpg" group-title="音樂",【MEET48 Global】红蓝大对决圣诞惊喜
-https://www.youtube.com/watch?v=yLymAc953o8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ygOKjcDhdmk/maxresdefault.jpg" group-title="音樂",【MEET48 Global】不眠之夜队剧场公演
 https://www.youtube.com/watch?v=ygOKjcDhdmk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AMiWSLdPLCE/maxresdefault.jpg" group-title="音樂",【MEET48 Global】前所未有圣诞节主题公演
@@ -626,6 +624,8 @@ https://www.youtube.com/watch?v=DQN4GH6jEJ4
 https://www.youtube.com/watch?v=xvbDsoLcMIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JaltrePMoFU/maxresdefault.jpg" group-title="政論",【新台派上線】週末不斷線精彩一次看李正皓主持三立新聞台
 https://www.youtube.com/watch?v=JaltrePMoFU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5NZz71Y1vpg/maxresdefault.jpg" group-title="政論",【94要客訴】彩券開獎三立新聞網
+https://www.youtube.com/watch?v=5NZz71Y1vpg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
@@ -634,6 +634,8 @@ https://www.youtube.com/watch?v=w_dqgeGTlpw
 https://www.youtube.com/watch?v=KUv6poLq4aM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5V72Rr-wOhI/maxresdefault.jpg" group-title="政論",【國民大會】遊客中心下探至度民眾衝陽明山等雪
 https://www.youtube.com/watch?v=5V72Rr-wOhI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oSK0UrPYU5Q/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】The Most Overlo
+https://www.youtube.com/watch?v=oSK0UrPYU5Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z3nN4ofTrRk/maxresdefault.jpg" group-title="政論",【前進新台灣】本週精彩話題不斷電王偊菁主持三立新聞台
 https://www.youtube.com/watch?v=z3nN4ofTrRk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/I2gOG-p4O-g/maxresdefault.jpg" group-title="政論",【哏傳媒】甜妹的美麗日記夢響年代宋慧喬保養靠洗臉逐玉田曦薇按摩耳朵消水腫水光肌女神劉家吟逆齡美魔女王敏
