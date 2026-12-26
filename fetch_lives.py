@@ -531,9 +531,6 @@ MANUAL_LINKS = {
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
     "體育,#genre#": [
-        "【公視體育】2026年第七屆臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=nr3vZvlqiKY",
-        "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=3vrbmT9K0is",
-        "【getwin_sport】2026年第七屆臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=rDH-wQGNtBw",
         "【四季線上4gTV】EASL東亞超級聯賽 香港東方VS桃園璞園領航猿,https://www.youtube.com/watch?v=0HSnl1Kgqz0"
     ],
     "風景,#genre#": [
