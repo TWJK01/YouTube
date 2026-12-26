@@ -531,7 +531,6 @@ MANUAL_LINKS = {
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
     "體育,#genre#": [
-        "【四季線上4gTV】EASL東亞超級聯賽 香港東方VS桃園璞園領航猿,https://www.youtube.com/watch?v=0HSnl1Kgqz0"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
