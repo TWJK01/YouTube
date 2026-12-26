@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-26 10:14:05
+# Last Update: 2026-12-26 11:14:54
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -18,6 +18,8 @@ https://www.youtube.com/watch?v=fRkNAZwF4rU
 https://www.youtube.com/watch?v=SgRKSTXk5cc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_-25RVVJANI/maxresdefault.jpg" group-title="台灣",【台灣颱風論壇】花蓮萬里溪堰塞湖
 https://www.youtube.com/watch?v=_-25RVVJANI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1H0xPgNQVYM/maxresdefault.jpg" group-title="台灣",【台視新聞】台視晚間新聞
+https://www.youtube.com/watch?v=1H0xPgNQVYM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cXpnSa2orVw/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-2026苗栗耶誕城CHILL
@@ -56,8 +58,12 @@ https://www.youtube.com/watch?v=yeYC0mbSIOo
 https://www.youtube.com/watch?v=hGJkDZDchYI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gtzXMAlpPzs/maxresdefault.jpg" group-title="台灣",【中天新聞】中天辣晚報
 https://www.youtube.com/watch?v=gtzXMAlpPzs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u86W0HLMumM/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-太平山下雪了!武嶺追雪塞爆平
-https://www.youtube.com/watch?v=u86W0HLMumM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WXNijwyww_I/maxresdefault.jpg" group-title="台灣",【中天新聞】高雄林小姐
+https://www.youtube.com/watch?v=WXNijwyww_I
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g6QkZVw_NjI/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞風景
+https://www.youtube.com/watch?v=g6QkZVw_NjI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K0NeSu45ZVY/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-苗栗耶誕城CHILLTONI
+https://www.youtube.com/watch?v=K0NeSu45ZVY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CLRDCqbvqhA/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS晚間整點新聞
@@ -84,6 +90,8 @@ https://www.youtube.com/watch?v=6IquAgfvYmc
 https://www.youtube.com/watch?v=LqIMxdJiztU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bhp_V7H5QoY/maxresdefault.jpg" group-title="台灣",【新唐人亞太台】新唐人亞太台
 https://www.youtube.com/watch?v=Bhp_V7H5QoY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RqtXxZOgWoE/maxresdefault.jpg" group-title="台灣",【原視新聞】原視新聞
+https://www.youtube.com/watch?v=RqtXxZOgWoE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TZz5_-8CMoY/maxresdefault.jpg" group-title="台灣",【三大一台】三大一台
 https://www.youtube.com/watch?v=TZz5_-8CMoY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1I2iq41Akmo/maxresdefault.jpg" group-title="台灣",【東森財經】東森財經
@@ -104,8 +112,6 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ACTkHj0X_30/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台臨時新聞-有線新聞六點新聞報道
-https://www.youtube.com/watch?v=ACTkHj0X_30
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rCEnjhhgPXc/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -142,8 +148,6 @@ https://www.youtube.com/watch?v=v8MUGB4vst8
 https://www.youtube.com/watch?v=cimbpAZUjzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5sFglcMEm7I/maxresdefault.jpg" group-title="綜藝",【57怪奇物語】怪奇物語頻道小時線上精選合集
 https://www.youtube.com/watch?v=5sFglcMEm7I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cQPUQg5KVu0/maxresdefault.jpg" group-title="綜藝",【204檔案】泰國探秘佛牌加持法會
-https://www.youtube.com/watch?v=cQPUQg5KVu0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台北美食篇不間斷
 https://www.youtube.com/watch?v=xyCB4q1wM_o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xz5nXSzKQLI/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台中美食篇不間斷
@@ -154,6 +158,8 @@ https://www.youtube.com/watch?v=yInGNjLYFjI
 https://www.youtube.com/watch?v=HpcpD9-s2iM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FmNEEe7pSOE/maxresdefault.jpg" group-title="綜藝",【Lemon Films】Asian Foods 24/
 https://www.youtube.com/watch?v=FmNEEe7pSOE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g0nm_OHnbdM/maxresdefault.jpg" group-title="綜藝",【緯來新聞網】緯來新聞準時上桌最新娛樂熱搜一網打盡
+https://www.youtube.com/watch?v=g0nm_OHnbdM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WTojpv_4fjY/maxresdefault.jpg" group-title="綜藝",【KBS WORLD TV】Vibing with K-P
 https://www.youtube.com/watch?v=WTojpv_4fjY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OxQQsIvJTTU/maxresdefault.jpg" group-title="綜藝",【KBS WORLD TV】KBS KOREA On-Ai
@@ -404,16 +410,16 @@ https://www.youtube.com/watch?v=plafD4-z-DE
 https://www.youtube.com/watch?v=dt6dEz1rDzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s1Ylmj87gXY/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴LIVE 24/7! Wiz
 https://www.youtube.com/watch?v=s1Ylmj87gXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0HSnl1Kgqz0/maxresdefault.jpg" group-title="體育",【四季線上4gTV】EASL東亞超級聯賽 香港東方VS桃園璞園領航猿
-https://www.youtube.com/watch?v=0HSnl1Kgqz0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dF8Y-KO_8us/maxresdefault.jpg" group-title="少兒",【超人官方 YouTube 粵語頻道】超人狄奧第集反抗粵語版
+https://www.youtube.com/watch?v=dF8Y-KO_8us
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SEW6bncrXcM/maxresdefault.jpg" group-title="體育",【HOP Sports】例行賽義力營造臺北鯨華企業年甲級男女排球聯賽
 https://www.youtube.com/watch?v=SEW6bncrXcM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/h9iKmDXyTmQ/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新北國王臺北台新戰神
 https://www.youtube.com/watch?v=h9iKmDXyTmQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RffifMcVl2Q/maxresdefault.jpg" group-title="體育",【TPVL 台灣職業排球聯盟】例行賽桃園獵光雲豹臺中連莊敢闖
 https://www.youtube.com/watch?v=RffifMcVl2Q
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-aToI0YNhyM/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽瘋狂買球鞋亡國城
-https://www.youtube.com/watch?v=-aToI0YNhyM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FsKzv6sRgdg/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽伍冠捌壹鑄慕室內設計
+https://www.youtube.com/watch?v=FsKzv6sRgdg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
 https://www.youtube.com/watch?v=34fM2oQgyd4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
@@ -454,8 +460,6 @@ https://www.youtube.com/watch?v=-RWvpt8MWVA
 https://www.youtube.com/watch?v=burJYQlLb5A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uKtCNMUSNZ8/maxresdefault.jpg" group-title="音樂",【LiSA 】STATION
 https://www.youtube.com/watch?v=uKtCNMUSNZ8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K0NeSu45ZVY/maxresdefault.jpg" group-title="音樂",【中天電視】苗栗耶誕城金曲之夜(1830)
-https://www.youtube.com/watch?v=K0NeSu45ZVY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pQIUKeXkmB8/maxresdefault.jpg" group-title="音樂",【中視新聞】苗栗耶誕城搖滾之夜(1800)
 https://www.youtube.com/watch?v=pQIUKeXkmB8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/itvBk3ZDV2s/maxresdefault.jpg" group-title="音樂",【心动 Radio】最孤單的夜裡有你留下的聲音超好聽中文原創情歌夜晚放鬆閱讀學習助眠
@@ -516,6 +520,16 @@ https://www.youtube.com/watch?v=40GqAOnQGoA
 https://www.youtube.com/watch?v=3MOrgUjiigE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4xKQcLax56Y/maxresdefault.jpg" group-title="音樂",【Dark City Sounds】Best Hip Hop &
 https://www.youtube.com/watch?v=4xKQcLax56Y
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yLymAc953o8/maxresdefault.jpg" group-title="音樂",【MEET48 Global】红蓝大对决圣诞惊喜
+https://www.youtube.com/watch?v=yLymAc953o8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ygOKjcDhdmk/maxresdefault.jpg" group-title="音樂",【MEET48 Global】不眠之夜队剧场公演
+https://www.youtube.com/watch?v=ygOKjcDhdmk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AMiWSLdPLCE/maxresdefault.jpg" group-title="音樂",【MEET48 Global】前所未有圣诞节主题公演
+https://www.youtube.com/watch?v=AMiWSLdPLCE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-tpzFn7lriY/maxresdefault.jpg" group-title="音樂",【MEET48 Global】噻逐梦追光联合特殊公演
+https://www.youtube.com/watch?v=-tpzFn7lriY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nQIc5va_FqM/maxresdefault.jpg" group-title="音樂",【MEET48 Global】黄绿大对决
+https://www.youtube.com/watch?v=nQIc5va_FqM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pEmNWpYIBY/maxresdefault.jpg" group-title="國際",【ANNnewsCH】夜最新情報厳選届朝
@@ -592,12 +606,14 @@ https://www.youtube.com/watch?v=F83YnNmUk4g
 https://www.youtube.com/watch?v=EQs1QN8iUCc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DyjPYhwNyy0/maxresdefault.jpg" group-title="國際",【JTBC News】"춘천 되고 세종 왜 안 되
+https://www.youtube.com/watch?v=DyjPYhwNyy0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dCnogvCqsxc/maxresdefault.jpg" group-title="國際",【JTBC News】'특검 불기소' 내세운 조희
+https://www.youtube.com/watch?v=dCnogvCqsxc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CXK01zOGTsg/maxresdefault.jpg" group-title="國際",【JTBC News】따뜻한 겨울 지나 기습 한파
+https://www.youtube.com/watch?v=CXK01zOGTsg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HOEc1r3hCH0/maxresdefault.jpg" group-title="國際",【JTBC News】한동훈 무소속 의원 참석..
 https://www.youtube.com/watch?v=HOEc1r3hCH0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FsokeUN1cY0/maxresdefault.jpg" group-title="國際",【JTBC News】한국은행 노조 세종 이전
-https://www.youtube.com/watch?v=FsokeUN1cY0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZKsE1VQUrmg/maxresdefault.jpg" group-title="國際",【JTBC News】이 대통령 "핵추진잠수함 이
-https://www.youtube.com/watch?v=ZKsE1VQUrmg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
@@ -634,10 +650,8 @@ https://www.youtube.com/watch?v=5V72Rr-wOhI
 https://www.youtube.com/watch?v=98QoS5GUVsk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z3nN4ofTrRk/maxresdefault.jpg" group-title="政論",【前進新台灣】本週精彩話題不斷電王偊菁主持三立新聞台
 https://www.youtube.com/watch?v=z3nN4ofTrRk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Inc4h5Lj-Xo/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現完整版網友問答殺警不用死刑實質廢死誰在撐腰賴蔡至今神隱郭正亮頻道
-https://www.youtube.com/watch?v=Inc4h5Lj-Xo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YwtmjUliLYQ/maxresdefault.jpg" group-title="政論",【新聞龍捲風】太平山下雪了武嶺追雪塞爆平地探度
-https://www.youtube.com/watch?v=YwtmjUliLYQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ew3drTGmQg0/maxresdefault.jpg" group-title="政論",【新聞龍捲風】入夜將迎最低溫各地溫度不斷更新
+https://www.youtube.com/watch?v=Ew3drTGmQg0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動林信吾殺警逃死劉世芳表態一定要上訴政府出律師費普發萬來了簡訊別亂點也可能是假新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
