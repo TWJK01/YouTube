@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-26 02:57:40
+# Last Update: 2026-12-26 03:12:50
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -50,9 +50,9 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fDho2pREH3Q/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-藍營3顆太陽韓、盧、侯名嘴:
-https://www.youtube.com/watch?v=fDho2pREH3Q
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CdE90ssJGBM/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-光榮台北"感恩茶會鄭麗文蔣萬
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/k9R9fin1Hp4/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-寒流發威這地方下雪了！國民黨
+https://www.youtube.com/watch?v=k9R9fin1Hp4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CdE90ssJGBM/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-蔣萬安48歲生日全場沸騰！「
 https://www.youtube.com/watch?v=CdE90ssJGBM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u86W0HLMumM/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-太平山下雪了!武嶺追雪塞爆平
 https://www.youtube.com/watch?v=u86W0HLMumM
@@ -408,18 +408,20 @@ https://www.youtube.com/watch?v=rDH-wQGNtBw
 https://www.youtube.com/watch?v=qC4V8L1k5dc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bFLkE__544M/maxresdefault.jpg" group-title="體育",【getwin_sport】2026年爆米花棒球聯盟 G3 臺中台壽霸龍 vs 新北凱撒 台南亞太棒球園區成棒副球場
 https://www.youtube.com/watch?v=bFLkE__544M
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QLiVnWaaCg/maxresdefault.jpg" group-title="體育",【運動部 Taiwan Sports】2026 NORTHWEST FINALS年終八強賽
+https://www.youtube.com/watch?v=6QLiVnWaaCg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/c6GxkkEfVnc/maxresdefault.jpg" group-title="體育",【緯來體育台】奧克拉荷馬雷霆明尼蘇達灰狼賽季鎖定緯來電視網沒有畫面只有聲音
 https://www.youtube.com/watch?v=c6GxkkEfVnc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9hGf4hUAhHI/maxresdefault.jpg" group-title="體育",【getwin_sport】學年度高級中等學校籃球甲級聯賽女生組預賽外卡三新竹縣立體育館
 https://www.youtube.com/watch?v=9hGf4hUAhHI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7rw6DRI18zg/maxresdefault.jpg" group-title="體育",【庫泊運動賽事】年全國總統盃舉重錦標賽月日
 https://www.youtube.com/watch?v=7rw6DRI18zg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2oPY6OUD7A8/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽幸福驗屋龍華資網
+https://www.youtube.com/watch?v=2oPY6OUD7A8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
 https://www.youtube.com/watch?v=34fM2oQgyd4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
 https://www.youtube.com/watch?v=JS94ZmhYUHQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KOh3CpgusPE/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Greatest
-https://www.youtube.com/watch?v=KOh3CpgusPE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8J3GmIHEdAo/maxresdefault.jpg" group-title="體育",【WWE】Best of PLEs in
 https://www.youtube.com/watch?v=8J3GmIHEdAo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/e4L2JCHy45Y/maxresdefault.jpg" group-title="體育",【WWE Vault】Best of The Att
@@ -530,14 +532,14 @@ https://www.youtube.com/watch?v=SRtteUo9-mg
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/d0apc8epI3U/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
+https://www.youtube.com/watch?v=d0apc8epI3U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9WnnGIvc4ZY/maxresdefault.jpg" group-title="國際",【日テレNEWS】特別防衛監察初期報告訓練表現修正経緯判明陸自隊員死亡社会日
 https://www.youtube.com/watch?v=9WnnGIvc4ZY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Z8BkYUHCYDs/maxresdefault.jpg" group-title="國際",【日テレNEWS】来年度予算案閣議決定一般会計総額過去最大兆円超政治日
 https://www.youtube.com/watch?v=Z8BkYUHCYDs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jmE4F9Sjj44/maxresdefault.jpg" group-title="國際",【日テレNEWS】大統領中国半導体輸出規制強化法案署名中国反発関係良好氏強調国際日
 https://www.youtube.com/watch?v=jmE4F9Sjj44
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PUmSwgXNiIM/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
-https://www.youtube.com/watch?v=PUmSwgXNiIM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jxJucO4OX8s/maxresdefault.jpg" group-title="國際",【日テレNEWS】国際日
 https://www.youtube.com/watch?v=jxJucO4OX8s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2PIdi3Xa7TY/maxresdefault.jpg" group-title="國際",【日テレNEWS】羽田空港日
