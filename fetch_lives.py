@@ -472,7 +472,6 @@ MANUAL_LINKS = {
         "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
 		"【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A",		
 		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8",
-		"【中視新聞】苗栗耶誕城主題曲之夜(1830),https://www.youtube.com/watch?v=tvoPOsH9KkI",
 		"【中天電視】苗栗耶誕城金曲之夜(1830),https://www.youtube.com/watch?v=K0NeSu45ZVY",
 		"【中視新聞】苗栗耶誕城搖滾之夜(1800),https://www.youtube.com/watch?v=pQIUKeXkmB8"
     ],
@@ -527,11 +526,13 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g",
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
-        "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=4B-_rUkVvKk",
         "【FAST免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=BmBjCx8_1vg",
-        "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI"
+        "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI",
+        "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
-    "體育,#genre#": [],
+    "體育,#genre#": [
+        "【智林體育台】2026迷你棒球亞太城市邀請賽 U8 日本沖繩OKINAWA vs 臺中市TAICHUNG,https://www.youtube.com/watch?v=Ex8SL2rlF5U"
+    ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
