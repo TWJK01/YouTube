@@ -531,7 +531,11 @@ MANUAL_LINKS = {
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
     "體育,#genre#": [
-        "【智林體育台】2026迷你棒球亞太城市邀請賽 U8 日本沖繩OKINAWA vs 臺中市TAICHUNG,https://www.youtube.com/watch?v=Ex8SL2rlF5U"
+        "【智林體育台】2026迷你棒球亞太城市邀請賽 U8 日本沖繩OKINAWA vs 臺中市TAICHUNG,https://www.youtube.com/watch?v=Ex8SL2rlF5U",
+        "【SSUtv Sports】115UBL預賽 嘉義大學vs高雄大學 公開一級,https://www.youtube.com/watch?v=1BDV41uurF8",
+        "【公視體育】2026年第七屆臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=nr3vZvlqiKY",
+        "【運動部 Taiwan Sports】115年全國總統盃舉重錦標賽,https://www.youtube.com/watch?v=3vrbmT9K0is",
+        "【getwin_sport】2026年第七屆臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=rDH-wQGNtBw"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
