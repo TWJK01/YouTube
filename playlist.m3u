@@ -1,11 +1,15 @@
 #EXTM3U
-# Last Update: 2026-12-27 14:12:26
+# Last Update: 2026-12-27 14:30:31
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
 https://www.youtube.com/watch?v=nKZtpu-kq9U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qi_4frDdrHA/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027大新竹跨年晚會(1900)
 https://www.youtube.com/watch?v=qi_4frDdrHA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gPkW6v9b_Uk/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】田中斑馬跨年晚會(1900)
+https://www.youtube.com/watch?v=gPkW6v9b_Uk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nGiOWiAMjDk/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】全台跨年倒數(2300)
+https://www.youtube.com/watch?v=nGiOWiAMjDk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -266,8 +270,6 @@ https://www.youtube.com/watch?v=_XrgiTb4B40
 https://www.youtube.com/watch?v=HKDuzWlyGts
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1ErR9tMU9b8/maxresdefault.jpg" group-title="影劇",【GTV DRAMA English】惡作劇之吻馬拉松
 https://www.youtube.com/watch?v=1ErR9tMU9b8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/t2ESlSbeBvM/maxresdefault.jpg" group-title="影劇",【精选大剧】罪案实录公路惊现女尸疑点层层反转刑侦追凶直抵罪恶根源
-https://www.youtube.com/watch?v=t2ESlSbeBvM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6U-1OjMLKFo/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场
 https://www.youtube.com/watch?v=6U-1OjMLKFo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lGH0j_YDf7w/maxresdefault.jpg" group-title="影劇",【CCTV电视剧】大圣归来经典再现版西游记带你感受原版魅力西游记
@@ -506,8 +508,6 @@ https://www.youtube.com/watch?v=40GqAOnQGoA
 https://www.youtube.com/watch?v=3MOrgUjiigE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4xKQcLax56Y/maxresdefault.jpg" group-title="音樂",【Dark City Sounds】Best Hip Hop &
 https://www.youtube.com/watch?v=4xKQcLax56Y
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7aB6d1IfPIU/maxresdefault.jpg" group-title="音樂",【MEET48 Global】拾忆第四十二场
-https://www.youtube.com/watch?v=7aB6d1IfPIU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eN5rLGOWqbs/maxresdefault.jpg" group-title="國際",【ANNnewsCH】癒熱帯群夜川響昆虫声川朝
@@ -598,8 +598,6 @@ https://www.youtube.com/watch?v=DDJBr17AhwY
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
 https://www.youtube.com/watch?v=-PWMxjBgr0k
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rpDtAe7ZNSQ/maxresdefault.jpg" group-title="國際",【TVB Sitcom 處境喜劇】喜劇線上看愛回家之開心速遞滕麗名與周嘉洛探班周嘉洛吳偉豪林淑敏許家傑粵語中字
-https://www.youtube.com/watch?v=rpDtAe7ZNSQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qy5xMgcSsLI/maxresdefault.jpg" group-title="國際",【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛
 https://www.youtube.com/watch?v=qy5xMgcSsLI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-Bk_tdwVDPQ/maxresdefault.jpg" group-title="政論",【中天深喉嚨】24小時不斷電直播
