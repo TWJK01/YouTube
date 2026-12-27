@@ -440,8 +440,10 @@ CATEGORIES = {
 MANUAL_LINKS = {
     "跨年特別活動,#genre#": [
         "【東森新聞】2027閃耀新北1314跨河煙火(1900),https://www.youtube.com/watch?v=TpoWVegk_-Q",
-        "【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000),https://www.youtube.com/watch?v=nKZtpu-kq9U",
-        "【東森新聞】2027大新竹跨年晚會(1900),https://www.youtube.com/watch?v=qi_4frDdrHA"
+        "【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900),https://www.youtube.com/watch?v=nKZtpu-kq9U",
+        "【東森新聞】2027大新竹跨年晚會(1900),https://www.youtube.com/watch?v=qi_4frDdrHA",
+        "【東森新聞】田中斑馬跨年晚會(1900),https://www.youtube.com/watch?v=gPkW6v9b_Uk",
+        "【東森新聞】全台跨年倒數(2300),https://www.youtube.com/watch?v=nGiOWiAMjDk"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
