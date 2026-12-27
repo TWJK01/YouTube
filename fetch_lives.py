@@ -533,8 +533,7 @@ MANUAL_LINKS = {
     "體育,#genre#": [
         "【公視體育】臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=l7kwhUTdT5o",
         "【getwin_sport】臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=Kp25BRvDDbw",
-        "【TPBL】例行賽 G040 新北中信特攻 vs 臺北台新戰神,https://www.youtube.com/watch?v=wbTmScRnGxM",
-        "【HOP Sports】企業22年甲級男女排球聯賽 例行賽G52 新北中纖 vs 義力營造,https://www.youtube.com/watch?v=b8aUzEtOkhM"
+        "【TPBL】例行賽 G040 新北中信特攻 vs 臺北台新戰神,https://www.youtube.com/watch?v=wbTmScRnGxM"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
