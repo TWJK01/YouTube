@@ -530,13 +530,10 @@ MANUAL_LINKS = {
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
     "體育,#genre#": [
-        "【SSUtv Sports】115UBL預賽 美和科大vs中信科大,https://www.youtube.com/watch?v=OwFWb_KmwB8",
         "【公視體育】臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=l7kwhUTdT5o",
         "【getwin_sport】臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=Kp25BRvDDbw",
         "【運動部 Taiwan Sports】福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=zpD4jKhdGgs",
         "【getwin_sport】2026年爆米花棒球聯盟 G4 台灣電力 vs 臺中台壽霸龍 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=LfL4GEZE9WM",
-        "【getwin_sport】115學年度高中籃球甲級聯賽 女生組預賽 外卡五 A7 vs B2 新竹縣立體育館,https://www.youtube.com/watch?v=PWpXyHkyalI",
-        "【智林體育台】福爾摩沙盃青少棒 臺北重慶B vs 新加坡BCS,https://www.youtube.com/watch?v=lVGzQLQ7N-I",
         "【運動部 Taiwan Sports】2026 NORTHWEST FINALS年終八強賽,https://www.youtube.com/watch?v=OnfdaM7xHiw"
     ],
     "風景,#genre#": [
