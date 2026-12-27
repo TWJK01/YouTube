@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-27 00:15:31
+# Last Update: 2026-12-27 00:38:59
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(2000)
@@ -558,12 +558,10 @@ https://www.youtube.com/watch?v=CLFoFzNphjo
 https://www.youtube.com/watch?v=i9I4x3Mbki8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xefRUBATVJk/maxresdefault.jpg" group-title="國際",【연합뉴스TV】동국대·디지스트 오늘 새벽
+https://www.youtube.com/watch?v=xefRUBATVJk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS8tYq3QRwY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】올겨울 최강 한파에 호남·제
 https://www.youtube.com/watch?v=JS8tYq3QRwY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CpyQ47m-xcM/maxresdefault.jpg" group-title="國際",【연합뉴스TV】푸틴 성탄 휴전 48시간
-https://www.youtube.com/watch?v=CpyQ47m-xcM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bes_V9IIS7M/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"교복입고 행진하자" 전국
-https://www.youtube.com/watch?v=bes_V9IIS7M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BPDsuuea6tw/maxresdefault.jpg" group-title="國際",【JTBC News】'26일 0시' 되자마자 펑
