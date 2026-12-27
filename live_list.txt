@@ -31,8 +31,6 @@
 【三立新聞】三立臨時新聞-全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天臨時新聞-扶輪社感恩慈善音樂會李四川出,https://www.youtube.com/watch?v=3RcFQETJ-pU
-【中天新聞】中天臨時新聞-扶輪社感恩慈善音樂會李四川出2,https://www.youtube.com/watch?v=V5fEKQEV8-Y
 【中天新聞】中天臨時新聞-太平山霧淞美如畫20縣市防1,https://www.youtube.com/watch?v=wdqDsri8suA
 【中天新聞】中天臨時新聞-白沙屯三媽祖到屏東市天后宮入,https://www.youtube.com/watch?v=OWTh4le_igc
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
@@ -46,6 +44,7 @@
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
 【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
+【udn新聞】udn臨時新聞-柯文哲、黃國昌出席耶誕感謝祭,https://www.youtube.com/watch?v=DW-qhG3Jyp4
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
@@ -219,7 +218,6 @@
 【getwin_sport】臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=Kp25BRvDDbw
 【運動部 Taiwan Sports】福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=zpD4jKhdGgs
 【運動部 Taiwan Sports】2026 NORTHWEST FINALS年終八強賽,https://www.youtube.com/watch?v=OnfdaM7xHiw
-【智林體育台】福爾摩沙盃青少棒 新北新泰(黃) vs 臺北重慶C,https://www.youtube.com/watch?v=UWV1QBnDWto
 【SSUtv Sports】115UBL預賽 高雄大學vs輔仁大學,https://www.youtube.com/watch?v=0FdJekZXrLM
 【公視體育】2026臺日高中棒球交流賽 平鎮高中 vs 神奈川聯隊,https://www.youtube.com/watch?v=JCurs-1HI-o
 【getwin_sport】2026年台日高中棒球交流賽 平鎮高中 vs 明治神宮 新北市新莊棒球場,https://www.youtube.com/watch?v=3eOoxvRh4aE
@@ -310,7 +308,6 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
-【TBS NEWS DIG Powered by JNN】時分生放送中一部同時公開,https://www.youtube.com/watch?v=eLXU5Paa9PE
 【TBS NEWS DIG Powered by JNN】昼最新情報月日,https://www.youtube.com/watch?v=jxpA1eQBlEY
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
@@ -327,7 +324,6 @@
 【연합뉴스TV】24시간 현장을 전합니다 /,https://www.youtube.com/watch?v=6QZ_qc75ihU
 【JTBC News】장동혁 도보행진 중 '한동,https://www.youtube.com/watch?v=9meHAKifXT4
 【JTBC News】"조희대 탄핵 취소 결의안,https://www.youtube.com/watch?v=iLbJYZQC-ak
-【JTBC News】국회 탄핵소추단 법률대리인단,https://www.youtube.com/watch?v=cyr4Sz-LGog
 【JTBC News】'1년에 10억' 비위 의혹,https://www.youtube.com/watch?v=nyBZmPp_5A8
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
@@ -345,10 +341,9 @@
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
-【大新聞大爆卦】現正中,https://www.youtube.com/watch?v=eVMLjDVQvBg
+【大新聞大爆卦】藍重回執政關鍵在這字正副議長選舉綠見縫插針被白狠打臉了立委補選在野重大試金石現正中,https://www.youtube.com/watch?v=eVMLjDVQvBg
 【新聞大白話】黃國昌偕柯文哲出席與黨員歡度歲末耶誕,https://www.youtube.com/watch?v=MHowmyLXKY8
 【新聞大白話】特報,https://www.youtube.com/watch?v=OG81JWAhRCA
-【中天深喉嚨】扶輪社感恩慈善音樂會李四川出席最新中天新聞,https://www.youtube.com/watch?v=VpEOn7iAi-c
 【前進新台灣】本週精彩話題不斷電王偊菁主持三立新聞台,https://www.youtube.com/watch?v=z3nN4ofTrRk
 【哏傳媒】小時不斷電為您呈現舔美自取其辱藍白合作曙光殺警公憤爆發晶片大戰促統郭正亮頻道,https://www.youtube.com/watch?v=KPbvgIahPB0
 【新聞龍捲風】白沙屯三媽祖到屏東市天后宮入火安座祈安遶境,https://www.youtube.com/watch?v=VuBD6D7As6E
