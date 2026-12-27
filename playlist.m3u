@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-27 21:14:06
+# Last Update: 2026-12-27 22:14:10
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -96,6 +96,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rsZKHJld6FM/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台臨時新聞-有線新聞晨早新聞報道
+https://www.youtube.com/watch?v=rsZKHJld6FM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rCEnjhhgPXc/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -560,14 +562,20 @@ https://www.youtube.com/watch?v=C7L6glSpmnI
 https://www.youtube.com/watch?v=jVphPUhj93Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jRD7U6gxJBA/maxresdefault.jpg" group-title="國際",【연합뉴스TV】이 대통령 "국민의힘 독재
+https://www.youtube.com/watch?v=jRD7U6gxJBA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/63cb_Inonb8/maxresdefault.jpg" group-title="國際",【연합뉴스TV】중부·호남에 눈 1~5cm
+https://www.youtube.com/watch?v=63cb_Inonb8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jPDM3Ftbv8Y/maxresdefault.jpg" group-title="國際",【연합뉴스TV】서울 구로 5.2㎝ 눈 쌓여
+https://www.youtube.com/watch?v=jPDM3Ftbv8Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SXbUHGcPnXc/maxresdefault.jpg" group-title="國際",【연합뉴스TV】쿠바 코앞까지 이동한 미군
 https://www.youtube.com/watch?v=SXbUHGcPnXc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qeWg70i310c/maxresdefault.jpg" group-title="國際",【연합뉴스TV】낭만적인 함박눈이 출근길엔
 https://www.youtube.com/watch?v=qeWg70i310c
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GWqJelf1EB0/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 '경고' 직후 공중급
-https://www.youtube.com/watch?v=GWqJelf1EB0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0KXH2LiLCLE/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
+https://www.youtube.com/watch?v=0KXH2LiLCLE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ehDfqiw-EIQ/maxresdefault.jpg" group-title="國際",【JTBC News】'업계 최초' HBM4E 양
 https://www.youtube.com/watch?v=ehDfqiw-EIQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XlfHo6HNGo8/maxresdefault.jpg" group-title="國際",【JTBC News】"비난받아도 할 일 한다"…
