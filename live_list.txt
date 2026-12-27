@@ -20,7 +20,7 @@
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
 【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
-【大愛電視】大愛電視早安新聞一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
+【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森早安新聞,https://www.youtube.com/watch?v=RkABlkcg2Jc
@@ -36,12 +36,10 @@
 【TVBS新聞】TVBSON AIR,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
 【寰宇新聞】寰宇臨時新聞-太平山直擊！寒流凍出難得一見,https://www.youtube.com/watch?v=Phs2Lgn3CfA
-【寰宇新聞】寰宇臨時新聞-耶誕連假即將開始桃機旅運量可,https://www.youtube.com/watch?v=H5Lbe3HHg5E
 【寰宇新聞】寰宇俄烏聖誕停火,https://www.youtube.com/watch?v=Y8eZYHy8BDc
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
 【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
-【新唐人亞太台】新唐人亞太台新唐人全球晨報,https://www.youtube.com/watch?v=QsBgLxdgtuw
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
@@ -278,10 +276,10 @@
 【ANNnewsCH】年末年始渋滞状況高速道路様子時間配信東名中央道関越道東北道朝,https://www.youtube.com/watch?v=PP0Af6WDWo8
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】独自取材私的訓練企画男逮捕前主張陳述書病院運理由発覚陸自隊員死亡社会日,https://www.youtube.com/watch?v=jVqQXdom_NI
+【日テレNEWS】自民維新厳国会運営続今週閉会臨時国会与党綱渡連続参院少数与党野党声耳政治日,https://www.youtube.com/watch?v=q0lobGBgtEY
+【日テレNEWS】各地大雪悪天候空便影響便超欠航遅国際日,https://www.youtube.com/watch?v=puGHtfIWBwo
 【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=AaaMpYZZ_bI
-【日テレNEWS】自民維新厳国会運営続今週閉会臨時国会与党綱渡連続参院少数与党野党声耳政治日,https://www.youtube.com/watch?v=hX5tiDgo5yQ
-【日テレNEWS】各地大雪悪天候空便影響便超欠航遅国際日,https://www.youtube.com/watch?v=0K479z1K4pk
-【日テレNEWS】独自取材私的訓練企画男逮捕前主張陳述書病院運理由発覚陸自隊員死亡社会日,https://www.youtube.com/watch?v=X0jiUDNHaUI
 【日テレNEWS】羽田空港日,https://www.youtube.com/watch?v=2PIdi3Xa7TY
 【日テレNEWS】最新配信中日,https://www.youtube.com/watch?v=t9kwjZBLI-A
 【メ〜テレニュース】Most Recent New,https://www.youtube.com/watch?v=-C6FE2m7kX8
@@ -306,8 +304,9 @@
 【연합뉴스TV】서울 구로 5.2㎝ 눈 쌓여,https://www.youtube.com/watch?v=jPDM3Ftbv8Y
 【연합뉴스TV】쿠바 코앞까지 이동한 미군,https://www.youtube.com/watch?v=SXbUHGcPnXc
 【연합뉴스TV】낭만적인 함박눈이 출근길엔,https://www.youtube.com/watch?v=qeWg70i310c
-【연합뉴스TV】24시간 현장을 전합니다 /,https://www.youtube.com/watch?v=6QZ_qc75ihU
-【JTBC News】국민의힘 정점식 대법원장 탄,https://www.youtube.com/watch?v=rmXkzQ5oKy0
+【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】이 대통령 한은 노조위원장,https://www.youtube.com/watch?v=ovufVUnUOCA
+【JTBC News】미군 공중급유기 집결에 긴장,https://www.youtube.com/watch?v=vnMDRk2e0GM
 【JTBC News】트럼프 "대중 반도체 수출통,https://www.youtube.com/watch?v=gYjUEqRcuFM
 【JTBC News】저녁 되자 함박눈 '펑펑'…,https://www.youtube.com/watch?v=DDJBr17AhwY
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
@@ -331,6 +330,7 @@
 【少康戰情室】政經說政論小時互動林信吾殺警逃死劉世芳表態一定要上訴政府出律師費普發萬來了簡訊別亂點也可能是假新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
 購物,#genre#
+【寶島文化台】寶島文化電視台現場,https://www.youtube.com/watch?v=O0PPu2bnhzY
 【三聖電視台】三聖台灣民俗布袋戲網路節目,https://www.youtube.com/watch?v=UT3aKhdPlyI
 【桐瑛虎尾電視臺】「桐瑛虎尾電視臺」直播,https://www.youtube.com/watch?v=PpNBsBayOOk
 【momo購物一台】購物一台頻道小時線上,https://www.youtube.com/watch?v=didkukfD9QA
