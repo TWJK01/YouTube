@@ -530,7 +530,11 @@ MANUAL_LINKS = {
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
     "體育,#genre#": [
-        "【智林體育台】福爾摩沙盃青少棒 新加坡BCS vs 臺北北投,https://www.youtube.com/watch?v=mThZuowRxOs"
+        "【智林體育台】福爾摩沙盃青少棒 新加坡BCS vs 臺北北投,https://www.youtube.com/watch?v=mThZuowRxOs",
+        "【SSUtv Sports】115UBL預賽 美和科大vs中信科大,https://www.youtube.com/watch?v=OwFWb_KmwB8",
+        "【公視體育】臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=l7kwhUTdT5o",
+        "【getwin_sport】臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=Kp25BRvDDbw",
+        "【運動部 Taiwan Sports】福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=zpD4jKhdGgs"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
