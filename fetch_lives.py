@@ -534,7 +534,8 @@ MANUAL_LINKS = {
         "【SSUtv Sports】115UBL預賽 美和科大vs中信科大,https://www.youtube.com/watch?v=OwFWb_KmwB8",
         "【公視體育】臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=l7kwhUTdT5o",
         "【getwin_sport】臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=Kp25BRvDDbw",
-        "【運動部 Taiwan Sports】福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=zpD4jKhdGgs"
+        "【運動部 Taiwan Sports】福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=zpD4jKhdGgs",
+        "【getwin_sport】2026年爆米花棒球聯盟 G4 台灣電力 vs 臺中台壽霸龍 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=LfL4GEZE9WM"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
