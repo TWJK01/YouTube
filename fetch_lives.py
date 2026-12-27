@@ -533,10 +533,11 @@ MANUAL_LINKS = {
         "【公視體育】臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=l7kwhUTdT5o",
         "【getwin_sport】臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=Kp25BRvDDbw",
         "【運動部 Taiwan Sports】福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=zpD4jKhdGgs",
-        "【getwin_sport】2026年爆米花棒球聯盟 G4 台灣電力 vs 臺中台壽霸龍 台南亞太棒球園區成棒副球場,https://www.youtube.com/watch?v=LfL4GEZE9WM",
         "【運動部 Taiwan Sports】2026 NORTHWEST FINALS年終八強賽,https://www.youtube.com/watch?v=OnfdaM7xHiw",
-        "【智林體育台】福爾摩沙盃青少棒 新北新泰(紅) vs 日本調布B,https://www.youtube.com/watch?v=UWV1QBnDWto",
-        "【SSUtv Sports】115UBL預賽 高雄大學vs輔仁大學,https://www.youtube.com/watch?v=0FdJekZXrLM"
+        "【智林體育台】福爾摩沙盃青少棒 新北新泰(黃) vs 臺北重慶C,https://www.youtube.com/watch?v=UWV1QBnDWto",
+        "【SSUtv Sports】115UBL預賽 高雄大學vs輔仁大學,https://www.youtube.com/watch?v=0FdJekZXrLM",
+        "【公視體育】2026臺日高中棒球交流賽 平鎮高中 vs 神奈川聯隊,https://www.youtube.com/watch?v=JCurs-1HI-o",
+        "【getwin_sport】2026年台日高中棒球交流賽 平鎮高中 vs 明治神宮 新北市新莊棒球場,https://www.youtube.com/watch?v=3eOoxvRh4aE"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
