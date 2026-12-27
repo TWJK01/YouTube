@@ -472,7 +472,6 @@ MANUAL_LINKS = {
         "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
 		"【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A",		
 		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8",
-		"【中天電視】苗栗耶誕城金曲之夜(1830),https://www.youtube.com/watch?v=K0NeSu45ZVY",
 		"【中視新聞】苗栗耶誕城搖滾之夜(1800),https://www.youtube.com/watch?v=pQIUKeXkmB8"
     ],
     "少兒,#genre#": [
@@ -531,6 +530,7 @@ MANUAL_LINKS = {
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
     "體育,#genre#": [
+        "【智林體育台】福爾摩沙盃青少棒 新加坡BCS vs 臺北北投,https://www.youtube.com/watch?v=mThZuowRxOs"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
