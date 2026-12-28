@@ -582,11 +582,18 @@ def clean_topic(topic):
         # 主題尾段(如金曲之夜)優先保留,太長就截前段不要截掉尾段
         t = head[:max(0, 14 - len(tail))] + tail
     t = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", t)
+    # 主題中段出現句讀分隔(!/:/;)且前段已夠長時在此斷句,避免截斷切在半句或留懸空標點
+    # (如美國太空人搶救現場!冷卻泵故障、42.6%想換黨做藍民調:"從北到中")
+    msep = re.search(r"[!！:：;；]", t)
+    if msep and 8 <= msep.start() <= 14:
+        t = t[:msep.start()]
     if len(t) > 14:
         t = t[:14]
         # 截斷點落在英文單字中間就退到單字開頭,不要留半截
         if re.search(r"[A-Za-z]$", t):
             t = re.sub(r"[A-Za-z]+$", "", t)
+    # 結尾懸空標點一律剝除,不要留 :" 之類尾巴
+    t = t.rstrip(' :：!！?？。.,，、"\'「」『』()（）#')
     return t
 
 def extract_best_title(v_title, nickname):
