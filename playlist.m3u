@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-28 06:13:11
+# Last Update: 2026-12-28 06:33:06
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -22,6 +22,8 @@ https://www.youtube.com/watch?v=fRkNAZwF4rU
 https://www.youtube.com/watch?v=SgRKSTXk5cc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_-25RVVJANI/maxresdefault.jpg" group-title="台灣",【台灣颱風論壇】花蓮萬里溪堰塞湖
 https://www.youtube.com/watch?v=_-25RVVJANI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vMpi7ZrUNwE/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-國會辦公室遭檢調搜索鄭正鈐最
+https://www.youtube.com/watch?v=vMpi7ZrUNwE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
@@ -32,6 +34,8 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】華視新聞
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DMHqnmnELSs/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-京華城貪汙案！柯文哲、應曉薇
+https://www.youtube.com/watch?v=DMHqnmnELSs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞】民視新聞
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞】公視新聞
@@ -48,8 +52,6 @@ https://www.youtube.com/watch?v=5n0y6b0Q25o
 https://www.youtube.com/watch?v=V1p33hqPrUk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】EBC東森新聞
 https://www.youtube.com/watch?v=E0zhe2gkXBs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_ezLGMzr6_I/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS股票王
-https://www.youtube.com/watch?v=_ezLGMzr6_I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台灣地震即時監測
@@ -58,8 +60,6 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GtpjfrxUtq0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-42.6%想換黨做藍民調:"
-https://www.youtube.com/watch?v=GtpjfrxUtq0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1nK8hYUNCFo/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-辦公室.竹市服務處遭檢調搜索
 https://www.youtube.com/watch?v=1nK8hYUNCFo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
@@ -72,7 +72,7 @@ https://www.youtube.com/watch?v=2mCSYvcfhtc
 https://www.youtube.com/watch?v=jq0vSfoTuAU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EC9EN1oqQeI/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-美國太空人搶救現場!冷卻泵故
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EC9EN1oqQeI/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-美國太空人搶救現場
 https://www.youtube.com/watch?v=EC9EN1oqQeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WvfWrzUPrpw/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-俄情報局長:2027台海局勢
 https://www.youtube.com/watch?v=WvfWrzUPrpw
@@ -90,6 +90,8 @@ https://www.youtube.com/watch?v=kTaPuc1Xtu4
 https://www.youtube.com/watch?v=oXhyEag3ATQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bhp_V7H5QoY/maxresdefault.jpg" group-title="台灣",【新唐人亞太台】新唐人亞太台
 https://www.youtube.com/watch?v=Bhp_V7H5QoY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/l2-g4D78RKw/maxresdefault.jpg" group-title="台灣",【飛碟聯播網】飛碟有一點
+https://www.youtube.com/watch?v=l2-g4D78RKw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TZz5_-8CMoY/maxresdefault.jpg" group-title="台灣",【三大一台】三大一台
 https://www.youtube.com/watch?v=TZz5_-8CMoY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1I2iq41Akmo/maxresdefault.jpg" group-title="台灣",【東森財經】東森財經
@@ -566,8 +568,6 @@ https://www.youtube.com/watch?v=Anr15FA9OCI
 https://www.youtube.com/watch?v=2f9NOSw-FqM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hYISb6ezbRs/maxresdefault.jpg" group-title="國際",【YTN】1m 넘는 눈폭탄에 속절없이
 https://www.youtube.com/watch?v=hYISb6ezbRs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hrzB3yek8Yo/maxresdefault.jpg" group-title="國際",【YTN】올해 우주를 흔든 결정적 순
-https://www.youtube.com/watch?v=hrzB3yek8Yo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pU7SL7uit9s/maxresdefault.jpg" group-title="國際",【YTN】이 대통령 노조위원장 향해
 https://www.youtube.com/watch?v=pU7SL7uit9s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Pm7H4Y55sx8/maxresdefault.jpg" group-title="國際",【YTN】"제1도련선 넘은 중국군"…
@@ -580,16 +580,10 @@ https://www.youtube.com/watch?v=BKO0q90UfHc
 https://www.youtube.com/watch?v=aZyD6EPl6KU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OYZ2eQzSqU4/maxresdefault.jpg" group-title="國際",【연합뉴스TV】한동훈 외신기자 간담회 LI
 https://www.youtube.com/watch?v=OYZ2eQzSqU4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3_qUviq58Sk/maxresdefault.jpg" group-title="國際",【연합뉴스TV】학생총회 연말까지 70여곳
-https://www.youtube.com/watch?v=3_qUviq58Sk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4nkvoeURNAg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】김민석 '철회론'엔 징계
-https://www.youtube.com/watch?v=4nkvoeURNAg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vleU6ki89rg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】4박 5일 도보행진 마무리…
 https://www.youtube.com/watch?v=vleU6ki89rg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KXnytjHIedU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'신천지 의혹 제기' 김민석
 https://www.youtube.com/watch?v=KXnytjHIedU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K2GP81F7P2A/maxresdefault.jpg" group-title="國際",【연합뉴스TV】헌재 '조희대 탄핵' 재판
-https://www.youtube.com/watch?v=K2GP81F7P2A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/63cb_Inonb8/maxresdefault.jpg" group-title="國際",【연합뉴스TV】중부·호남에 눈 1~5cm
 https://www.youtube.com/watch?v=63cb_Inonb8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jPDM3Ftbv8Y/maxresdefault.jpg" group-title="國際",【연합뉴스TV】서울 구로 5.2㎝ 눈 쌓여
@@ -628,10 +622,8 @@ https://www.youtube.com/watch?v=XYSkOnlFads
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lCW4v2x0PLg/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】川普度提台灣就是中國綠崩潰
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lCW4v2x0PLg/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】川普度提台灣就是中國綠崩潰洋流亂流不斷幫賴清德敗票盧秀燕聯合治理侯友宜再戰苗博雅賈永婕殺警案身敗名裂
 https://www.youtube.com/watch?v=lCW4v2x0PLg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eCcpyI2bUnA/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】想換黨做藍民調從北到中都希望求變中天新聞
-https://www.youtube.com/watch?v=eCcpyI2bUnA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/R2KNG2jAG6E/maxresdefault.jpg" group-title="政論",【新聞大白話】🔴LIVE：2026.12.2
 https://www.youtube.com/watch?v=R2KNG2jAG6E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wdCKM_EgzdA/maxresdefault.jpg" group-title="政論",【前進新台灣】沈伯洋回來了小水滴準備拿春聯立委補選白搶跑逼藍綠全明星出戰藍白合不合昌嗆鄭又嗆盧昌明合體吞白營蔣萬安戰狼小內閣編織黃袍王偊菁主持
