@@ -575,7 +575,8 @@ def clean_topic(topic):
     raw = re.sub(r"^\d{4}", "", topic.strip())
     t = re.sub(r"\s+", "", raw)
     t = re.sub(r"(?<=[\u4e00-\u9fa5])[A-Za-z]+(?=[\u4e00-\u9fa5])", "", t)
-    parts = re.split(r"[－—-]", t)
+    # 英數之間的連字號(如F-35)不是主題尾段分隔,不要拆
+    parts = re.split(r"[－—]|(?<![A-Za-z0-9])-(?![0-9])", t)
     dash_tail = False
     if len(parts) > 1 and re.search(r"[\u4e00-\u9fa5]", parts[-1]):
         dash_tail = True
@@ -619,6 +620,9 @@ def clean_topic(topic):
             t = re.sub(r"[A-Za-z]+$", "", t)
     # 結尾懸空標點一律剝除,不要留 :" 之類尾巴
     t = t.rstrip(' :：!！?？。.,，、"\'「」『』()（）#')
+    # 引號不成對時剝掉殘留引號(如羅智強來給盧秀燕"秀秀"斷句後只剩開引號)
+    if t.count('"') % 2 == 1:
+        t = t.replace('"', '')
     return t
 
 def extract_best_title(v_title, nickname):
