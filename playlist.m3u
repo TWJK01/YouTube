@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-28 15:12:18
+# Last Update: 2026-12-28 15:32:12
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -50,7 +50,7 @@ https://www.youtube.com/watch?v=6DDEbSGPObY
 https://www.youtube.com/watch?v=5n0y6b0Q25o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xxgvopJ2UB0/maxresdefault.jpg" group-title="台灣",【東森新聞】東森臨時新聞-古巴外交部長宣布
 https://www.youtube.com/watch?v=xxgvopJ2UB0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森古巴宣布與美斷交
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
 https://www.youtube.com/watch?v=V1p33hqPrUk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】EBC東森新聞
 https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -66,17 +66,15 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jM_B5TVCYhw/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-美軍突襲古巴川普宣布摧毀哈瓦
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jM_B5TVCYhw/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-美軍突襲古巴川普宣布摧毀哈瓦那軍事設施
 https://www.youtube.com/watch?v=jM_B5TVCYhw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uj2C2YwUoB4/maxresdefault.jpg" group-title="台灣",【中天新聞】張老大
-https://www.youtube.com/watch?v=uj2C2YwUoB4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TBM_WrY8sM0/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-川普稱美軍打擊古巴
 https://www.youtube.com/watch?v=TBM_WrY8sM0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBSON AIR
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
 https://www.youtube.com/watch?v=2mCSYvcfhtc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
@@ -288,8 +286,6 @@ https://www.youtube.com/watch?v=_XrgiTb4B40
 https://www.youtube.com/watch?v=HKDuzWlyGts
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1ErR9tMU9b8/maxresdefault.jpg" group-title="影劇",【GTV DRAMA English】惡作劇之吻馬拉松
 https://www.youtube.com/watch?v=1ErR9tMU9b8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7zI8kGqPrpY/maxresdefault.jpg" group-title="影劇",【精选大剧】晋商风云大结局一把算盘走三晋一腔热血赴山河晋商小伙计踏乱世半生风雨书写一代传奇
-https://www.youtube.com/watch?v=7zI8kGqPrpY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nEdLqkYIEx4/maxresdefault.jpg" group-title="影劇",【精选大剧】晋商风云一把算盘走三晋一腔热血赴山河晋商小伙计踏乱世半生风雨书写一代传奇
 https://www.youtube.com/watch?v=nEdLqkYIEx4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6U-1OjMLKFo/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场
@@ -584,12 +580,12 @@ https://www.youtube.com/watch?v=Kb17CniJ9sE
 https://www.youtube.com/watch?v=Pm7H4Y55sx8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ahl6qBwQoeo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】쿠바 미국과 단교 선언…"
+https://www.youtube.com/watch?v=Ahl6qBwQoeo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z1Z9IEAt7ok/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 쿠바 공습 단행 후
 https://www.youtube.com/watch?v=z1Z9IEAt7ok
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pVjzAQB-IVo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 "더 강력한 공격"
 https://www.youtube.com/watch?v=pVjzAQB-IVo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/I2JuHc7ketw/maxresdefault.jpg" group-title="國際",【연합뉴스TV】민주 윤리심판원 김민석 대
-https://www.youtube.com/watch?v=I2JuHc7ketw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-hkWwN1qzF0/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 결국 쿠바 쳤다…앞
 https://www.youtube.com/watch?v=-hkWwN1qzF0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xW9u7nCN8yQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】美 쿠바 군시설 정밀타격…
@@ -652,7 +648,7 @@ https://www.youtube.com/watch?v=XYSkOnlFads
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AnEwvJvxlds/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】Who supports th
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AnEwvJvxlds/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】精神病友人生誰來撐謝依霖淚崩自爆罹患憂鬱症親揭媽媽躁鬱症二十年發病殘酷真相笑口常開竟是微笑憂鬱求救警訊別輕忽來賓黃宥嘉林萃芬全嘉莉
 https://www.youtube.com/watch?v=AnEwvJvxlds
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/P_3M9vPHTUY/maxresdefault.jpg" group-title="政論",【57爆新聞】古巴外交部長宣布與美國斷交川普下令開轟古巴後首露面稱美軍全面成功簽署法案記者會狠嗆古巴反擊必招致更猛烈打擊
 https://www.youtube.com/watch?v=P_3M9vPHTUY
