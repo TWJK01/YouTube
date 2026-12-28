@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-28 21:13:37
+# Last Update: 2026-12-28 22:12:38
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -96,6 +96,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wVxdcUtBuNs/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台臨時新聞-有線新聞晨早新聞報道
+https://www.youtube.com/watch?v=wVxdcUtBuNs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rCEnjhhgPXc/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -496,8 +498,6 @@ https://www.youtube.com/watch?v=4xKQcLax56Y
 https://www.youtube.com/watch?v=-RogqxfnBdg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lm0oq2SL_8c/maxresdefault.jpg" group-title="國際",【ANNnewsCH】朝最新情報厳選届朝
 https://www.youtube.com/watch?v=lm0oq2SL_8c
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1W5YuVTVQXk/maxresdefault.jpg" group-title="國際",【ANNnewsCH】深夜最新情報厳選届朝
-https://www.youtube.com/watch?v=1W5YuVTVQXk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/apyUjhx2hsE/maxresdefault.jpg" group-title="國際",【ANNnewsCH】軍事施設攻撃大統領投稿朝
 https://www.youtube.com/watch?v=apyUjhx2hsE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/v55SaNXl_nE/maxresdefault.jpg" group-title="國際",【ANNnewsCH】今季最強寒波北日本中心大雪東京都心日連続冬日元日再大荒恐朝
@@ -550,12 +550,14 @@ https://www.youtube.com/watch?v=LfquyQTEmM8
 https://www.youtube.com/watch?v=Kb17CniJ9sE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Scz8f1x0_kg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】쿠바 공습·칩 통제법 영향…
+https://www.youtube.com/watch?v=Scz8f1x0_kg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dMM2avXVN5M/maxresdefault.jpg" group-title="國際",【연합뉴스TV】맑은 하늘에 매서운 겨울 추
+https://www.youtube.com/watch?v=dMM2avXVN5M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WzsxIGpKuRE/maxresdefault.jpg" group-title="國際",【연합뉴스TV】런던부터 로마까지 "쿠바에서
 https://www.youtube.com/watch?v=WzsxIGpKuRE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ahl6qBwQoeo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】쿠바 미국과 단교 선언…"
 https://www.youtube.com/watch?v=Ahl6qBwQoeo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z1Z9IEAt7ok/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 쿠바 공습 단행 후
-https://www.youtube.com/watch?v=z1Z9IEAt7ok
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pVjzAQB-IVo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 "더 강력한 공격"
 https://www.youtube.com/watch?v=pVjzAQB-IVo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xW9u7nCN8yQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】美 쿠바 군시설 정밀타격…
@@ -564,20 +566,14 @@ https://www.youtube.com/watch?v=xW9u7nCN8yQ
 https://www.youtube.com/watch?v=cksXx3bbQ8I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QUv5zTREaIo/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
+https://www.youtube.com/watch?v=QUv5zTREaIo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5ExB1EDOJR4/maxresdefault.jpg" group-title="國際",【JTBC News】민주당 이성윤·한민수 긴급
 https://www.youtube.com/watch?v=5ExB1EDOJR4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/M8u6IZcS2FQ/maxresdefault.jpg" group-title="國際",【JTBC News】국민의힘 "독재" 반발에…이
 https://www.youtube.com/watch?v=M8u6IZcS2FQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/09aKo7UwdBg/maxresdefault.jpg" group-title="國際",【JTBC News】민주당 윤리심판원 '신천지
-https://www.youtube.com/watch?v=09aKo7UwdBg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NJtqXpkrQCM/maxresdefault.jpg" group-title="國際",【JTBC News】누가 왜 '둔덕'을…공문 보
-https://www.youtube.com/watch?v=NJtqXpkrQCM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fxkSjf-f2LA/maxresdefault.jpg" group-title="國際",【JTBC News】'독성 참깨' 200톤 수입
-https://www.youtube.com/watch?v=fxkSjf-f2LA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_xCvk1EnCQg/maxresdefault.jpg" group-title="國際",【JTBC News】쿠바 미 공습에 "정당화될
 https://www.youtube.com/watch?v=_xCvk1EnCQg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kihZXo1EJSU/maxresdefault.jpg" group-title="國際",【JTBC News】국회 측 "법원행정처 49건
-https://www.youtube.com/watch?v=kihZXo1EJSU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/c15ezwWEU6o/maxresdefault.jpg" group-title="國際",【JTBC News】트럼프 이란전 뺨맞고 쿠바
 https://www.youtube.com/watch?v=c15ezwWEU6o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
