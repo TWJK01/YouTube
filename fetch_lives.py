@@ -473,9 +473,7 @@ MANUAL_LINKS = {
 		"【滾石唱片】ROCK Radio,https://www.youtube.com/watch?v=inNs_XHIOo8",
         "【滾石唱片】金韻民歌,https://www.youtube.com/watch?v=-RWvpt8MWVA",
 		"【Timeless Music Hong Kong天碟】廣東歌超經典,https://www.youtube.com/watch?v=burJYQlLb5A",		
-		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8",
-		"【中視新聞】苗栗耶誕城搖滾之夜(1800),https://www.youtube.com/watch?v=pQIUKeXkmB8",
-		"【中天電視】苗栗耶誕城搖滾之夜(1800),https://www.youtube.com/watch?v=-7CSbAucrSQ"
+		"【LiSA 】STATION,https://www.youtube.com/watch?v=uKtCNMUSNZ8"
     ],
     "少兒,#genre#": [
         "【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE",
@@ -517,7 +515,6 @@ MANUAL_LINKS = {
         "【愛爾達綜合台】神鵰俠侶,https://www.youtube.com/watch?v=OyTd6lXP32Y",
         "【愛爾達綜合台】光芒,https://www.youtube.com/watch?v=Wsz2YuQ422g",
         "【愛爾達綜合台】九重紫,https://www.youtube.com/watch?v=ESCvRS78MBk",
-        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=bOXkmE9TzN0",
         "【四季線上4gTV】李小龍電影馬拉松,https://www.youtube.com/watch?v=ijG_cAH14Dw",
         "【四季線上4gTV】夜市人生,https://www.youtube.com/watch?v=CUmdyNBtuCw",
         "【四季線上4gTV】豬哥亮豬哥秀,https://www.youtube.com/watch?v=DFqBPb7EW5g",
@@ -533,9 +530,7 @@ MANUAL_LINKS = {
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
     "體育,#genre#": [
-        "【公視體育】臺北元坤盃國際大專七人制橄欖球邀請賽,https://www.youtube.com/watch?v=l7kwhUTdT5o",
-        "【getwin_sport】臺北元坤盃國際大專七人制橄欖球邀請賽 臺北田徑場,https://www.youtube.com/watch?v=Kp25BRvDDbw",
-        "【TPBL】例行賽 G040 新北中信特攻 vs 臺北台新戰神,https://www.youtube.com/watch?v=wbTmScRnGxM"
+        "【智林體育台】福爾摩沙盃少棒四強 CBS日本東北 vs CBS東日本,https://www.youtube.com/watch?v=X-bXT23WA9s"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
