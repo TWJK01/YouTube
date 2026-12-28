@@ -585,16 +585,31 @@ def clean_topic(topic):
         tail = re.sub(r"@.*$", "", parts[-1])
         # 主題尾段(如金曲之夜)優先保留,太長就截前段不要截掉尾段
         t = head[:max(0, 14 - len(tail))] + tail
-    t = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", t)
+    # 開頭引號/書名號要保留(如「SPARK 101 跨年光雕」),剝掉會讓斷句位置錯位、主題被切在引號內
+    t = re.sub(r"^[^\w\u4e00-\u9fa5「『《]+", "", t)
     # 原始主題的自然斷句(空白/句讀)在8-16字之間時優先在此斷,避免14字硬截切半句
     # (如藍民調42.6%支持換黨做做看 盧秀燕…、風暴中心! 美國開打了!川普宣布…、
     #  柯文哲電子手環將到期 高院審酌…);空白先被移除會失去斷句位置,故用raw找
+    # 引號/括號內的空白與句讀不是斷句(如「SPARK 101 跨年光雕」不可斷在101後)
     boundary = False
     if not dash_tail:
-        b = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", raw)
+        b = re.sub(r"^[^\w\u4e00-\u9fa5「『《]+", "", raw)
         b = re.sub(r"(?<=[\u4e00-\u9fa5])[A-Za-z]+(?=[\u4e00-\u9fa5])", "", b)
         idx = 0
+        depth = 0
         for ch in b:
+            if ch in "「『《（(":
+                depth += 1
+                idx += 1
+                continue
+            if ch in "」』》）)":
+                depth = max(0, depth - 1)
+                idx += 1
+                continue
+            if depth > 0:
+                if not ch.isspace():
+                    idx += 1
+                continue
             if ch.isspace() or ch in "!！:：;；?？":
                 if 8 <= idx <= 16:
                     t = t[:idx]
