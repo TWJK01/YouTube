@@ -572,22 +572,47 @@ FIXED_NEWS_QUALIFIERS = ["海外版", "亞洲版", "美洲版", "歐洲版", "�
 def clean_topic(topic):
     # 臨時新聞主題清理:英文單字夾在中文中間先剝掉(如苗栗耶誕城CHILL TONIGHT今晚回聽中),
     # 「－」後面的中文主題(如金曲之夜)要保留併入,截斷不可切一半英文單字
-    t = re.sub(r"^\d{4}", "", re.sub(r"\s+", "", topic))
+    raw = re.sub(r"^\d{4}", "", topic.strip())
+    t = re.sub(r"\s+", "", raw)
     t = re.sub(r"(?<=[\u4e00-\u9fa5])[A-Za-z]+(?=[\u4e00-\u9fa5])", "", t)
     parts = re.split(r"[－—-]", t)
+    dash_tail = False
     if len(parts) > 1 and re.search(r"[\u4e00-\u9fa5]", parts[-1]):
+        dash_tail = True
         head = re.sub(r"[A-Za-z]+", "", parts[0]) if re.search(r"[\u4e00-\u9fa5]", parts[0]) else parts[0]
         head = re.sub(r"\d{1,2}/\d{1,2}", "", head)
         tail = re.sub(r"@.*$", "", parts[-1])
         # 主題尾段(如金曲之夜)優先保留,太長就截前段不要截掉尾段
         t = head[:max(0, 14 - len(tail))] + tail
     t = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", t)
+    # 原始主題的自然斷句(空白/句讀)在8-16字之間時優先在此斷,避免14字硬截切半句
+    # (如藍民調42.6%支持換黨做做看 盧秀燕…、風暴中心! 美國開打了!川普宣布…、
+    #  柯文哲電子手環將到期 高院審酌…);空白先被移除會失去斷句位置,故用raw找
+    boundary = False
+    if not dash_tail:
+        b = re.sub(r"^[^\w\u4e00-\u9fa5]+", "", raw)
+        b = re.sub(r"(?<=[\u4e00-\u9fa5])[A-Za-z]+(?=[\u4e00-\u9fa5])", "", b)
+        idx = 0
+        for ch in b:
+            if ch.isspace() or ch in "!！:：;；?？":
+                if 8 <= idx <= 16:
+                    t = t[:idx]
+                    boundary = True
+                    break
+                if idx > 16:
+                    break
+                if not ch.isspace():
+                    idx += 1
+            else:
+                idx += 1
     # 主題中段出現句讀分隔(!/:/;)且前段已夠長時在此斷句,避免截斷切在半句或留懸空標點
-    # (如美國太空人搶救現場!冷卻泵故障、42.6%想換黨做藍民調:"從北到中")
-    msep = re.search(r"[!！:：;；]", t)
-    if msep and 8 <= msep.start() <= 14:
-        t = t[:msep.start()]
-    if len(t) > 14:
+    # (如美國太空人搶救現場!冷卻泵故障、42.6%想換黨做藍民調:"從北到中");逐個看,不只第一個
+    if not boundary:
+        for msep in re.finditer(r"[!！:：;；]", t):
+            if 8 <= msep.start() <= 14:
+                t = t[:msep.start()]
+                break
+    if len(t) > 14 and not boundary:
         t = t[:14]
         # 截斷點落在英文單字中間就退到單字開頭,不要留半截
         if re.search(r"[A-Za-z]$", t):
