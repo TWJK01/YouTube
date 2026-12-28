@@ -618,11 +618,17 @@ def clean_topic(topic):
         # 截斷點落在英文單字中間就退到單字開頭,不要留半截
         if re.search(r"[A-Za-z]$", t):
             t = re.sub(r"[A-Za-z]+$", "", t)
-    # 結尾懸空標點一律剝除,不要留 :" 之類尾巴
-    t = t.rstrip(' :：!！?？。.,，、"\'「」『』()（）#')
-    # 引號不成對時剝掉殘留引號(如羅智強來給盧秀燕"秀秀"斷句後只剩開引號)
+    # 結尾懸空標點一律剝除,不要留 :" 之類尾巴;成對括號/引號的收尾符號要保留
+    # (如羅智強號召「給盧秀燕秀秀」斷句後」在結尾,不可剝成只剩「)
+    t = t.rstrip(' :：!！?？。.,，、"\'#')
+    # 引號/括號不成對時剝掉殘留符號(如羅智強來給盧秀燕"秀秀"斷句後只剩開引號)
     if t.count('"') % 2 == 1:
         t = t.replace('"', '')
+    for _open, _close in (('「', '」'), ('『', '』'), ('《', '》'), ('(', ')'), ('（', '）')):
+        if t.count(_open) > t.count(_close):
+            t = t.replace(_open, '', t.count(_open) - t.count(_close))
+        elif t.count(_close) > t.count(_open):
+            t = t.replace(_close, '', t.count(_close) - t.count(_open))
     return t
 
 def extract_best_title(v_title, nickname):
