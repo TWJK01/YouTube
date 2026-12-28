@@ -529,12 +529,7 @@ MANUAL_LINKS = {
         "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI",
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
     ],
-    "體育,#genre#": [
-        "【緯來體育台】NBA Podcast 曼菲斯灰熊 vs 洛杉磯湖人,https://www.youtube.com/watch?v=ABSWJ5Qfkgk",
-        "【緯來體育台】NBA Podcast 明尼蘇達灰狼 vs 金州勇士,https://www.youtube.com/watch?v=40beFHi9PP8",
-        "【getwin_sport】爆米花棒球聯盟 G5 合作金庫 vs 台灣電力,https://www.youtube.com/watch?v=fHGSxRzxaeA",
-        "【智林體育台】福爾摩沙盃少棒四強 CBS青森岩手 vs 夢想之翼,https://www.youtube.com/watch?v=3gZb48uvIYU"
-    ],
+    "體育,#genre#": [],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
