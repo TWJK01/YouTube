@@ -614,7 +614,9 @@ def clean_topic(topic):
             if ch.isspace() or ch in "!！:：;；?？":
                 # 斷句放寬到20字:如「美軍突襲古巴 川普宣布摧毀哈瓦那軍事設施」第二段斷句在19字,
                 # 上限16會落入14字硬截、切成「…摧毀哈瓦」半個地名
-                if 8 <= idx <= 20:
+                # 空白前段以出席/參加/主持等需受詞的動詞結尾時不可在此斷句,
+                # 如「行政院長卓榮泰出席 2026商業領袖座談會」斷在出席後主題不完整,繼續往後找斷句
+                if 8 <= idx <= 20 and not (ch.isspace() and t[:idx].endswith(("出席", "參加", "主持", "拜會", "會見"))):
                     t = t[:idx]
                     boundary = True
                     break
@@ -631,8 +633,13 @@ def clean_topic(topic):
             if 8 <= msep.start() <= 14:
                 t = t[:msep.start()]
                 break
-    if len(t) > 14 and not boundary:
-        t = t[:14]
+    # 15-20字主題整句保留不硬截:14字會切半詞(如卓榮泰出席2026商業領袖座談會切成…座、
+    # 台中市長何欣純上任後首次市政會議切成…市政);超過20字才截斷,
+    # 開頭帶短標籤句讀者(如反廢死！王世堅揪受害者家屬代表赴司法院…)放寬到18字,
+    # 14字會切成「…家屬代」半個詞,其餘維持14字
+    if len(t) > 20 and not boundary:
+        cap = 18 if re.search(r"[!！:：]", t[:6]) else 14
+        t = t[:cap]
         # 截斷點落在英文單字中間就退到單字開頭,不要留半截
         if re.search(r"[A-Za-z]$", t):
             t = re.sub(r"[A-Za-z]+$", "", t)
