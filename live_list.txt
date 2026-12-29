@@ -23,7 +23,6 @@
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】鏡臨時新聞-沈伯洋直播節目第四彈,https://www.youtube.com/watch?v=xrEpY1oH3qA
-【鏡新聞】有話鏡來講,https://www.youtube.com/watch?v=ln7iti6rWDg
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -32,9 +31,10 @@
 【三立新聞】三立臨時新聞-全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】董事長開講,https://www.youtube.com/watch?v=K3tFzWcwgE8
+【中天新聞】中天臨時新聞-美軍轟古巴爆跨國示威,https://www.youtube.com/watch?v=h50W9AoV5g8
+【中天新聞】張老大,https://www.youtube.com/watch?v=eQ0A8aGl3e8
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
-【TVBS新聞】TVBS臨時新聞-中山區酒店爆衝突,https://www.youtube.com/watch?v=tC40Lz2_rcM
+【TVBS新聞】TVBS十點不一樣,https://www.youtube.com/watch?v=pPKnM9tgHPU
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
@@ -54,10 +54,10 @@
 【運通財經台】運通財經台,https://www.youtube.com/watch?v=KB_unQmF_YI
 【AI主播倪珍】AI主播倪珍氣象,https://www.youtube.com/watch?v=2F4_dwMCPCM
 【AI主播倪珍】AI主播倪珍,https://www.youtube.com/watch?v=P5T3HuQ9Dz4
+【POP Radio】鬧著玩音樂,https://www.youtube.com/watch?v=30DuDTPO-nk
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
-【HOY資訊台】HOY資訊台臨時新聞-有線新聞九點新聞報道,https://www.youtube.com/watch?v=j8jyACx_QGU
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -78,10 +78,10 @@
 【豬哥會社】馬拉松不間斷,https://www.youtube.com/watch?v=v8MUGB4vst8
 【東森綜合台】頻道小時台湾番組時間放送,https://www.youtube.com/watch?v=cimbpAZUjzw
 【57怪奇物語】怪奇物語頻道小時線上精選合集,https://www.youtube.com/watch?v=5sFglcMEm7I
+【關鍵時刻】十全老人川普打上癮嚇壞北京閃擊古巴讓中國網友狂喊幹票大的,https://www.youtube.com/watch?v=typTuhdzNeA
 【非凡大探索】台北美食篇不間斷,https://www.youtube.com/watch?v=xyCB4q1wM_o
 【非凡大探索】台中美食篇不間斷,https://www.youtube.com/watch?v=Xz5nXSzKQLI
 【非凡大探索】高雄美食篇不間斷,https://www.youtube.com/watch?v=yInGNjLYFjI
-【原視 TITV】晚點聊丨唱出人生悲與歡用歌聲說故事的人,https://www.youtube.com/watch?v=CbwWj91Gufs
 【Taste The World】BEST Street Foo,https://www.youtube.com/watch?v=HpcpD9-s2iM
 【Lemon Films】Asian Foods 24/,https://www.youtube.com/watch?v=FmNEEe7pSOE
 【KBS WORLD TV】Vibing with K-P,https://www.youtube.com/watch?v=WTojpv_4fjY
@@ -147,7 +147,6 @@
 【終極系列】終極三國小時不間斷馬拉松,https://www.youtube.com/watch?v=_XrgiTb4B40
 【終極系列】馬拉松,https://www.youtube.com/watch?v=HKDuzWlyGts
 【GTV DRAMA English】惡作劇之吻馬拉松,https://www.youtube.com/watch?v=1ErR9tMU9b8
-【精选大剧】罪案实录公路惊现女尸疑点层层反转刑侦追凶直抵罪恶根源,https://www.youtube.com/watch?v=NEgx4C6C4q0
 【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场,https://www.youtube.com/watch?v=eDx3pq9cgkY
 【华录百納熱播劇場】马拉松品味红学致敬经典高清不卡一镜到底沉浸体验百纳热播剧场,https://www.youtube.com/watch?v=bSdNEtmTkDQ
 【CCTV电视剧】大圣归来经典再现版西游记带你感受原版魅力西游记,https://www.youtube.com/watch?v=lGH0j_YDf7w
@@ -276,7 +275,6 @@
 
 國際,#genre#
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=2RXU7Ep4kWE
-【ANNnewsCH】夜最新情報厳選届朝,https://www.youtube.com/watch?v=lOR7eRO5vNw
 【ANNnewsCH】除雪作業中転落用水路発見代女性死亡年明日本海側大雪恐朝,https://www.youtube.com/watch?v=BIUuDiiMraM
 【ANNnewsCH】攻撃完全成功米大統領米軍攻撃断交表明朝,https://www.youtube.com/watch?v=xzc1AxEixXc
 【ANNnewsCH】年末年始渋滞状況高速道路様子時間配信東名中央道関越道東北道朝,https://www.youtube.com/watch?v=PP0Af6WDWo8
@@ -301,17 +299,15 @@
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2,https://www.youtube.com/watch?v=2f9NOSw-FqM
+【YTN】쿠바 공격에 북한 '촉각'…,https://www.youtube.com/watch?v=ykLXq8k92bI
 【YTN】국제사회 비판에 '맹공'…친,https://www.youtube.com/watch?v=OxR1fyTL_KY
 【YTN】쿠바 공습이 불러온 '최악의,https://www.youtube.com/watch?v=zkJqYSmIrpM
-【YTN】"쿠바 대신 트럼프가 종말,https://www.youtube.com/watch?v=U-1r53iPi5w
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
+【연합뉴스TV】쿠바 꼴 날까 겁먹은 김정은,https://www.youtube.com/watch?v=nFkFgH8CkZQ
 【연합뉴스TV】美 쿠바 공습에 K방산주 수,https://www.youtube.com/watch?v=nr3XGy-0TzI
 【연합뉴스TV】올해 장식할 '최대 7㎝',https://www.youtube.com/watch?v=xgXFvr-gWdU
-【연합뉴스TV】중국산 취미용 드론으로 美,https://www.youtube.com/watch?v=IHk--_HKbgg
-【연합뉴스TV】조희대 탄핵심판 첫 변론준비,https://www.youtube.com/watch?v=dlTyimqn8r8
 【연합뉴스TV】트럼프 쿠바 공격이 위험한,https://www.youtube.com/watch?v=MvPse_atxCM
 【연합뉴스TV】'체감 영하 29도' 심상찮,https://www.youtube.com/watch?v=ejnMhijWM9Y
-【연합뉴스TV】'조희대 탄핵심판' 첫 변론,https://www.youtube.com/watch?v=CxX86j39C6g
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
 【JTBC News】"독성 참깨 한 곳뿐" 선,https://www.youtube.com/watch?v=4DQevwvSELg
 【JTBC News】"새 해석 필요" "왜 대법,https://www.youtube.com/watch?v=iFQHONAvgPE
@@ -320,29 +316,25 @@
 【JTBC News】둔덕 고수한 그들의 '궤변',https://www.youtube.com/watch?v=O0AN0skGvFI
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
+【TVB Sitcom 處境喜劇】喜劇線上看愛回家之開心速遞李偉健與陳浚霆敘舊湯盈盈李偉健歐瑞偉陳浚霆粵語中字,https://www.youtube.com/watch?v=D0TXWjHBzr8
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=JGFSgayLB48
 
 政論,#genre#
 【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
-【台灣ON AIR】鄭正鈐涉貪籌嘸百萬保金新北檢改裁萬交保限制出境立委補選提名倒數綠營台中徵詢美女主播劉方慈藍白卻各自布局許貴雅主持,https://www.youtube.com/watch?v=ylDaYLhU6ro
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=6fZmmVk7U1o
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
-【民視讚夯】洋流新浪潮撲馬怎成政治初戀沈伯洋激不得對抗中共恐嚇招劉方慈戰台中綠營補選明拍板台南立委補選強棒王義川底定慣例鄭正鈐涉案藍委急退群詭,https://www.youtube.com/watch?v=LDSaeZFfQ3g
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
+【新台派上線】小水滴政治初戀中共眼中釘沈伯洋長期遭受中國生命威脅鄭正鈐涉向廠商收賄百萬萬交保籌無錢降保萬後交保李正皓主持,https://www.youtube.com/watch?v=O6iod2lmPko
 【新台派上線】羊年春聯印製中沈伯洋第四彈,https://www.youtube.com/watch?v=aTtkAhu4J_I
+【94要客訴】涉收國防廠商回扣萬鄭正鈐籌嘸百萬改萬交保藍委全退群傅崐萁致電關切沈伯洋專訪曝動漫怪癖今晚做手工藝黃國昌喊不選川普突然轟炸古巴,https://www.youtube.com/watch?v=r9gm301YYmo
 【94要客訴】羊年春聯印製中沈伯洋第四彈三立新聞網,https://www.youtube.com/watch?v=JPINuSAOXgc
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
 【哏傳媒】小時不斷電為您呈現川普改口別高興太早台積電再被加碼億台灣籌碼正被掏空郭正亮頻道,https://www.youtube.com/watch?v=ZB9evmTExLw
-【董事長開講】年輕人為何不挺賴清德誰選盧媽駁禮讓說川普台灣就是中國吳子嘉,https://www.youtube.com/watch?v=sRYLpSXQhnM
-【57爆新聞】東森世界日報川普打古巴黃金不漲反跌美元避險走揚美國空襲古巴盧比歐成關鍵推手范斯沉默美東炸彈氣旋發威死東岸逾萬戶停電,https://www.youtube.com/watch?v=NANPHVPk1WE
-【關鍵時刻】東森世界日報川普打古巴黃金不漲反跌美元避險走揚美國空襲古巴盧比歐成關鍵推手范斯沉默美東炸彈氣旋發威死東岸逾萬戶停電,https://www.youtube.com/watch?v=WVgu68dX-Hc
-【朱學恒的萬事通事務所】Trump: Taiwan I,https://www.youtube.com/watch?v=UdSK1oTynz4
-【頭條開講】美大城反川普全球反美大火延燒川普捅了馬蜂窩美洲之盾崩解打古巴內幕美與中能源對決大戰全球就她不罵川普完整版,https://www.youtube.com/watch?v=3cHi0aiTGiU
-【少康戰情室】陳學聖拋盧秀燕禮讓說盧侯韓三強布局國民黨提名狼煙四起,https://www.youtube.com/watch?v=CX0mNq29gqo
 【少康戰情室】政經說政論小時互動川普空襲古巴惹眾怒加墨巴罕見聯手發聲跨年夜變天轉濕冷元旦急凍天低溫探度新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
+【觀點】'26.12.29,https://www.youtube.com/watch?v=g1sIca6hdh8
 
 購物,#genre#
 【海豚多媒體】海豚綜合台線上,https://www.youtube.com/watch?v=Hk68-pKoXIo
