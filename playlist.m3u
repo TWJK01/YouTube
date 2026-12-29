@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-29 01:03:46
+# Last Update: 2026-12-29 01:15:16
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -48,14 +48,14 @@ https://www.youtube.com/watch?v=VcaAE3tQVPw
 https://www.youtube.com/watch?v=I1xEqpBLtp8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡新聞
 https://www.youtube.com/watch?v=5n0y6b0Q25o
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2GzHcNt0kvM/maxresdefault.jpg" group-title="台灣",【東森新聞】東森早安新聞
-https://www.youtube.com/watch?v=2GzHcNt0kvM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】東森新聞
 https://www.youtube.com/watch?v=V1p33hqPrUk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】EBC東森新聞
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/29nCkrvuFNo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立今天立院說什麼
+https://www.youtube.com/watch?v=29nCkrvuFNo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台灣地震即時監測
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
@@ -90,10 +90,14 @@ https://www.youtube.com/watch?v=w87VGpgd90U
 https://www.youtube.com/watch?v=6IquAgfvYmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LqIMxdJiztU/maxresdefault.jpg" group-title="台灣",【寰宇全視界】寰宇全視界
 https://www.youtube.com/watch?v=LqIMxdJiztU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ODunYpCwCZo/maxresdefault.jpg" group-title="台灣",【udn新聞】udn臨時新聞-李四川出席圓通禪寺建寺百年祈
+https://www.youtube.com/watch?v=ODunYpCwCZo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bARwPjBIWM4/maxresdefault.jpg" group-title="台灣",【匯流新聞】匯流臨時新聞-立法院施政總質詢
 https://www.youtube.com/watch?v=bARwPjBIWM4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bhp_V7H5QoY/maxresdefault.jpg" group-title="台灣",【新唐人亞太台】新唐人亞太台
 https://www.youtube.com/watch?v=Bhp_V7H5QoY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0zpSVh54wsc/maxresdefault.jpg" group-title="台灣",【飛碟聯播網】生活同樂會
+https://www.youtube.com/watch?v=0zpSVh54wsc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TZz5_-8CMoY/maxresdefault.jpg" group-title="台灣",【三大一台】三大一台
 https://www.youtube.com/watch?v=TZz5_-8CMoY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1I2iq41Akmo/maxresdefault.jpg" group-title="台灣",【東森財經】東森財經
@@ -588,14 +592,12 @@ https://www.youtube.com/watch?v=WzsxIGpKuRE
 https://www.youtube.com/watch?v=pVjzAQB-IVo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bes-AFb__Js/maxresdefault.jpg" group-title="國際",【JTBC News】국회 과방위 전체회의...개
-https://www.youtube.com/watch?v=Bes-AFb__Js
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5__hKA4CvUQ/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 조희대 대법원
 https://www.youtube.com/watch?v=5__hKA4CvUQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bes-AFb__Js/maxresdefault.jpg" group-title="國際",【JTBC News】국회 과방위 전체회의...개
+https://www.youtube.com/watch?v=Bes-AFb__Js
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kl3lxSjeHzE/maxresdefault.jpg" group-title="國際",【JTBC News】이재명 대통령 주재 제56
 https://www.youtube.com/watch?v=kl3lxSjeHzE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyelqKNglE4/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 원내대책회의 /
-https://www.youtube.com/watch?v=xyelqKNglE4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WWhHjg3Ws3w/maxresdefault.jpg" group-title="國際",【JTBC News】12·29 무안공항 제주항공
 https://www.youtube.com/watch?v=WWhHjg3Ws3w
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q74BUF75ERY/maxresdefault.jpg" group-title="國際",【JTBC News】한밤중 쿠바 '기습' 타격…
@@ -614,6 +616,8 @@ https://www.youtube.com/watch?v=JGFSgayLB48
 https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/X0BOVVeUKDw/maxresdefault.jpg" group-title="政論",【94要客訴】政論24小時不斷電
 https://www.youtube.com/watch?v=X0BOVVeUKDw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/i1EEge03MDw/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】美國洛杉磯反戰示威民眾抗議空襲古巴原音呈現
+https://www.youtube.com/watch?v=i1EEge03MDw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6fZmmVk7U1o/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞
 https://www.youtube.com/watch?v=6fZmmVk7U1o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
@@ -622,6 +626,8 @@ https://www.youtube.com/watch?v=HiI-7_jeKxo
 https://www.youtube.com/watch?v=OeSj1iw1WP0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6Temgj6sYuc/maxresdefault.jpg" group-title="政論",【94要客訴】國會第一現場立法院麥克風開放中國民黨立委鄭正鈐疑涉貪遭搜索約談凌晨移送複訊發聲吐句
+https://www.youtube.com/watch?v=6Temgj6sYuc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
@@ -630,6 +636,8 @@ https://www.youtube.com/watch?v=w_dqgeGTlpw
 https://www.youtube.com/watch?v=KUv6poLq4aM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6Fl8hlEm-NU/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】審計長報告年總決算審核並備詢立法院現場最新中天新聞
 https://www.youtube.com/watch?v=6Fl8hlEm-NU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tXajcy-XMdo/maxresdefault.jpg" group-title="政論",【中時新聞網】古巴宣布與美國斷交限期美外交官離境
+https://www.youtube.com/watch?v=tXajcy-XMdo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UMrLtNX7WBY/maxresdefault.jpg" group-title="政論",【頭條開講】美國對古巴動武全球震動川普不排除再出手直擊全球掀抗議浪潮
 https://www.youtube.com/watch?v=UMrLtNX7WBY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動徐永明合體黃國昌宣布加入民眾黨川普再稱晶片在中國製造拒簽晶片法案疑向北京示好新聞大白話國民大會國民開小會
