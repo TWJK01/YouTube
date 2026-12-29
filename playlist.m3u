@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-29 21:12:32
+# Last Update: 2026-12-29 22:11:34
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -100,6 +100,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3NyPuWczVnk/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台臨時新聞-有線新聞晨早新聞報道
+https://www.youtube.com/watch?v=3NyPuWczVnk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rCEnjhhgPXc/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -568,16 +570,24 @@ https://www.youtube.com/watch?v=OxR1fyTL_KY
 https://www.youtube.com/watch?v=zkJqYSmIrpM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/74X4iQW3mrs/maxresdefault.jpg" group-title="國際",【연합뉴스TV】엔비디아·마이크론 급락에 구
+https://www.youtube.com/watch?v=74X4iQW3mrs
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zNOhVecNECA/maxresdefault.jpg" group-title="國際",【연합뉴스TV】김정은 "한국 무조건 배척
+https://www.youtube.com/watch?v=zNOhVecNECA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gV_j-1nKs24/maxresdefault.jpg" group-title="國際",【연합뉴스TV】김정은 '쿠바공격' 美 비
+https://www.youtube.com/watch?v=gV_j-1nKs24
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CoVvG3vJXIU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"먹을 것도 전기도 없다"…
 https://www.youtube.com/watch?v=CoVvG3vJXIU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nFkFgH8CkZQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】쿠바 꼴 날까 겁먹은 김정은
 https://www.youtube.com/watch?v=nFkFgH8CkZQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xgXFvr-gWdU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】올해 장식할 '최대 7㎝'
 https://www.youtube.com/watch?v=xgXFvr-gWdU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MvPse_atxCM/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 쿠바 공격이 위험한
-https://www.youtube.com/watch?v=MvPse_atxCM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9MSn5q01o2U/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
+https://www.youtube.com/watch?v=9MSn5q01o2U
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/okLlnVv3lgU/maxresdefault.jpg" group-title="國際",【JTBC News】국회 본회의 / JTBC N
+https://www.youtube.com/watch?v=okLlnVv3lgU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4DQevwvSELg/maxresdefault.jpg" group-title="國際",【JTBC News】"독성 참깨 한 곳뿐" 선
 https://www.youtube.com/watch?v=4DQevwvSELg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iFQHONAvgPE/maxresdefault.jpg" group-title="國際",【JTBC News】"새 해석 필요" "왜 대법
