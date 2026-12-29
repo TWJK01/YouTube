@@ -496,9 +496,9 @@ MANUAL_LINKS = {
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk",
         "【Muse木棉花】世界頂尖的暗殺者轉生為異世界貴族,https://www.youtube.com/watch?v=JnIWDnqeGG8",
-        "【Muse木棉花】婚姻劇毒,https://www.youtube.com/watch?v=xFGAgmONcIc",
         "【Ani-One】小市民系列,https://www.youtube.com/watch?v=FDvvXn-q2eo",
-        "【Ani-One】貓與龍,https://www.youtube.com/watch?v=MgFDPEQZ8gs"
+        "【Ani-One】貓與龍,https://www.youtube.com/watch?v=MgFDPEQZ8gs",
+        "【Muse木棉花】一拳超人,https://www.youtube.com/watch?v=nrL84p1rYTE"
     ],
     "影劇,#genre#": [
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
@@ -522,12 +522,13 @@ MANUAL_LINKS = {
         "【中天快點看劇】錦繡南歌,https://www.youtube.com/live/lLJdt9I2JEA",
         "【中天快點看劇】這一秒過火,https://www.youtube.com/live/b3YONRF5LUI",
         "【中天快點看劇】香蜜沉沉燼如霜,https://www.youtube.com/live/iP7T4Om1T-w?si=rFcmgvWjvFntMMxR",
-        "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=MnGcjoHGesU",
         "【華視懷舊頻道】阿滿,https://www.youtube.com/watch?v=vVSA0tF0t0g",
         "【龍華電視】三國,https://www.youtube.com/watch?v=jbbfCE_BspI",
         "【FAST免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=BmBjCx8_1vg",
         "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI",
-        "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0"
+        "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0",
+        "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU",
+        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
     ],
     "體育,#genre#": [],
     "風景,#genre#": [
