@@ -531,7 +531,6 @@ MANUAL_LINKS = {
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
     ],
     "體育,#genre#": [
-        "【柯氏撞球】7打7團隊賽 台越交流賽第三天 英雄傳承撞球學院,https://www.youtube.com/watch?v=vk5BIV-s1sI"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
