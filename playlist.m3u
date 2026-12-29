@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-29 17:11:05
+# Last Update: 2026-12-29 21:12:32
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -142,6 +142,8 @@ https://www.youtube.com/watch?v=xyCB4q1wM_o
 https://www.youtube.com/watch?v=Xz5nXSzKQLI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yInGNjLYFjI/maxresdefault.jpg" group-title="綜藝",【非凡大探索】高雄美食篇不間斷
 https://www.youtube.com/watch?v=yInGNjLYFjI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KSG9z-sJxEc/maxresdefault.jpg" group-title="綜藝",【寶島神很大】丙午年新北拱心宮白沙屯媽祖聯誼會謁祖進香謁祖進香首日第一場
+https://www.youtube.com/watch?v=KSG9z-sJxEc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HpcpD9-s2iM/maxresdefault.jpg" group-title="綜藝",【Taste The World】BEST Street Foo
 https://www.youtube.com/watch?v=HpcpD9-s2iM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FmNEEe7pSOE/maxresdefault.jpg" group-title="綜藝",【Lemon Films】Asian Foods 24/
@@ -506,8 +508,8 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/c_fFkLfM1f0/maxresdefault.jpg" group-title="國際",【ANNnewsCH】深夜最新情報厳選届朝
-https://www.youtube.com/watch?v=c_fFkLfM1f0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aNlzQzxejU8/maxresdefault.jpg" group-title="國際",【ANNnewsCH】朝最新情報厳選届朝
+https://www.youtube.com/watch?v=aNlzQzxejU8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2RXU7Ep4kWE/maxresdefault.jpg" group-title="國際",【ANNnewsCH】癒熱帯群夜川響昆虫声川朝
 https://www.youtube.com/watch?v=2RXU7Ep4kWE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BIUuDiiMraM/maxresdefault.jpg" group-title="國際",【ANNnewsCH】除雪作業中転落用水路発見代女性死亡年明日本海側大雪恐朝
@@ -520,6 +522,8 @@ https://www.youtube.com/watch?v=PP0Af6WDWo8
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-UCPQlkuIDU/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
+https://www.youtube.com/watch?v=-UCPQlkuIDU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/j_ZzTxDagaQ/maxresdefault.jpg" group-title="國際",【日テレNEWS】自民党歴史的大勝野党再編重要法案成立国内政治外交動日本政治振返政治日
 https://www.youtube.com/watch?v=j_ZzTxDagaQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eH7eN70wcmI/maxresdefault.jpg" group-title="國際",【日テレNEWS】解説関文科相辞任事実上更迭政権影響政治日
@@ -528,8 +532,6 @@ https://www.youtube.com/watch?v=eH7eN70wcmI
 https://www.youtube.com/watch?v=-zx0xWMM51g
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TR2byaqhguw/maxresdefault.jpg" group-title="國際",【日テレNEWS】大統領直接的脅威攻撃正当化大統領米対話確立国際日
 https://www.youtube.com/watch?v=TR2byaqhguw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aKRXirBr-8E/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
-https://www.youtube.com/watch?v=aKRXirBr-8E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2PIdi3Xa7TY/maxresdefault.jpg" group-title="國際",【日テレNEWS】羽田空港日
 https://www.youtube.com/watch?v=2PIdi3Xa7TY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/t9kwjZBLI-A/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新配信中日
@@ -546,8 +548,8 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4P12Qd5ewtk/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】最新月日
-https://www.youtube.com/watch?v=4P12Qd5ewtk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iZTl0amJe_s/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】朝最新情報月日
+https://www.youtube.com/watch?v=iZTl0amJe_s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wNQX7KAeHvU/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】最新情報報復追加攻撃直接的脅威大統領正当化国内外批判側外交関係断絶発表専門家主張疑問視
 https://www.youtube.com/watch?v=wNQX7KAeHvU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hiq8wvRSrec/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
@@ -566,18 +568,14 @@ https://www.youtube.com/watch?v=OxR1fyTL_KY
 https://www.youtube.com/watch?v=zkJqYSmIrpM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2D2Z8XbXkHY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'조석래 사망의혹' 영장심의
-https://www.youtube.com/watch?v=2D2Z8XbXkHY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CoVvG3vJXIU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"먹을 것도 전기도 없다"…
+https://www.youtube.com/watch?v=CoVvG3vJXIU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nFkFgH8CkZQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】쿠바 꼴 날까 겁먹은 김정은
 https://www.youtube.com/watch?v=nFkFgH8CkZQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nr3XGy-0TzI/maxresdefault.jpg" group-title="國際",【연합뉴스TV】美 쿠바 공습에 K방산주 수
-https://www.youtube.com/watch?v=nr3XGy-0TzI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xgXFvr-gWdU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】올해 장식할 '최대 7㎝'
 https://www.youtube.com/watch?v=xgXFvr-gWdU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MvPse_atxCM/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 쿠바 공격이 위험한
 https://www.youtube.com/watch?v=MvPse_atxCM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ejnMhijWM9Y/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'체감 영하 29도' 심상찮
-https://www.youtube.com/watch?v=ejnMhijWM9Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4DQevwvSELg/maxresdefault.jpg" group-title="國際",【JTBC News】"독성 참깨 한 곳뿐" 선
