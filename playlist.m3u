@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-29 15:12:00
+# Last Update: 2026-12-29 17:11:05
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -54,8 +54,6 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eQ0A8aGl3e8/maxresdefault.jpg" group-title="台灣",【中天新聞】張老大
-https://www.youtube.com/watch?v=eQ0A8aGl3e8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
@@ -138,10 +136,6 @@ https://www.youtube.com/watch?v=v8MUGB4vst8
 https://www.youtube.com/watch?v=cimbpAZUjzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5sFglcMEm7I/maxresdefault.jpg" group-title="綜藝",【57怪奇物語】怪奇物語頻道小時線上精選合集
 https://www.youtube.com/watch?v=5sFglcMEm7I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zFAGLfXE-cM/maxresdefault.jpg" group-title="綜藝",【204檔案】泰國探靈探秘曼谷樹精
-https://www.youtube.com/watch?v=zFAGLfXE-cM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/typTuhdzNeA/maxresdefault.jpg" group-title="綜藝",【關鍵時刻】北京開徵狗稅跟全民搶錢突發阻止出境決定書年前關國門全民補稅
-https://www.youtube.com/watch?v=typTuhdzNeA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台北美食篇不間斷
 https://www.youtube.com/watch?v=xyCB4q1wM_o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xz5nXSzKQLI/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台中美食篇不間斷
@@ -610,26 +604,18 @@ https://www.youtube.com/watch?v=X0BOVVeUKDw
 https://www.youtube.com/watch?v=6fZmmVk7U1o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
 https://www.youtube.com/watch?v=HiI-7_jeKxo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u1tljfAqzqk/maxresdefault.jpg" group-title="政論",【全球大視野】美炸古巴全球罵中國之治贏掌聲日本警醒俄羅斯增兵萬普丁狠踩北約紅線中緬深化合作湄公河新局完整版
-https://www.youtube.com/watch?v=u1tljfAqzqk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O6iod2lmPko/maxresdefault.jpg" group-title="政論",【新台派上線】小水滴政治初戀中共眼中釘沈伯洋長期遭受中國生命威脅鄭正鈐涉向廠商收賄百萬萬交保籌無錢降保萬後交保李正皓主持
-https://www.youtube.com/watch?v=O6iod2lmPko
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/y1M8dufyCBA/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】年末震撼獨家專訪歲秦楊剩半顆眼睛肺腺癌年驚吐現況高利貸欠上億看盡人情冷暖班鐵翔遭前女友詐財近千萬秦楊班鐵翔何璦芸林世宸許聖梅林萃芬
-https://www.youtube.com/watch?v=y1M8dufyCBA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZB9evmTExLw/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現川普改口別高興太早台積電再被加碼億台灣籌碼正被掏空郭正亮頻道
 https://www.youtube.com/watch?v=ZB9evmTExLw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動川普空襲古巴惹眾怒加墨巴罕見聯手發聲跨年夜變天轉濕冷元旦急凍天低溫探度新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g1sIca6hdh8/maxresdefault.jpg" group-title="政論",【觀點】'26.12.29
-https://www.youtube.com/watch?v=g1sIca6hdh8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Hk68-pKoXIo/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
 https://www.youtube.com/watch?v=Hk68-pKoXIo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ifUU10PLZZw/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
