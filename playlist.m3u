@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-29 09:13:57
+# Last Update: 2026-12-29 09:31:53
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -62,7 +62,7 @@ https://www.youtube.com/watch?v=yeYC0mbSIOo
 https://www.youtube.com/watch?v=hGJkDZDchYI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mIQ-frpqvTw/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-川普稱台屬陸賴卓親上火線回應
 https://www.youtube.com/watch?v=mIQ-frpqvTw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FRNnM1BG9nI/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-賴拜安倍晉三？台江國家公園變
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FRNnM1BG9nI/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-賴拜安倍晉三？台江國家公園變月球廢土
 https://www.youtube.com/watch?v=FRNnM1BG9nI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/b9vrhE9hvV4/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-美國對古巴動武全球震動
 https://www.youtube.com/watch?v=b9vrhE9hvV4
@@ -600,16 +600,16 @@ https://www.youtube.com/watch?v=ejnMhijWM9Y
 https://www.youtube.com/watch?v=CxX86j39C6g
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/quQKmK8sUcA/maxresdefault.jpg" group-title="國際",【JTBC News】뉴스룸 – 2년 전 비극…
+https://www.youtube.com/watch?v=quQKmK8sUcA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wSRNW58Cryw/maxresdefault.jpg" group-title="國際",【JTBC News】'조희대 탄핵심판' 첫 변론
+https://www.youtube.com/watch?v=wSRNW58Cryw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eL6r9qPVMTs/maxresdefault.jpg" group-title="國際",【JTBC News】헌재 조희대 측에 "이재명
 https://www.youtube.com/watch?v=eL6r9qPVMTs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vloZwqdDzg0/maxresdefault.jpg" group-title="國際",【JTBC News】이가혁 라이브 – 헌재
-https://www.youtube.com/watch?v=vloZwqdDzg0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FguOTrV-f1A/maxresdefault.jpg" group-title="國際",【JTBC News】헌재 국회에 '탄핵소추'
 https://www.youtube.com/watch?v=FguOTrV-f1A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SapyEm-hNrQ/maxresdefault.jpg" group-title="國際",【JTBC News】지방세기본법 개정안 본회의
 https://www.youtube.com/watch?v=SapyEm-hNrQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UaiRE3IqZY8/maxresdefault.jpg" group-title="國際",【JTBC News】'조희대 탄핵심판' 첫 변론
-https://www.youtube.com/watch?v=UaiRE3IqZY8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qZpTHzV1FNk/maxresdefault.jpg" group-title="國際",【JTBC News】트럼프 외국정상 비판에 '
 https://www.youtube.com/watch?v=qZpTHzV1FNk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
@@ -622,6 +622,8 @@ https://www.youtube.com/watch?v=JGFSgayLB48
 https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/X0BOVVeUKDw/maxresdefault.jpg" group-title="政論",【94要客訴】政論24小時不斷電
 https://www.youtube.com/watch?v=X0BOVVeUKDw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eg3-yxe9rmc/maxresdefault.jpg" group-title="政論",【台灣ON AIR】晚間新聞盧秀燕控綠沒收反廢死公投喊明年再提他轟噁心死了別再說謊
+https://www.youtube.com/watch?v=eg3-yxe9rmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_UPHiLjovpU/maxresdefault.jpg" group-title="政論",【庶民大頭家】新川普喊台灣屬於中國小水滴全蒸發了兩公約不能判死日執行死刑洗臉綠
 https://www.youtube.com/watch?v=_UPHiLjovpU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6fZmmVk7U1o/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞
@@ -634,6 +636,8 @@ https://www.youtube.com/watch?v=lyEfxsfdZxM
 https://www.youtube.com/watch?v=OeSj1iw1WP0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rLQeTK0U9kg/maxresdefault.jpg" group-title="政論",【新台派上線】晚間新聞迎戰立委補選民進黨區戰將底定高閔琳王義川吳音寧都入列
+https://www.youtube.com/watch?v=rLQeTK0U9kg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BYQ6VlSMETw/maxresdefault.jpg" group-title="政論",【94要客訴】今回暖地炸雨跨年元旦天氣出爐下波冷空氣階段降溫恐探度三立新聞網
 https://www.youtube.com/watch?v=BYQ6VlSMETw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
@@ -644,6 +648,10 @@ https://www.youtube.com/watch?v=w_dqgeGTlpw
 https://www.youtube.com/watch?v=KUv6poLq4aM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eakFIwC7e9I/maxresdefault.jpg" group-title="政論",【新聞大白話】🔴LIVE：2026.12.2
 https://www.youtube.com/watch?v=eakFIwC7e9I
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/i5OqC_RIfu4/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】Veteran actor B
+https://www.youtube.com/watch?v=i5OqC_RIfu4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wwGtB4txAdg/maxresdefault.jpg" group-title="政論",【前進新台灣】晚間新聞出席商業領袖座談卓榮泰掛保證普發萬農曆春節前絕對可以順利發放
+https://www.youtube.com/watch?v=wwGtB4txAdg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZB9evmTExLw/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現川普改口別高興太早台積電再被加碼億台灣籌碼正被掏空郭正亮頻道
 https://www.youtube.com/watch?v=ZB9evmTExLw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UMrLtNX7WBY/maxresdefault.jpg" group-title="政論",【頭條開講】美國對古巴動武全球震動川普不排除再出手直擊全球掀抗議浪潮
