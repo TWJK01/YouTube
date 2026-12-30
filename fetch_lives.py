@@ -645,7 +645,16 @@ def clean_topic(topic):
     # 14字會切成「…家屬代」「…公園變」半個詞,其餘維持14字
     if len(t) > 20 and not boundary:
         cap = 18 if re.search(r"[!！:：?？]", t[:8]) else 14
+        full = t
         t = t[:cap]
+        # 截斷點落在成對引號/括號內時延伸到收尾符號,不要切在引號內留半句
+        # (如民眾黨「徵召吳皇昇、賴銀柱參選立委補選」記者會切成…賴銀柱參)
+        for _o, _c in (('「', '」'), ('『', '』'), ('《', '》'), ('（', '）')):
+            if t.count(_o) > t.count(_c):
+                end = full.find(_c, cap)
+                if 0 < end <= 24:
+                    t = full[:end + 1]
+                break
         # 截斷點落在英文單字中間就退到單字開頭,不要留半截
         if re.search(r"[A-Za-z]$", t):
             t = re.sub(r"[A-Za-z]+$", "", t)
