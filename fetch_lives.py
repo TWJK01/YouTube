@@ -533,8 +533,6 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=lfLMg7H0rA0"
     ],
     "體育,#genre#": [
-        "【智林體育台】2026福爾摩沙盃青少棒冠軍戰北市興福vs新北二重,https://www.youtube.com/watch?v=xWl3uVwU3Vk",
-        "【運動部 Taiwan Sports】2026福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=NhpWrWpfsv4"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
