@@ -702,7 +702,16 @@ def extract_best_title(v_title, nickname):
         # 用書名號內節目名命名，不可落入臨時新聞-日期截斷主題；24小時連播不套用
         m6 = re.search(r"《([^《》]{2,12})》", v_title)
         if m6 and "24小時" not in v_title and "," not in m6.group(1):
-            return f"【{display}】{m6.group(1).strip()}"
+            tag6 = m6.group(1).strip()
+            base6 = display[:-2] if display.endswith("新聞") else display
+            # 《民視》這類書名號內是頻道本名/台名、不是節目名,不可顯示成【民視新聞】民視,
+            # 改用書名號後的主題標臨時新聞(如《民視》主播劉方慈出線)
+            if tag6 == base6 or tag6 == display or display.startswith(tag6):
+                topic = v_title[m6.end():]
+                topic = re.split(r"[｜|／/!！]", topic)[0].strip(" ！!？?。")
+                topic = clean_topic(topic)
+                return f"【{display}】{base6}臨時新聞-{topic}" if topic else f"【{display}】{base6}臨時新聞"
+            return f"【{display}】{tag6}"
         # 中天朋友圈開講節目：【中天朋友圈｜董事長開講】用節目名
         m3 = re.search(r"中天朋友圈[｜|]([^】\s]+)", v_title)
         if m3:
@@ -774,7 +783,10 @@ def extract_best_title(v_title, nickname):
         if "原音呈現" in v_title and "24小時" not in v_title:
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
-            topic = re.split(r"[｜|／/\s]", topic.strip())[0].strip(" ！!？?。")
+            # 主題不可在第一個空白就切掉(如「東京證券交易所 舉行2026年交易收市儀式」
+            # 只剩地點),先取｜前整段、剝掉尾巴的原音呈現標記再清理
+            topic = re.split(r"[｜|／/]", topic.strip())[0].strip(" ！!？?。")
+            topic = re.sub(r"\s*原音呈現.*$", "", topic).strip()
             topic = clean_topic(topic)
             return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
         # 事件直播標題以｜LIVE結尾（如國安基金...財委會審修法草案｜LIVE）標臨時新聞-主題，
