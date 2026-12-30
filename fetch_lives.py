@@ -533,6 +533,8 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=lfLMg7H0rA0"
     ],
     "體育,#genre#": [
+        "【緯來體育台】NBA Podcast邁阿密熱火vs達拉斯獨行俠,https://www.youtube.com/watch?v=IE3Mm-mxFRQ",
+        "【智林體育台】2026福爾摩沙盃青少棒四強戰北市大附中vs北市興福,https://www.youtube.com/watch?v=ao3hdLdrlMY"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
