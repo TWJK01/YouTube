@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-30 17:20:34
+# Last Update: 2026-12-30 17:51:56
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -42,6 +42,16 @@ https://www.youtube.com/watch?v=e9eUa-Ab06Q
 https://www.youtube.com/watch?v=dMBLmf7dYi4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iOvXH9UAv2M/maxresdefault.jpg" group-title="跨年特別活動",【紐約】時報廣場跨年落球(1300)
 https://www.youtube.com/watch?v=iOvXH9UAv2M
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HtuPzxy2EpU/maxresdefault.jpg" group-title="跨年特別活動",【民視新聞】總統府元旦升旗典禮(0500)
+https://www.youtube.com/watch?v=HtuPzxy2EpU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Efvb7id87WU/maxresdefault.jpg" group-title="跨年特別活動",【鏡新聞】總統府元旦升旗典禮(0600)
+https://www.youtube.com/watch?v=Efvb7id87WU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/H-DZpVeezrc/maxresdefault.jpg" group-title="跨年特別活動",【鏡電視】總統府元旦升旗典禮(0600)
+https://www.youtube.com/watch?v=H-DZpVeezrc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/a5EOgjN9kx4/maxresdefault.jpg" group-title="跨年特別活動",【鏡新聞】台北市政府元旦升旗典禮(0630)
+https://www.youtube.com/watch?v=a5EOgjN9kx4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/STZbaBgULhU/maxresdefault.jpg" group-title="跨年特別活動",【鏡電視】台北市政府元旦升旗典禮(0630)
+https://www.youtube.com/watch?v=STZbaBgULhU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
