@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-30 22:12:01
+# Last Update: 2026-12-30 22:30:37
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -98,11 +98,11 @@ https://www.youtube.com/watch?v=yeYC0mbSIOo
 https://www.youtube.com/watch?v=hGJkDZDchYI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-cf3aKB6Nzk/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-cf3aKB6Nzk/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-最後一天！迎接2027跨年倒數
 https://www.youtube.com/watch?v=-cf3aKB6Nzk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
 https://www.youtube.com/watch?v=2mCSYvcfhtc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
@@ -596,12 +596,18 @@ https://www.youtube.com/watch?v=-WI5EAoxqsw
 https://www.youtube.com/watch?v=ma6cGGXd1Qo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/taTCU0mkudQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'탄핵 규탄' 대학 80곳
+https://www.youtube.com/watch?v=taTCU0mkudQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5_ZyFQIGwig/maxresdefault.jpg" group-title="國際",【연합뉴스TV】올해 마무리는 전국 눈·비…
+https://www.youtube.com/watch?v=5_ZyFQIGwig
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EI1IX-aHGoU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】美연방준비제도 추가 긴축 우
 https://www.youtube.com/watch?v=EI1IX-aHGoU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/D301IM99uHE/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'영하 14도' 한파와 7㎝
 https://www.youtube.com/watch?v=D301IM99uHE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bLAtIosiGtQ/maxresdefault.jpg" group-title="國際",【JTBC News】아침& – 유엔서 정면 충돌
+https://www.youtube.com/watch?v=bLAtIosiGtQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tTaEfveVjfg/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
 https://www.youtube.com/watch?v=tTaEfveVjfg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GkaJRtK1D0o/maxresdefault.jpg" group-title="國際",【JTBC News】국회 본회의 / JTBC N

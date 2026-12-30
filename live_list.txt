@@ -50,9 +50,9 @@
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
-【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=-cf3aKB6Nzk
+【TVBS新聞】TVBS臨時新聞-最後一天！迎接2027跨年倒數,https://www.youtube.com/watch?v=-cf3aKB6Nzk
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
-【TVBS新聞】TVBS新聞2,https://www.youtube.com/watch?v=2mCSYvcfhtc
+【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
 【寰宇新聞】寰宇臨時新聞-跨年夜變天連假冷氣團罩住,https://www.youtube.com/watch?v=sQlZeU9zCfE
 【寰宇新聞】寰宇臨時新聞-輝達霸權鬆動!客戶「變心」,https://www.youtube.com/watch?v=WvfWrzUPrpw
@@ -311,9 +311,12 @@
 【YTN】"중국산" 트럼프 폭탄 발언,https://www.youtube.com/watch?v=-WI5EAoxqsw
 【YTN】쿠바 공습 지켜본 김정은 ",https://www.youtube.com/watch?v=ma6cGGXd1Qo
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
+【연합뉴스TV】'탄핵 규탄' 대학 80곳,https://www.youtube.com/watch?v=taTCU0mkudQ
+【연합뉴스TV】올해 마무리는 전국 눈·비…,https://www.youtube.com/watch?v=5_ZyFQIGwig
 【연합뉴스TV】美연방준비제도 추가 긴축 우,https://www.youtube.com/watch?v=EI1IX-aHGoU
 【연합뉴스TV】'영하 14도' 한파와 7㎝,https://www.youtube.com/watch?v=D301IM99uHE
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】아침& – 유엔서 정면 충돌,https://www.youtube.com/watch?v=bLAtIosiGtQ
 【JTBC News】더불어민주당 '민티07' 생,https://www.youtube.com/watch?v=tTaEfveVjfg
 【JTBC News】국회 본회의 / JTBC N,https://www.youtube.com/watch?v=GkaJRtK1D0o
 【JTBC News】'신차 의무' 페달 오조작,https://www.youtube.com/watch?v=xxyijEfkubc
