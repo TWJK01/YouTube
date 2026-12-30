@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-30 23:12:10
+# Last Update: 2026-12-30 23:36:13
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -80,7 +80,7 @@ https://www.youtube.com/watch?v=wM0g8EoUZ_E
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞】公視新聞
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視早安新聞一臺
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視一臺
 https://www.youtube.com/watch?v=pM-1ytfQhos
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視二臺
 https://www.youtube.com/watch?v=QDxRJP-wfeI
@@ -100,7 +100,7 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VLiS3FslRVg/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-現正直播中
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VLiS3FslRVg/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-我駐美2架F16追撞起火
 https://www.youtube.com/watch?v=VLiS3FslRVg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
@@ -124,8 +124,6 @@ https://www.youtube.com/watch?v=w87VGpgd90U
 https://www.youtube.com/watch?v=6IquAgfvYmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LqIMxdJiztU/maxresdefault.jpg" group-title="台灣",【寰宇全視界】寰宇全視界
 https://www.youtube.com/watch?v=LqIMxdJiztU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/J8c-kTpES20/maxresdefault.jpg" group-title="台灣",【新唐人亞太台】新唐人亞太台新唐人全球晨報
-https://www.youtube.com/watch?v=J8c-kTpES20
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bhp_V7H5QoY/maxresdefault.jpg" group-title="台灣",【新唐人亞太台】新唐人亞太台
 https://www.youtube.com/watch?v=Bhp_V7H5QoY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TZz5_-8CMoY/maxresdefault.jpg" group-title="台灣",【三大一台】三大一台
@@ -620,8 +618,6 @@ https://www.youtube.com/watch?v=6QZ_qc75ihU
 https://www.youtube.com/watch?v=a01IRzDmZh8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ev7BMsxqWyA/maxresdefault.jpg" group-title="國際",【JTBC News】김정은 "트럼프에 좋은 감정
 https://www.youtube.com/watch?v=ev7BMsxqWyA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tTaEfveVjfg/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
-https://www.youtube.com/watch?v=tTaEfveVjfg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GkaJRtK1D0o/maxresdefault.jpg" group-title="國際",【JTBC News】국회 본회의 / JTBC N
 https://www.youtube.com/watch?v=GkaJRtK1D0o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA

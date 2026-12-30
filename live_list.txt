@@ -41,7 +41,7 @@
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
 【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
-【大愛電視】大愛電視早安新聞一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
+【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森早安新聞,https://www.youtube.com/watch?v=94FGpk3BEUk
@@ -51,7 +51,7 @@
 【三立新聞】三立臨時新聞-全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天臨時新聞-現正直播中,https://www.youtube.com/watch?v=VLiS3FslRVg
+【中天新聞】中天臨時新聞-我駐美2架F16追撞起火,https://www.youtube.com/watch?v=VLiS3FslRVg
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS新聞】TVBS臨時新聞-最後一天！迎接2027跨年倒數,https://www.youtube.com/watch?v=-cf3aKB6Nzk
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
@@ -63,7 +63,6 @@
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
 【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
-【新唐人亞太台】新唐人亞太台新唐人全球晨報,https://www.youtube.com/watch?v=J8c-kTpES20
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
@@ -323,7 +322,6 @@
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
 【JTBC News】공습 후 쿠바에 미국인 최대,https://www.youtube.com/watch?v=a01IRzDmZh8
 【JTBC News】김정은 "트럼프에 좋은 감정,https://www.youtube.com/watch?v=ev7BMsxqWyA
-【JTBC News】더불어민주당 '민티07' 생,https://www.youtube.com/watch?v=tTaEfveVjfg
 【JTBC News】국회 본회의 / JTBC N,https://www.youtube.com/watch?v=GkaJRtK1D0o
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
