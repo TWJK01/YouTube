@@ -50,8 +50,9 @@
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
+【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=-cf3aKB6Nzk
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
-【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
+【TVBS新聞】TVBS新聞2,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
 【寰宇新聞】寰宇臨時新聞-跨年夜變天連假冷氣團罩住,https://www.youtube.com/watch?v=sQlZeU9zCfE
 【寰宇新聞】寰宇臨時新聞-輝達霸權鬆動!客戶「變心」,https://www.youtube.com/watch?v=WvfWrzUPrpw
@@ -72,6 +73,7 @@
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
+【HOY資訊台】HOY資訊台臨時新聞-有線新聞晨早新聞報道,https://www.youtube.com/watch?v=5kQWDZMq1Hc
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -309,10 +311,12 @@
 【YTN】"중국산" 트럼프 폭탄 발언,https://www.youtube.com/watch?v=-WI5EAoxqsw
 【YTN】쿠바 공습 지켜본 김정은 ",https://www.youtube.com/watch?v=ma6cGGXd1Qo
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
+【연합뉴스TV】美연방준비제도 추가 긴축 우,https://www.youtube.com/watch?v=EI1IX-aHGoU
 【연합뉴스TV】'영하 14도' 한파와 7㎝,https://www.youtube.com/watch?v=D301IM99uHE
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】더불어민주당 '민티07' 생,https://www.youtube.com/watch?v=tTaEfveVjfg
+【JTBC News】국회 본회의 / JTBC N,https://www.youtube.com/watch?v=GkaJRtK1D0o
 【JTBC News】'신차 의무' 페달 오조작,https://www.youtube.com/watch?v=xxyijEfkubc
-【JTBC News】뒤숭숭한 민주당…"자신없다",https://www.youtube.com/watch?v=hv8LgGjCiLk
 【JTBC News】트럼프 좋고 "미국은 불량배,https://www.youtube.com/watch?v=G8pYqgYzx4I
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
