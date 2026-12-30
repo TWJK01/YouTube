@@ -487,18 +487,19 @@ MANUAL_LINKS = {
         "【Muse木棉花】中華一番,https://www.youtube.com/watch?v=M9NCwwyUPpQ",
         "【Muse木棉花】我們這一家,https://www.youtube.com/watch?v=g4pN3pK1XvY",
         "【Muse木棉花】鋼之鍊金術師 BROTHERHOOD,https://www.youtube.com/watch?v=BDd2Itz91kY",
-        "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=R2A_UNPQz4Y",
-        "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=u35HWCV5Huc",
+        "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=oAJjkXkKwuo",
+        "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=l619XLDtUJc",
         "【Ani-One】遊戲人生,https://www.youtube.com/watch?v=102Krakp6Q8",
         "【Ani-One】機動戰士鋼彈00,https://www.youtube.com/watch?v=Bf81D93D9xc",
         "【Ani-Mi動漫迷】天官賜福,https://www.youtube.com/watch?v=w8ZxSg3Io2Q",
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
         "【回歸線娛樂】碧藍之海,https://www.youtube.com/watch?v=Q3VHYt6JjEI",
         "【回歸線娛樂】真珠美人魚,https://www.youtube.com/watch?v=UxazZiVH1gk",
-        "【Muse木棉花】世界頂尖的暗殺者轉生為異世界貴族,https://www.youtube.com/watch?v=JnIWDnqeGG8",
         "【Ani-One】小市民系列,https://www.youtube.com/watch?v=FDvvXn-q2eo",
-        "【Ani-One】貓與龍,https://www.youtube.com/watch?v=MgFDPEQZ8gs",
-        "【Muse木棉花】一拳超人,https://www.youtube.com/watch?v=nrL84p1rYTE"
+        "【Ani-One】貓與龍,https://www.youtube.com/watch?v=dpO0bF8DSRI",
+        "【Muse木棉花】一拳超人,https://www.youtube.com/watch?v=nrL84p1rYTE",
+        "【Muse木棉花】香格里拉・開拓異境,https://www.youtube.com/watch?v=k1tuiuWf25Q",
+        "【Ani-Mi動漫迷】時光代理人,https://www.youtube.com/watch?v=8mGmWfzD5Ok"
     ],
     "影劇,#genre#": [
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
@@ -528,7 +529,8 @@ MANUAL_LINKS = {
         "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI",
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU",
-        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
+        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU",
+        "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=lfLMg7H0rA0"
     ],
     "體育,#genre#": [
     ],
