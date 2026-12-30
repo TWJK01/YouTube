@@ -723,11 +723,19 @@ def extract_best_title(v_title, nickname):
         stripped = re.sub(r"^\d{4}[-/]\d{1,2}[-/]\d{1,2}\s*", "", stripped)
         m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', stripped)
         if m:
+            # 【#PLive】這類標籤只是直播標記、不是節目名，剝掉Live只剩單一字母(如P)不可當節目名，
+            # 標臨時新聞-主題(如公視【#PLive】跨年夜冷氣團報到…曾顯示成「公視P」)
+            if re.fullmatch(r'#?[A-Za-z]{0,2}(LIVE|Live|live)', m.group(1).strip()) and "24小時" not in v_title:
+                base = display[:-2] if display.endswith("新聞") else display
+                topic = re.sub(r"【[^】]*】", "", v_title)
+                topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic)[0].strip(" ！!？?。")
+                topic = clean_topic(topic)
+                return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
             tag = re.sub(r"\s*#?\s*(LIVE|Live|live|直播)\s*$", "", m.group(1).strip().lstrip('#')).strip().strip('#').strip()  # 【全球大爆卦#LIVE】剝LIVE後不可留尾巴#
             # 標題自帶24小時的是新聞連播維持本名；但看盤不中斷/不間斷是財經節目品牌，即使自帶24小時也按節目命名，避免兩條24小時撞名編號。英文24h後綴不算連播標記（事件標題常帶）
             if "24小時" in v_title and tag not in ("看盤不中斷", "看盤不間斷"):
                 pass
-            elif not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display and (not had_live_slash or "24h" in v_title.lower()):
+            elif len(tag) >= 2 and not any(k in tag for k in ("24", "不斷電", "直播", "LIVE", "Live", "新聞台", "完整版")) and tag not in display and (not had_live_slash or "24h" in v_title.lower()):
                 base = display[:-2] if display.endswith("新聞") else display
                 # 節目名已含頻道字（如 POP撞新聞）就直接用節目名，避免「POP RadioPOP撞新聞」
                 if base in tag or tag.startswith(base.split()[0]):
