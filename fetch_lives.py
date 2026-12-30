@@ -459,7 +459,12 @@ MANUAL_LINKS = {
         "【香港】維多利亞港跨年煙火(2350),https://www.youtube.com/watch?v=BLTf-uoX4OA",
         "【杜拜】哈里發塔跨年煙火(0100),https://www.youtube.com/watch?v=e9eUa-Ab06Q",
         "【倫敦】倫敦眼跨年煙火(0800),https://www.youtube.com/watch?v=dMBLmf7dYi4",
-        "【紐約】時報廣場跨年落球(1300),https://www.youtube.com/watch?v=iOvXH9UAv2M"
+        "【紐約】時報廣場跨年落球(1300),https://www.youtube.com/watch?v=iOvXH9UAv2M",
+        "【民視新聞】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=HtuPzxy2EpU",
+        "【鏡新聞】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=Efvb7id87WU",
+        "【鏡電視】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=H-DZpVeezrc",
+        "【鏡新聞】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=a5EOgjN9kx4",
+        "【鏡電視】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=STZbaBgULhU"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
