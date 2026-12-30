@@ -534,7 +534,8 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【緯來體育台】NBA Podcast邁阿密熱火vs達拉斯獨行俠,https://www.youtube.com/watch?v=IE3Mm-mxFRQ",
-        "【智林體育台】2026福爾摩沙盃青少棒四強戰北市大附中vs北市興福,https://www.youtube.com/watch?v=ao3hdLdrlMY"
+        "【智林體育台】2026福爾摩沙盃青少棒四強戰新北二重vs北市重慶A,https://www.youtube.com/watch?v=D2k_GCKvsNQ",
+        "【運動部 Taiwan Sports】2026福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=NhpWrWpfsv4"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
