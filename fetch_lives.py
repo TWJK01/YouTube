@@ -533,7 +533,6 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=lfLMg7H0rA0"
     ],
     "體育,#genre#": [
-        "【緯來體育台】NBA Podcast邁阿密熱火vs達拉斯獨行俠,https://www.youtube.com/watch?v=IE3Mm-mxFRQ",
         "【智林體育台】2026福爾摩沙盃青少棒四強戰新北二重vs北市重慶A,https://www.youtube.com/watch?v=D2k_GCKvsNQ",
         "【運動部 Taiwan Sports】2026福爾摩沙盃青少年棒球錦標賽,https://www.youtube.com/watch?v=NhpWrWpfsv4"
     ],
