@@ -33,6 +33,7 @@
 【台灣颱風論壇】花蓮吉安即時天氣影像台湾花蓮県吉安駅付近,https://www.youtube.com/watch?v=fRkNAZwF4rU
 【台灣颱風論壇】台灣天氣即時監測,https://www.youtube.com/watch?v=SgRKSTXk5cc
 【台灣颱風論壇】花蓮萬里溪堰塞湖,https://www.youtube.com/watch?v=_-25RVVJANI
+【台視新聞】台視晨間新聞,https://www.youtube.com/watch?v=mflh6mcHDjo
 【台視新聞】台視新聞,https://www.youtube.com/watch?v=9iRAqBMakXY
 【中視新聞】中視新聞,https://www.youtube.com/watch?v=baDV1O5EBP0
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
@@ -40,15 +41,17 @@
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
 【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
-【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
+【大愛電視】大愛電視早安新聞一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
+【東森新聞】東森早安新聞,https://www.youtube.com/watch?v=94FGpk3BEUk
 【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
 【三立iNEWS】三立iNEWS財經,https://www.youtube.com/watch?v=pF507BLtbqU
 【三立新聞】三立臨時新聞-全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
+【中天新聞】中天臨時新聞-現正直播中,https://www.youtube.com/watch?v=VLiS3FslRVg
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
 【TVBS新聞】TVBS臨時新聞-最後一天！迎接2027跨年倒數,https://www.youtube.com/watch?v=-cf3aKB6Nzk
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
@@ -60,6 +63,7 @@
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
 【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
+【新唐人亞太台】新唐人亞太台新唐人全球晨報,https://www.youtube.com/watch?v=J8c-kTpES20
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
@@ -70,10 +74,10 @@
 【運通財經台】運通財經台,https://www.youtube.com/watch?v=KB_unQmF_YI
 【AI主播倪珍】AI主播倪珍氣象,https://www.youtube.com/watch?v=2F4_dwMCPCM
 【AI主播倪珍】AI主播倪珍,https://www.youtube.com/watch?v=P5T3HuQ9Dz4
+【POP Radio】POP撞新聞,https://www.youtube.com/watch?v=g9AEDFYqxZU
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
-【HOY資訊台】HOY資訊台臨時新聞-有線新聞晨早新聞報道,https://www.youtube.com/watch?v=5kQWDZMq1Hc
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -307,6 +311,7 @@
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2,https://www.youtube.com/watch?v=2f9NOSw-FqM
+【YTN】쿠바 때리고도 협상 난항…트,https://www.youtube.com/watch?v=_rR9fdXMWiU
 【YTN】궁지 몰리자 '폭주' 시작한,https://www.youtube.com/watch?v=MMHxDKKWeGk
 【YTN】"중국산" 트럼프 폭탄 발언,https://www.youtube.com/watch?v=-WI5EAoxqsw
 【YTN】쿠바 공습 지켜본 김정은 ",https://www.youtube.com/watch?v=ma6cGGXd1Qo
@@ -316,11 +321,10 @@
 【연합뉴스TV】美연방준비제도 추가 긴축 우,https://www.youtube.com/watch?v=EI1IX-aHGoU
 【연합뉴스TV】'영하 14도' 한파와 7㎝,https://www.youtube.com/watch?v=D301IM99uHE
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
-【JTBC News】아침& – 유엔서 정면 충돌,https://www.youtube.com/watch?v=bLAtIosiGtQ
+【JTBC News】공습 후 쿠바에 미국인 최대,https://www.youtube.com/watch?v=a01IRzDmZh8
+【JTBC News】김정은 "트럼프에 좋은 감정,https://www.youtube.com/watch?v=ev7BMsxqWyA
 【JTBC News】더불어민주당 '민티07' 생,https://www.youtube.com/watch?v=tTaEfveVjfg
 【JTBC News】국회 본회의 / JTBC N,https://www.youtube.com/watch?v=GkaJRtK1D0o
-【JTBC News】'신차 의무' 페달 오조작,https://www.youtube.com/watch?v=xxyijEfkubc
-【JTBC News】트럼프 좋고 "미국은 불량배,https://www.youtube.com/watch?v=G8pYqgYzx4I
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=JGFSgayLB48
@@ -335,14 +339,16 @@
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
 【哏傳媒】小時不斷電為您呈現完整版網友問答賴清德執政賴不掉藍白撥亂反正必勝郭正亮頻道,https://www.youtube.com/watch?v=J_aieC1-Ygk
+【57爆新聞】東森早安新聞美專家川普談若中共攻台美國太遠無能為力跨年倒數小心病毒醫示警小心流感新冠首波冷氣團跨年夜報到低溫下探度,https://www.youtube.com/watch?v=NpGIXgYTU_s
 【少康戰情室】政經說政論小時互動停飛年國台辦今起恢復武漢台南直航美亞利桑那架戰機相撞起火為我國空軍所有新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
 購物,#genre#
-【寶島文化台】寶島文化電視台現場,https://www.youtube.com/watch?v=49wKjV3GROA
+【寶島文化台】寶島文化電視台現場,https://www.youtube.com/watch?v=nyVI4HBK6t0
 【三聖電視台】三聖台灣民俗布袋戲網路節目,https://www.youtube.com/watch?v=UT3aKhdPlyI
 【桐瑛虎尾電視臺】「桐瑛虎尾電視臺」直播,https://www.youtube.com/watch?v=PpNBsBayOOk
 【momo購物一台】購物一台頻道小時線上,https://www.youtube.com/watch?v=didkukfD9QA
 【momo購物二台】購物二台頻道小時線上,https://www.youtube.com/watch?v=xbNWkUyxQGM
+【信吉衛視】連線,https://www.youtube.com/watch?v=5Qz4JxWjHs8
 【信吉衛視】頻道小時,https://www.youtube.com/watch?v=HBTaw9FD3nM
 【ViVa TV美好家庭購物】美好購物台線上看,https://www.youtube.com/watch?v=rc8px6ti8fc
 【ViVa TV美好家庭購物】美好購物台線上看2,https://www.youtube.com/watch?v=MHoyggBaFW4
