@@ -722,6 +722,12 @@ def clean_topic(topic):
                     #  切成…情緒失控活)
                     t = t[:t.rfind(_o)]
                 break
+        # 截斷點落在數字串中間就延伸到數字串結尾,不要切半截數字(如閃耀新北1314切成131)
+        if len(t) == cap and t[-1:].isdigit() and len(full) > cap and full[cap].isdigit():
+            end = cap
+            while end < len(full) and full[end].isdigit() and end - cap < 4:
+                end += 1
+            t = full[:end]
         # 截斷點落在英文單字中間就退到單字開頭,不要留半截
         if re.search(r"[A-Za-z]$", t):
             t = re.sub(r"[A-Za-z]+$", "", t)
@@ -815,6 +821,8 @@ def extract_best_title(v_title, nickname):
             if (re.fullmatch(r'#?[A-Za-z]{0,2}(LIVE|Live|live)', m.group(1).strip()) or re.fullmatch(r'#?(跨年|煙火|升旗|倒數|現場|即時|特別|專題).{0,4}(直播|LIVE|Live|live)', m.group(1).strip())) and "24小時" not in v_title:
                 base = display[:-2] if display.endswith("新聞") else display
                 topic = re.sub(r"【[^】]*】", "", v_title)
+                # 標籤前有「Live／」時先剝掉,否則切段只剩Live當主題(如寰宇🔴Live／【跨年特別直播】2027跨年不間斷)
+                topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|live|直播)\s*[／/]\s*", "", topic.strip())
                 topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic)[0].strip(" ！!？?。")
                 topic = clean_topic(topic)
                 return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
