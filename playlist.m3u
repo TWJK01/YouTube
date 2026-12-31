@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-31 01:35:01
+# Last Update: 2026-12-31 01:42:37
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TpoWVegk_-Q/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027閃耀新北1314跨河煙火(1900)
 https://www.youtube.com/watch?v=TpoWVegk_-Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nKZtpu-kq9U/maxresdefault.jpg" group-title="跨年特別活動",【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900)
@@ -106,8 +106,8 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】華視新聞
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lWpSnpO-3e8/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-審查行政院「災害防救法部分條文修正草案」
-https://www.youtube.com/watch?v=lWpSnpO-3e8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wCn12dR4uHo/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-313立委補選綠7戰將拍板定案
+https://www.youtube.com/watch?v=wCn12dR4uHo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞】民視新聞
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞】公視新聞
@@ -236,7 +236,7 @@ https://www.youtube.com/watch?v=v8MUGB4vst8
 https://www.youtube.com/watch?v=cimbpAZUjzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5sFglcMEm7I/maxresdefault.jpg" group-title="綜藝",【57怪奇物語】怪奇物語頻道小時線上精選合集
 https://www.youtube.com/watch?v=5sFglcMEm7I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JzqVdxOFChs/maxresdefault.jpg" group-title="綜藝",【明星下班路】大小愛吃經典馬拉松明星下廚爆笑訪談重溫台灣綜藝黃金年代
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JzqVdxOFChs/maxresdefault.jpg" group-title="綜藝",【明星下班路】大小愛吃跨年馬拉松明星下廚爆笑訪談重溫台灣綜藝黃金年代
 https://www.youtube.com/watch?v=JzqVdxOFChs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台北美食篇不間斷
 https://www.youtube.com/watch?v=xyCB4q1wM_o
@@ -602,14 +602,14 @@ https://www.youtube.com/watch?v=PP0Af6WDWo8
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xya011yL2mI/maxresdefault.jpg" group-title="國際",【日テレNEWS】秘密丸木原視聴者質問答日
+https://www.youtube.com/watch?v=xya011yL2mI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uVTVJBNzEOc/maxresdefault.jpg" group-title="國際",【日テレNEWS】止物価高厳年金生活受給者暮実情年総集編日
 https://www.youtube.com/watch?v=uVTVJBNzEOc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4SrWddbDceI/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
 https://www.youtube.com/watch?v=4SrWddbDceI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qMxvh2poPfA/maxresdefault.jpg" group-title="國際",【日テレNEWS】大統領忍耐限体制転換視野圧力国際日
 https://www.youtube.com/watch?v=qMxvh2poPfA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lZoJIoCp64Y/maxresdefault.jpg" group-title="國際",【日テレNEWS】秘密丸木原視聴者質問答日
-https://www.youtube.com/watch?v=lZoJIoCp64Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2PIdi3Xa7TY/maxresdefault.jpg" group-title="國際",【日テレNEWS】羽田空港日
 https://www.youtube.com/watch?v=2PIdi3Xa7TY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/t9kwjZBLI-A/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新配信中日
@@ -660,12 +660,10 @@ https://www.youtube.com/watch?v=5_ZyFQIGwig
 https://www.youtube.com/watch?v=EI1IX-aHGoU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Iu0Hj_DetdI/maxresdefault.jpg" group-title="國際",【JTBC News】국민의힘 정점식 현안 관련
+https://www.youtube.com/watch?v=Iu0Hj_DetdI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q9jfGT_FZdQ/maxresdefault.jpg" group-title="國際",【JTBC News】공습 뒤 꼬인 쿠바 협상…푸
 https://www.youtube.com/watch?v=Q9jfGT_FZdQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NgM-Zf8dDak/maxresdefault.jpg" group-title="國際",【JTBC News】국민의힘 '원칙없는 지방이전
-https://www.youtube.com/watch?v=NgM-Zf8dDak
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tkkuUHwZAxU/maxresdefault.jpg" group-title="國際",【JTBC News】"마이 프레셔스" 공천권 '
-https://www.youtube.com/watch?v=tkkuUHwZAxU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/a01IRzDmZh8/maxresdefault.jpg" group-title="國際",【JTBC News】공습 후 쿠바에 미국인 최대
 https://www.youtube.com/watch?v=a01IRzDmZh8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GkaJRtK1D0o/maxresdefault.jpg" group-title="國際",【JTBC News】국회 본회의 / JTBC N
