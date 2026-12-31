@@ -79,8 +79,6 @@
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
 【華視新聞】華視新聞地震,https://www.youtube.com/watch?v=KMMHw8rllic
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
-【民視新聞】台派青年聊天室,https://www.youtube.com/watch?v=U0OeTaEZrAY
-【民視新聞】愛情萬歲,https://www.youtube.com/watch?v=6LNJqheHa_Y
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
@@ -96,15 +94,14 @@
 【中天新聞】中天臨時新聞-跨年"煙火秀"告別2026,https://www.youtube.com/watch?v=mPAY6-jDr8k
 【中天新聞】中天臨時新聞-台北101跨年煙火現場,https://www.youtube.com/watch?v=A35GZbKCuBE
 【中天新聞】中天臨時新聞-南韓樂天世界塔嗨迎2027,https://www.youtube.com/watch?v=z-zoLbz1uBM
-【中天新聞】中天臨時新聞-不走狂歡路線!日本跨年2027敲鐘解憂,https://www.youtube.com/watch?v=53Up5IGoynk
 【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場,https://www.youtube.com/watch?v=QiPK0WeFZ2M
+【中天新聞】中天臨時新聞-台中最強跨年夜,https://www.youtube.com/watch?v=3PGTzFr0AG8
 【TVBS新聞】TVBS臨時新聞-迎接2027！直擊跨年台北街頭,https://www.youtube.com/watch?v=_5nTNII09fs
-【TVBS新聞】TVBS十點不一樣,https://www.youtube.com/watch?v=vgW2IUVcqSw
 【TVBS新聞】TVBS臨時新聞-主播陪你一起跨年,https://www.youtube.com/watch?v=Rgy6RIufkCE
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
-【寰宇新聞】寰宇臨時新聞-首爾普信閣敲鐘迎2027,https://www.youtube.com/watch?v=_1TwQ27Rc24
+【寰宇新聞】寰宇臨時新聞-倒數煙火秀！全程直擊,https://www.youtube.com/watch?v=kl1oXXwyT1U
 【寰宇新聞】寰宇臨時新聞-跨年不間斷！全球各地慶祝倒數馬拉松,https://www.youtube.com/watch?v=QPfLvgJzj4Q
 【寰宇新聞】寰宇臨時新聞-跨年夜變天連假冷氣團罩住,https://www.youtube.com/watch?v=sQlZeU9zCfE
 【寰宇新聞】寰宇臨時新聞-川普已簽署加速對台軍售的「豪豬法案」,https://www.youtube.com/watch?v=WvfWrzUPrpw
@@ -222,7 +219,6 @@
 【GTV DRAMA English】惡作劇之吻馬拉松,https://www.youtube.com/watch?v=1ErR9tMU9b8
 【Studio886】海派甜心楊丞琳羅志祥經典台劇,https://www.youtube.com/watch?v=ZCDCoNN9134
 【緯來育樂台】馬拉松盛世之下暗流湧動連環奇案雙胞胎身分互換跨時空書信一次追完集神反轉,https://www.youtube.com/watch?v=vvA64l6k7hQ
-【精选大剧】南拳豪雄乱世香港华洋擂台风云再起叶问三战英国拳王以一身硬骨守护民族尊严,https://www.youtube.com/watch?v=OY_jgczpjuo
 【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场,https://www.youtube.com/watch?v=eDx3pq9cgkY
 【华录百納熱播劇場】马拉松品味红学致敬经典高清不卡一镜到底沉浸体验百纳热播剧场,https://www.youtube.com/watch?v=bSdNEtmTkDQ
 【CCTV电视剧】马拉松康熙王朝千古一帝康熙帝的传奇一生,https://www.youtube.com/watch?v=ltRm3zNP0EQ
@@ -355,8 +351,8 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
+【ANNnewsCH】深夜最新情報厳選届朝,https://www.youtube.com/watch?v=F3aVWRr9VCc
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=YkQgyiBCH9k
-【ANNnewsCH】夜最新情報厳選届朝,https://www.youtube.com/watch?v=nssDXpFJ85g
 【ANNnewsCH】攻撃米国民守主張氏攻撃受施設一部組立工場大統領朝,https://www.youtube.com/watch?v=yBYTbd9v7BM
 【ANNnewsCH】強烈寒波列島新年大荒日本海側冬嵐北海道暴風雪予想朝,https://www.youtube.com/watch?v=p4cqHuTRFWo
 【ANNnewsCH】年末年始渋滞状況高速道路様子時間配信東名中央道関越道東北道朝,https://www.youtube.com/watch?v=PP0Af6WDWo8
@@ -382,12 +378,9 @@
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2,https://www.youtube.com/watch?v=2f9NOSw-FqM
-【YTN】2026 '제야의 종' 타종,https://www.youtube.com/watch?v=JkYBG0M-op4
 【YTN】제주 해안 덮친 '기름 범벅,https://www.youtube.com/watch?v=92ovWncPlw4
 【YTN】첫 해맞이부터 '얼어붙는다',https://www.youtube.com/watch?v=CgbKhqcJp-A
 【YTN】"우리 모두 속았다"…트럼프,https://www.youtube.com/watch?v=bOot0fYTktQ
-【YTN】벼랑 끝 몰린 쿠바의 대반격,https://www.youtube.com/watch?v=Jg3yMSSJFpE
-【YTN】체감 영하 23도에 눈폭탄까,https://www.youtube.com/watch?v=JaAdNCdrTf8
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
 【연합뉴스TV】2027년 새해 맞이 카운트,https://www.youtube.com/watch?v=3sH1UNpuV60
 【연합뉴스TV】"2027년 정미년 모두 행,https://www.youtube.com/watch?v=tnUOcG6H10Q
@@ -398,13 +391,11 @@
 【연합뉴스TV】'소복소복' 눈 내린 서울,https://www.youtube.com/watch?v=CiApReEo7Rk
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
 【JTBC News】2027 새해맞이 DDP 신,https://www.youtube.com/watch?v=duFq9Q0NqgI
-【JTBC News】2027 새해맞이 광화문 신,https://www.youtube.com/watch?v=aBzXfBvHID0
 【JTBC News】2027 롯데월드타워 더 카,https://www.youtube.com/watch?v=eBWRXvfVino
 【JTBC News】정부 임시국무회의 열고 일,https://www.youtube.com/watch?v=mPvIV2xlU60
 【JTBC News】제야의 종 타종행사...이,https://www.youtube.com/watch?v=--tV7E-WoEs
 【JTBC News】"직무정지 당연"하다더니…',https://www.youtube.com/watch?v=C2Ga-mttBVU
 【JTBC News】"더는 두고보지 않겠다" 경,https://www.youtube.com/watch?v=XLzLfEIJk0g
-【JTBC News】"2026 잘가!" 보신각,https://www.youtube.com/watch?v=S56uW_wQ4OU
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=JGFSgayLB48
@@ -415,8 +406,6 @@
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=6fZmmVk7U1o
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
 【全球大視野】南韓樂天世界塔嗨迎萬枚煙火齊發,https://www.youtube.com/watch?v=P7uEPiS07Lg
-【全球大視野】不走狂歡路線日本跨年敲鐘解憂,https://www.youtube.com/watch?v=6N7FdM5nwqo
-【全球大視野】史上規模最大香港維港分鐘煙火秀創紀錄,https://www.youtube.com/watch?v=3zE33oE4Jvg
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
 【新台派上線】立委補選倒數天賴清德整軍待發備戰鄭麗文史詩級擺爛誰當市長真的不一樣何欣純翻轉台中上任一週在地人就有感李正皓主持,https://www.youtube.com/watch?v=nWWCvtqdNSc
 【94要客訴】迎雪梨跨年煙火打造宇宙與銀河美景三立新聞網,https://www.youtube.com/watch?v=cwa8QSIpkVU
@@ -426,7 +415,6 @@
 【中時新聞網】🔴｜2026.12.31 @C,https://www.youtube.com/watch?v=ZEMGY882CTY
 【新聞挖挖哇！】生病到最後誰能決定你生死病人自主權利法修法後重大差異身價上億老翁申請監護宣告嗎幫重病家人擅自拔管算謀殺左左吳佳璇顏冰心張凱評劉怡里陳品攸,https://www.youtube.com/watch?v=YfCxnC3sipE
 【朱學恒的萬事通事務所】2027 Horoscope,https://www.youtube.com/watch?v=9rS8PhRMba0
-【頭條開講】南韓樂天世界塔嗨迎萬枚煙火齊發全球大視野,https://www.youtube.com/watch?v=ykfjFU4m658
 【頭條開講】不走狂歡路線日本跨年敲鐘解憂全球大視野,https://www.youtube.com/watch?v=LrZ1I_KdkuQ
 【少康戰情室】政經說政論小時互動豪豬法案川普簽了加速對台軍售審查期縮至天外媒揭習近平按兵不動大顧慮新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
@@ -439,7 +427,6 @@
 【桐瑛台南電視臺】「桐瑛台南電視臺」直播,https://www.youtube.com/watch?v=9lfIR_tHTa4
 【momo購物一台】購物一台頻道小時線上,https://www.youtube.com/watch?v=didkukfD9QA
 【momo購物二台】購物二台頻道小時線上,https://www.youtube.com/watch?v=xbNWkUyxQGM
-【信吉衛視】連線,https://www.youtube.com/watch?v=5Qz4JxWjHs8
 【信吉衛視】頻道小時,https://www.youtube.com/watch?v=HBTaw9FD3nM
 【ViVa TV美好家庭購物】美好購物台線上看,https://www.youtube.com/watch?v=rc8px6ti8fc
 【ViVa TV美好家庭購物】美好購物台線上看2,https://www.youtube.com/watch?v=MHoyggBaFW4
