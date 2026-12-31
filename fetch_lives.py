@@ -479,7 +479,14 @@ MANUAL_LINKS = {
         "【宜蘭市公所】宜蘭市跨年晚會(1900),https://www.youtube.com/watch?v=ZedaDD-tmMY",
         "【新竹縣政府】大新竹跨年晚會(1900),https://www.youtube.com/watch?v=0ha4RoP9cfY",
         "【三立新聞】台中麗寶跨年演唱會(2100),https://www.youtube.com/watch?v=reytmFj6WWA",
-        "【民視新聞】台北101跨年煙火(2350),https://www.youtube.com/watch?v=yEp1J9SnHts"
+        "【民視新聞】台北101跨年煙火(2350),https://www.youtube.com/watch?v=yEp1J9SnHts",
+        "【東港好鎮】東港跨年晚會東潮光年(1730),https://www.youtube.com/watch?v=ekDyQLcHpes",
+        "【民視新聞】全台跨年倒數煙火秀(1600),https://www.youtube.com/watch?v=_7i8vI_mVuI",
+        "【三立新聞】閃耀新北1314跨河煙火(2000),https://www.youtube.com/watch?v=FmJwDmItu2Y",
+        "【鏡新聞】閃耀新北1314跨河煙火(2027),https://www.youtube.com/watch?v=l5mabHqwmkk",
+        "【台視新聞】劍湖山摩天輪跨年煙火(2350),https://www.youtube.com/watch?v=8_zJ-HQsgU0",
+        "【中嘉新聞】基隆海洋廣場跨年即時影像(1700),https://www.youtube.com/watch?v=KWRYACSqp-k",
+        "【世界】全球跨年倒數即時影像(1200),https://www.youtube.com/watch?v=1cmBLPY--l4"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
