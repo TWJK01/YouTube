@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-31 12:22:22
+# Last Update: 2026-12-31 12:32:55
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_7i8vI_mVuI/maxresdefault.jpg" group-title="跨年特別活動",【民視新聞】全台跨年倒數煙火秀(1600)
 https://www.youtube.com/watch?v=_7i8vI_mVuI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o6DfLL0G7I0/maxresdefault.jpg" group-title="跨年特別活動",【TVBS新聞】全台跨年煙火接力(1700)
@@ -88,6 +88,8 @@ https://www.youtube.com/watch?v=1cmBLPY--l4
 https://www.youtube.com/watch?v=U4emoCVWCU8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qOtAA7nXe3g/maxresdefault.jpg" group-title="跨年特別活動",【非凡電視】紐西蘭奧克蘭跨年(1900)
 https://www.youtube.com/watch?v=qOtAA7nXe3g
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9BKa_FgV80Q/maxresdefault.jpg" group-title="跨年特別活動",【江蘇衛視】更好2027江蘇衛視跨年演唱會(1930)
+https://www.youtube.com/watch?v=9BKa_FgV80Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QM7_HD6wjrs/maxresdefault.jpg" group-title="跨年特別活動",【雪梨】雪梨跨年煙火(2100)
 https://www.youtube.com/watch?v=QM7_HD6wjrs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JtPrLuJ_0ic/maxresdefault.jpg" group-title="跨年特別活動",【非凡電視】雪梨跨年煙火(2100)
@@ -130,10 +132,10 @@ https://www.youtube.com/watch?v=fRkNAZwF4rU
 https://www.youtube.com/watch?v=SgRKSTXk5cc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_-25RVVJANI/maxresdefault.jpg" group-title="台灣",【台灣颱風論壇】花蓮萬里溪堰塞湖
 https://www.youtube.com/watch?v=_-25RVVJANI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-6fN3CMpabQ/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-閃耀新北「淡江大橋」13分14秒
+https://www.youtube.com/watch?v=-6fN3CMpabQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XyGFgzSY0XE/maxresdefault.jpg" group-title="台灣",【台視新聞】台視整點新聞
 https://www.youtube.com/watch?v=XyGFgzSY0XE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/f-uCPNQFK9A/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-全球最早跨年
-https://www.youtube.com/watch?v=f-uCPNQFK9A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
@@ -154,6 +156,8 @@ https://www.youtube.com/watch?v=hg4nYb3jE9A
 https://www.youtube.com/watch?v=pM-1ytfQhos
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視二臺
 https://www.youtube.com/watch?v=QDxRJP-wfeI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Fr4LKKyMsSg/maxresdefault.jpg" group-title="台灣",【鏡新聞】愛情萬歲
+https://www.youtube.com/watch?v=Fr4LKKyMsSg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_3DxEijI7ds/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞-兒童新樂園呼應2027年
 https://www.youtube.com/watch?v=_3DxEijI7ds
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WxYbhSM3Z_c/maxresdefault.jpg" group-title="台灣",【鏡新聞】有話鏡來講
@@ -168,9 +172,15 @@ https://www.youtube.com/watch?v=V1p33hqPrUk
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EdRvKEBQhHg/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
+https://www.youtube.com/watch?v=EdRvKEBQhHg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8D_GzlkXh70/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-彩券開獎
+https://www.youtube.com/watch?v=8D_GzlkXh70
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Lz8ChGuU9-E/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞2
+https://www.youtube.com/watch?v=Lz8ChGuU9-E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台灣地震即時監測
 https://www.youtube.com/watch?v=0pSsOaSxWhE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞3
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
@@ -188,6 +198,8 @@ https://www.youtube.com/watch?v=a9ucjANKNJM
 https://www.youtube.com/watch?v=2PAcaEDQiog
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QiPK0WeFZ2M/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場
 https://www.youtube.com/watch?v=QiPK0WeFZ2M
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hxZaXIg0cVk/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-新北1314跨河煙火
+https://www.youtube.com/watch?v=hxZaXIg0cVk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xe2kzTz68c4/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-跨年倒數前哨戰！全球煙火接力迎新
 https://www.youtube.com/watch?v=xe2kzTz68c4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Rgy6RIufkCE/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-主播陪你一起跨年
@@ -240,6 +252,8 @@ https://www.youtube.com/watch?v=X-HTZdV960U
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ll3sMSP40e8/maxresdefault.jpg" group-title="台灣",【八度空间华语新闻】八度空间华语新闻
 https://www.youtube.com/watch?v=ll3sMSP40e8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nDn2-MqND2M/maxresdefault.jpg" group-title="台灣",【8world新聞】8world臨時新聞-加冷汇迎接元旦公众陆续抵达庆祝跨年夜
+https://www.youtube.com/watch?v=nDn2-MqND2M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rCEnjhhgPXc/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -424,6 +438,8 @@ https://www.youtube.com/watch?v=HKDuzWlyGts
 https://www.youtube.com/watch?v=1ErR9tMU9b8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZCDCoNN9134/maxresdefault.jpg" group-title="影劇",【Studio886】海派甜心楊丞琳羅志祥經典台劇
 https://www.youtube.com/watch?v=ZCDCoNN9134
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/os5ytbPmV94/maxresdefault.jpg" group-title="影劇",【Vidol TV】彩券開獎
+https://www.youtube.com/watch?v=os5ytbPmV94
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vvA64l6k7hQ/maxresdefault.jpg" group-title="影劇",【緯來育樂台】馬拉松盛世之下暗流湧動連環奇案雙胞胎身分互換跨時空書信一次追完集神反轉
 https://www.youtube.com/watch?v=vvA64l6k7hQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OY_jgczpjuo/maxresdefault.jpg" group-title="影劇",【精选大剧】南拳豪雄乱世香港华洋擂台风云再起叶问三战英国拳王以一身硬骨守护民族尊严
@@ -740,6 +756,8 @@ https://www.youtube.com/watch?v=Jg3yMSSJFpE
 https://www.youtube.com/watch?v=JaAdNCdrTf8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K3SfDoSx3ZU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】한라산·간절곶·호미곶 등 '
+https://www.youtube.com/watch?v=K3SfDoSx3ZU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kzIbDh-3GsE/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"대만에 큰 위기 닥쳤다"…
 https://www.youtube.com/watch?v=kzIbDh-3GsE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HTkiUTDqP-g/maxresdefault.jpg" group-title="國際",【연합뉴스TV】쿠바 공습 이틀 만에 이란
@@ -784,6 +802,10 @@ https://www.youtube.com/watch?v=-749G_cV2KE
 https://www.youtube.com/watch?v=DLxvqDA0Ts0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2MzDV8lrXes/maxresdefault.jpg" group-title="政論",【94要客訴】彩券開獎三立新聞網
+https://www.youtube.com/watch?v=2MzDV8lrXes
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tpbt_8_zfVM/maxresdefault.jpg" group-title="政論",【94要客訴】兒童新樂園施放煙火迎接年三立新聞網
+https://www.youtube.com/watch?v=tpbt_8_zfVM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
