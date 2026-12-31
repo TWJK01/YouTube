@@ -820,11 +820,12 @@ def extract_best_title(v_title, nickname):
         # 臨時新聞事件直播（標題自帶24小時的才是新聞連播，維持本名；事件型標臨時新聞）
         # 「🔴LIVE 主題」型（LIVE後接空白、非LIVE／）也是事件直播，如TVBS「🔴LIVE 2026最後一天！迎接2027跨年倒數」，
         # 不可佔本名把24小時連播擠成編號；帶新聞台/不斷電字樣者視為連播不套用
-        _live_space = v_title.strip().lstrip("🔴🟢 ").startswith(("LIVE ", "Live ", "live ")) and "新聞台" not in v_title and "不斷電" not in v_title
+        # LIVE 直接接年份數字(如TVBS「🔴LIVE2027跨年盛典」無空白)也是事件直播
+        _live_space = (v_title.strip().lstrip("🔴🟢 ").startswith(("LIVE ", "Live ", "live ")) or bool(re.match(r"(LIVE|Live|live)(?=[0-9])", v_title.strip().lstrip("🔴🟢 ")))) and "新聞台" not in v_title and "不斷電" not in v_title
         if (any(k in v_title for k in ("直播完整版", "LIVE直播", "直播中", "中天直播")) or _live_space or v_title.strip().lstrip("🔴🟢 ").startswith(("直播／", "Live／", "LIVE／", "【LIVE】", "【Live】", "[LIVE]", "【直播】"))) and "24小時" not in v_title and "24h" not in v_title.lower():
             base = display[:-2] if display.endswith("新聞") else display
             topic = re.sub(r"【[^】]*】", "", v_title)
-            topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|live|直播)(?:[／/]\s*|\s+)", "", topic.strip())
+            topic = re.sub(r"^(🔴|🟢)?\s*(LIVE|Live|live|直播)(?:[／/]\s*|\s+|(?=[0-9]))", "", topic.strip())
             # 年份後接空白才是日期前綴可剝；「2026最後一天」這類年份是主題的一部分要保留
             topic = re.sub(r"^\d{4}\s+", "", topic)
             topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic)[0].strip(" ！!？?。")
