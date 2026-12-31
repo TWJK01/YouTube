@@ -882,12 +882,15 @@ def extract_best_title(v_title, nickname):
                 return f"【{display}】{base}臨時新聞-{topic}"
         # 節目/主題型直播通則：原始標題完全沒有24小時/直播/LIVE等連播標記、也沒寫頻道名，
         # 多半是節目或主題直播（如TVBS財經股市主題句），標臨時新聞-主題，不可佔本名把24小時連播擠成編號
-        if not any(k in v_title for k in ("24小時", "24 小時", "24H", "24h", "直播", "LIVE", "Live", "live", "不斷電", "線上看", "新聞台")) and display not in v_title:
+        if not any(k in v_title for k in ("24小時", "24 小時", "24H", "24h", "直播", "LIVE", "Live", "live", "不斷電", "線上看", "新聞台")):
             base = display[:-2] if display.endswith("新聞") else display
-            if base not in v_title:
+            # 台名只出現在尾段署名(如「迎接2027！直擊跨年台北街頭… I TVBS NEWS」)不算連播,
+            # 只看首段有沒有台名,否則事件直播會佔本名把24小時連播擠成編號
+            _head = re.split(r"[｜|／]|(?<!\d)/(?!\d)|\sI\s", re.sub(r"【[^】]*】", "", v_title).strip())[0]
+            if base not in _head and display not in _head:
                 topic = re.sub(r"【[^】]*】", "", v_title)
                 # 首段太短（如「台股 輝達...」首段僅2字）時併入後續段落湊主題，避免落回本名擠編號
-                topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic.strip())[0].strip(" ！!？?。")
+                topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)|\sI\s", topic.strip())[0].strip(" ！!？?。")
                 topic = clean_topic(topic)
                 if len(topic) >= 4:
                     return f"【{display}】{base}臨時新聞-{topic}"
