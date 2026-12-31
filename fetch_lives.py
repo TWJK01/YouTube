@@ -462,12 +462,6 @@ MANUAL_LINKS = {
         "【鏡電視】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=H-DZpVeezrc",
         "【鏡新聞】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=a5EOgjN9kx4",
         "【鏡電視】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=STZbaBgULhU",
-        "【總統府】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=T1kOMRVw_9c",
-        "【賴清德】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=xCRg8eBorZ8",
-        "【台視新聞】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=UKjx47V-Kog",
-        "【中天電視】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=YMi4EanGBow",
-        "【TVBS新聞】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=kOWBlCrHCw4",
-        "【中天電視】台北市政府元旦升旗典禮(0700),https://www.youtube.com/watch?v=FzxJYmS-tLg",
         "【東森新聞】田中斑馬跨年晚會(1900),https://www.youtube.com/watch?v=gPkW6v9b_Uk",
         "【雲林縣政府】雲林Holy High跨年晚會(1900),https://www.youtube.com/watch?v=rOB_dCrOqlY",
         "【三立新聞】台中水湳跨年晚會(1900),https://www.youtube.com/watch?v=ARreFcj_WFk",
@@ -689,11 +683,14 @@ def clean_topic(topic):
                 # 上限16會落入14字硬截、切成「…摧毀哈瓦」半個地名
                 # 空白前段以出席/參加/主持等需受詞的動詞結尾時不可在此斷句,
                 # 如「行政院長卓榮泰出席 2026商業領袖座談會」斷在出席後主題不完整,繼續往後找斷句
-                if 8 <= idx <= 20 and not (ch.isspace() and t[:idx].endswith(("出席", "參加", "主持", "拜會", "會見"))):
+                # 開頭是引號標語(如「旋向新程共織高雄」賴瑞隆就任後首出席元旦升旗)時
+                # 標語本身佔約10字,斷句上限放寬到24,否則14字硬截切成「…賴瑞隆就」半句
+                _blim = 24 if b[:1] in "「『《" else 20
+                if 8 <= idx <= _blim and not (ch.isspace() and t[:idx].endswith(("出席", "參加", "主持", "拜會", "會見"))):
                     t = t[:idx]
                     boundary = True
                     break
-                if idx > 20:
+                if idx > _blim:
                     break
                 if not ch.isspace():
                     idx += 1
