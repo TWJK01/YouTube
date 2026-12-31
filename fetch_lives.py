@@ -469,7 +469,17 @@ MANUAL_LINKS = {
         "【非凡電視】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=JtPrLuJ_0ic",
         "【非凡電視】台北101跨年煙火(2350),https://www.youtube.com/watch?v=XiRMrpNm1R8",
         "【非凡電視】高雄義大999秒跨年煙火(2350),https://www.youtube.com/watch?v=KsLuZ2Z7bLE",
-        "【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI"
+        "【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI",
+        "【臺東縣政府】台東跨年晚會(1730),https://www.youtube.com/watch?v=tE_Ggfhwon0",
+        "【TVBS新聞】台南好YOUNG跨年晚會(1800),https://www.youtube.com/watch?v=sKKEEsO1cRU",
+        "【嘉義+1】嘉義市跨年晚會(1800),https://www.youtube.com/watch?v=K40ILwr9-yk",
+        "【壹電視】高雄雄嗨趴跨年晚會(1855),https://www.youtube.com/watch?v=QpAJGpK2OU0",
+        "【三立新聞】台中水湳跨年晚會(1900),https://www.youtube.com/watch?v=ARreFcj_WFk",
+        "【臺北市政府】台北跨年晚會(1900),https://www.youtube.com/watch?v=CxXm4gmvFmE",
+        "【宜蘭市公所】宜蘭市跨年晚會(1900),https://www.youtube.com/watch?v=ZedaDD-tmMY",
+        "【新竹縣政府】大新竹跨年晚會(1900),https://www.youtube.com/watch?v=0ha4RoP9cfY",
+        "【三立新聞】台中麗寶跨年演唱會(2100),https://www.youtube.com/watch?v=reytmFj6WWA",
+        "【民視新聞】台北101跨年煙火(2350),https://www.youtube.com/watch?v=yEp1J9SnHts"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
