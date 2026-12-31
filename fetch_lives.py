@@ -558,7 +558,6 @@ MANUAL_LINKS = {
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
     ],
     "體育,#genre#": [
-        "【TPBL】蝦皮購物TPBL例行賽G041新竹御嵿攻城獅vs臺北台新戰神,https://www.youtube.com/watch?v=Q_-eOAPLGT8"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
