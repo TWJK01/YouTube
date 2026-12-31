@@ -574,9 +574,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU",
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
     ],
-    "體育,#genre#": [
-        "【憨三直播】2026中日會長盃國際青少棒邀請賽交叉循環賽G86日本東北選拔vs嘉市民生,https://www.youtube.com/watch?v=udO7vMfJ5cY"
-    ],
+    "體育,#genre#": [],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
