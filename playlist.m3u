@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-31 23:12:25
+# Last Update: 2026-12-31 23:30:41
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_7i8vI_mVuI/maxresdefault.jpg" group-title="跨年特別活動",【民視新聞】全台跨年倒數煙火秀(1600)
 https://www.youtube.com/watch?v=_7i8vI_mVuI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o6DfLL0G7I0/maxresdefault.jpg" group-title="跨年特別活動",【TVBS新聞】全台跨年煙火接力(1700)
@@ -160,8 +160,6 @@ https://www.youtube.com/watch?v=o_NzucbViGM
 https://www.youtube.com/watch?v=DfPUJBcWGJA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hrkT5wXCtdM/maxresdefault.jpg" group-title="台灣",【中視新聞】中視臨時新聞-法國迎接2027
-https://www.youtube.com/watch?v=hrkT5wXCtdM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
 https://www.youtube.com/watch?v=baDV1O5EBP0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCnaIE_SAtM/maxresdefault.jpg" group-title="台灣",【中視新聞HD】中視新聞HD
@@ -170,6 +168,8 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】華視新聞
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/T0KvRzO7VoY/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-活力「羊」溢迎2027
+https://www.youtube.com/watch?v=T0KvRzO7VoY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ib1aoygz250/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-談2028藍白不能為合而合
 https://www.youtube.com/watch?v=Ib1aoygz250
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z9CnoZI9epA/maxresdefault.jpg" group-title="台灣",【民視新聞】民視臨時新聞-「旋向新程共織高雄」賴瑞隆就
@@ -200,6 +200,8 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PTGs2FR-8m8/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-蔣萬安出席北市元旦升旗
+https://www.youtube.com/watch?v=PTGs2FR-8m8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GvXjlly9uOc/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-國民黨116年元旦升旗
 https://www.youtube.com/watch?v=GvXjlly9uOc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bb1-QfnKw9g/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-迎接2027年第一道曙光
@@ -216,12 +218,16 @@ https://www.youtube.com/watch?v=QZUWegcPdtQ
 https://www.youtube.com/watch?v=YXZpOIClC5I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
 https://www.youtube.com/watch?v=vr3XyVCR4T0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Keel76d9xOo/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-台北市府前迎元旦
+https://www.youtube.com/watch?v=Keel76d9xOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
 https://www.youtube.com/watch?v=2mCSYvcfhtc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Qvpnv-pdsZI/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-東京明治神宮迎新歲
+https://www.youtube.com/watch?v=Qvpnv-pdsZI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sQlZeU9zCfE/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-跨年夜變天連假冷氣團罩住
 https://www.youtube.com/watch?v=sQlZeU9zCfE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WvfWrzUPrpw/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-川普已簽署加速對台軍售的「豪豬法案」
@@ -234,6 +240,8 @@ https://www.youtube.com/watch?v=w87VGpgd90U
 https://www.youtube.com/watch?v=6IquAgfvYmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LqIMxdJiztU/maxresdefault.jpg" group-title="台灣",【寰宇全視界】寰宇全視界
 https://www.youtube.com/watch?v=LqIMxdJiztU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/f1WrQfB8aKo/maxresdefault.jpg" group-title="台灣",【udn新聞】udn臨時新聞-北市迎接元旦升旗路跑
+https://www.youtube.com/watch?v=f1WrQfB8aKo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sSGdKGc9cE4/maxresdefault.jpg" group-title="台灣",【udn新聞】udn臨時新聞-國民黨2027元旦升旗
 https://www.youtube.com/watch?v=sSGdKGc9cE4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-GI_1oedg_I/maxresdefault.jpg" group-title="台灣",【新唐人亞太台】新唐人亞太台新唐人全球晨報
@@ -754,8 +762,6 @@ https://www.youtube.com/watch?v=HTkiUTDqP-g
 https://www.youtube.com/watch?v=6QZ_qc75ihU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/d6CgQYXhH1Q/maxresdefault.jpg" group-title="國際",【JTBC News】2027 정미년 새해 0시
 https://www.youtube.com/watch?v=d6CgQYXhH1Q
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cbXxcjt8oDQ/maxresdefault.jpg" group-title="國際",【JTBC News】국민의힘 2027 신년 인사
-https://www.youtube.com/watch?v=cbXxcjt8oDQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1P0Fsiazcyw/maxresdefault.jpg" group-title="國際",【JTBC News】2027 새해맞이 카운트다운
 https://www.youtube.com/watch?v=1P0Fsiazcyw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lcMOZ1PSrRs/maxresdefault.jpg" group-title="國際",【JTBC News】2027 정미년 새해 첫 일
@@ -764,8 +770,6 @@ https://www.youtube.com/watch?v=lcMOZ1PSrRs
 https://www.youtube.com/watch?v=8GEtkdePXk8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mPvIV2xlU60/maxresdefault.jpg" group-title="國際",【JTBC News】정부 임시국무회의 열고 일
 https://www.youtube.com/watch?v=mPvIV2xlU60
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/C2Ga-mttBVU/maxresdefault.jpg" group-title="國際",【JTBC News】"직무정지 당연"하다더니…'
-https://www.youtube.com/watch?v=C2Ga-mttBVU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
@@ -790,12 +794,14 @@ https://www.youtube.com/watch?v=XYSkOnlFads
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4bUBuRjeYio/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】蔣萬安出席北市元旦升旗人齊聚路跑迎新年
+https://www.youtube.com/watch?v=4bUBuRjeYio
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AE9rJn-2tVM/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】國民黨年元旦升旗鄭麗文發表新年談話
 https://www.youtube.com/watch?v=AE9rJn-2tVM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/P3tt6up_9es/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】元旦府前升旗賴清德韓國瑜鄭麗文都到場
 https://www.youtube.com/watch?v=P3tt6up_9es
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lSO90K4vXNM/maxresdefault.jpg" group-title="政論",【中時新聞網】法國迎接凱旋門跨年煙火秀
-https://www.youtube.com/watch?v=lSO90K4vXNM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4bn4M_9H1q0/maxresdefault.jpg" group-title="政論",【國民大會】台北市府前迎元旦蔣萬安出席升旗典禮
+https://www.youtube.com/watch?v=4bn4M_9H1q0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KDTkzOcX5Eg/maxresdefault.jpg" group-title="政論",【中天深喉嚨】年高雄元旦升旗現場樂儀隊表演迎接嶄新一年
 https://www.youtube.com/watch?v=KDTkzOcX5Eg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EGGsS7EO-mM/maxresdefault.jpg" group-title="政論",【中天深喉嚨】元旦府前升旗賴清德韓國瑜鄭麗文都到場
@@ -810,8 +816,8 @@ https://www.youtube.com/watch?v=H24jfA1tlqs
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WeqHGaOq2fM/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
 https://www.youtube.com/watch?v=WeqHGaOq2fM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nyVI4HBK6t0/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
-https://www.youtube.com/watch?v=nyVI4HBK6t0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RUzd7OoZ-ro/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
+https://www.youtube.com/watch?v=RUzd7OoZ-ro
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UT3aKhdPlyI/maxresdefault.jpg" group-title="購物",【三聖電視台】三聖台灣民俗布袋戲網路節目
 https://www.youtube.com/watch?v=UT3aKhdPlyI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qnzFWjtYSNo/maxresdefault.jpg" group-title="購物",【桐瑛台中電視臺】蓁鑽台中電視臺
