@@ -483,12 +483,7 @@ MANUAL_LINKS = {
         "【世界】全球跨年倒數即時影像(1200),https://www.youtube.com/watch?v=1cmBLPY--l4",
         "【紐西蘭】奧克蘭天空塔煙火(1900),https://www.youtube.com/watch?v=U4emoCVWCU8",
         "【非凡電視】紐西蘭奧克蘭跨年(1900),https://www.youtube.com/watch?v=qOtAA7nXe3g",
-        "【湖南衛視】湖南衛視芒果TV跨年演唱會(1930),https://www.youtube.com/watch?v=qC8N0L1jGxM",
-        "【浙江衛視】更好2027浙江衛視跨年演唱會(1930),https://www.youtube.com/watch?v=6vQZkXvgyuE",
-        "【東方衛視】夢圓東方2027東方衛視跨年盛典(1930),https://www.youtube.com/watch?v=O6dzQNOOPv0",
-        "【北京衛視】2027北京衛視跨年超創之夜(1930),https://www.youtube.com/watch?v=JQ_NsjAxuiM",
         "【江蘇衛視】更好2027江蘇衛視跨年演唱會(1930),https://www.youtube.com/watch?v=9BKa_FgV80Q",
-        "【央視】啟航2027中央廣播電視總台跨年晚會(2000),https://www.youtube.com/watch?v=aiulafIyiOY",
         "【雪梨】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=QM7_HD6wjrs",
         "【非凡電視】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=JtPrLuJ_0ic",
         "【新加坡】濱海灣跨年煙火(2215),https://www.youtube.com/watch?v=g092OWItdyI",
@@ -810,7 +805,9 @@ def extract_best_title(v_title, nickname):
         if m:
             # 【#PLive】這類標籤只是直播標記、不是節目名，剝掉Live只剩單一字母(如P)不可當節目名，
             # 標臨時新聞-主題(如公視【#PLive】跨年夜冷氣團報到…曾顯示成「公視P」)
-            if re.fullmatch(r'#?[A-Za-z]{0,2}(LIVE|Live|live)', m.group(1).strip()) and "24小時" not in v_title:
+            # 【#跨年直播LIVE】這類以直播/LIVE結尾的事件標籤也不是節目名，標臨時新聞-主題，
+            # 不可佔本名把24小時連播擠成編號(如三立跨年事件曾佔三立新聞、連播變三立新聞3)
+            if (re.fullmatch(r'#?[A-Za-z]{0,2}(LIVE|Live|live)', m.group(1).strip()) or re.fullmatch(r'#?(跨年|煙火|升旗|倒數|現場|即時|特別|專題).{0,4}(直播|LIVE|Live|live)', m.group(1).strip())) and "24小時" not in v_title:
                 base = display[:-2] if display.endswith("新聞") else display
                 topic = re.sub(r"【[^】]*】", "", v_title)
                 topic = re.split(r"[｜|／]|(?<!\d)/(?!\d)", topic)[0].strip(" ！!？?。")
