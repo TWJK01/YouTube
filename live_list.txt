@@ -22,6 +22,12 @@
 【鏡電視】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=H-DZpVeezrc
 【鏡新聞】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=a5EOgjN9kx4
 【鏡電視】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=STZbaBgULhU
+【總統府】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=T1kOMRVw_9c
+【賴清德】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=xCRg8eBorZ8
+【台視新聞】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=UKjx47V-Kog
+【中天電視】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=YMi4EanGBow
+【TVBS新聞】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=kOWBlCrHCw4
+【中天電視】台北市政府元旦升旗典禮(0700),https://www.youtube.com/watch?v=FzxJYmS-tLg
 【東森新聞】田中斑馬跨年晚會(1900),https://www.youtube.com/watch?v=gPkW6v9b_Uk
 【雲林縣政府】雲林Holy High跨年晚會(1900),https://www.youtube.com/watch?v=rOB_dCrOqlY
 【三立新聞】台中水湳跨年晚會(1900),https://www.youtube.com/watch?v=ARreFcj_WFk
@@ -98,6 +104,7 @@
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
 【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
+【udn新聞】udn臨時新聞-中華民國116年元旦總統府升旗典禮,https://www.youtube.com/watch?v=4Ek3RNtgPvQ
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
@@ -328,19 +335,19 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
-【ANNnewsCH】深夜最新情報厳選届朝,https://www.youtube.com/watch?v=F3aVWRr9VCc
+【ANNnewsCH】朝最新情報厳選届朝,https://www.youtube.com/watch?v=Z775xLK2Lag
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=YkQgyiBCH9k
 【ANNnewsCH】攻撃米国民守主張氏攻撃受施設一部組立工場大統領朝,https://www.youtube.com/watch?v=yBYTbd9v7BM
 【ANNnewsCH】強烈寒波列島新年大荒日本海側冬嵐北海道暴風雪予想朝,https://www.youtube.com/watch?v=p4cqHuTRFWo
 【ANNnewsCH】年末年始渋滞状況高速道路様子時間配信東名中央道関越道東北道朝,https://www.youtube.com/watch?v=PP0Af6WDWo8
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=kVtMEQILKxw
+【日テレNEWS】年初日出晴過正月日,https://www.youtube.com/watch?v=f3P51-pY1gs
 【日テレNEWS】訓練企画元自衛官死松本駐屯地衛生科隊員容疑者病院搬送勧社会日,https://www.youtube.com/watch?v=J2wwgmQ9BbE
-【日テレNEWS】東京浅草寺様子迎社会日,https://www.youtube.com/watch?v=KzageXl28Tc
 【日テレNEWS】秘密丸木原視聴者質問答日,https://www.youtube.com/watch?v=UeC62R8foGU
 【日テレNEWS】止物価高厳年金生活受給者暮実情年総集編日,https://www.youtube.com/watch?v=4cbZP86EasA
 【日テレNEWS】大統領大規模攻撃今後数日以内再開検討米報国際日,https://www.youtube.com/watch?v=Wb-odhLGdm0
-【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=i3ozAu-d_Bk
 【日テレNEWS】羽田空港日,https://www.youtube.com/watch?v=2PIdi3Xa7TY
 【日テレNEWS】最新配信中日,https://www.youtube.com/watch?v=t9kwjZBLI-A
 【メ〜テレニュース】Most Recent New,https://www.youtube.com/watch?v=-C6FE2m7kX8
@@ -349,7 +356,7 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
-【TBS NEWS DIG Powered by JNN】最新月日,https://www.youtube.com/watch?v=y0_ODYauV-I
+【TBS NEWS DIG Powered by JNN】朝最新情報月日,https://www.youtube.com/watch?v=oJybauhXQ_Y
 【TBS NEWS DIG Powered by JNN】大統領降伏決国内反対声大大統領正当性再主張国連安保理緊急会合,https://www.youtube.com/watch?v=jeC9MVohemM
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
@@ -383,6 +390,9 @@
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
+【大新聞大爆卦】元旦府前升旗賴清德韓國瑜鄭麗文都到場,https://www.youtube.com/watch?v=P3tt6up_9es
+【中天深喉嚨】元旦府前升旗賴清德韓國瑜鄭麗文都到場,https://www.youtube.com/watch?v=EGGsS7EO-mM
+【哏傳媒】小時不斷電為您呈現盧秀燕拋聯合執政別再拖快表態郭正亮頻道,https://www.youtube.com/watch?v=INjAgdNFcoE
 【少康戰情室】政經說政論小時互動豪豬法案川普簽了加速對台軍售審查期縮至天外媒揭習近平按兵不動大顧慮新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
 購物,#genre#
