@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-31 12:32:55
+# Last Update: 2026-12-31 12:42:40
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_7i8vI_mVuI/maxresdefault.jpg" group-title="跨年特別活動",【民視新聞】全台跨年倒數煙火秀(1600)
 https://www.youtube.com/watch?v=_7i8vI_mVuI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o6DfLL0G7I0/maxresdefault.jpg" group-title="跨年特別活動",【TVBS新聞】全台跨年煙火接力(1700)
@@ -88,8 +88,18 @@ https://www.youtube.com/watch?v=1cmBLPY--l4
 https://www.youtube.com/watch?v=U4emoCVWCU8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qOtAA7nXe3g/maxresdefault.jpg" group-title="跨年特別活動",【非凡電視】紐西蘭奧克蘭跨年(1900)
 https://www.youtube.com/watch?v=qOtAA7nXe3g
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qC8N0L1jGxM/maxresdefault.jpg" group-title="跨年特別活動",【湖南衛視】湖南衛視芒果TV跨年演唱會(1930)
+https://www.youtube.com/watch?v=qC8N0L1jGxM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6vQZkXvgyuE/maxresdefault.jpg" group-title="跨年特別活動",【浙江衛視】更好2027浙江衛視跨年演唱會(1930)
+https://www.youtube.com/watch?v=6vQZkXvgyuE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O6dzQNOOPv0/maxresdefault.jpg" group-title="跨年特別活動",【東方衛視】夢圓東方2027東方衛視跨年盛典(1930)
+https://www.youtube.com/watch?v=O6dzQNOOPv0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JQ_NsjAxuiM/maxresdefault.jpg" group-title="跨年特別活動",【北京衛視】2027北京衛視跨年超創之夜(1930)
+https://www.youtube.com/watch?v=JQ_NsjAxuiM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9BKa_FgV80Q/maxresdefault.jpg" group-title="跨年特別活動",【江蘇衛視】更好2027江蘇衛視跨年演唱會(1930)
 https://www.youtube.com/watch?v=9BKa_FgV80Q
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aiulafIyiOY/maxresdefault.jpg" group-title="跨年特別活動",【央視】啟航2027中央廣播電視總台跨年晚會(2000)
+https://www.youtube.com/watch?v=aiulafIyiOY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QM7_HD6wjrs/maxresdefault.jpg" group-title="跨年特別活動",【雪梨】雪梨跨年煙火(2100)
 https://www.youtube.com/watch?v=QM7_HD6wjrs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JtPrLuJ_0ic/maxresdefault.jpg" group-title="跨年特別活動",【非凡電視】雪梨跨年煙火(2100)
@@ -158,8 +168,6 @@ https://www.youtube.com/watch?v=pM-1ytfQhos
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Fr4LKKyMsSg/maxresdefault.jpg" group-title="台灣",【鏡新聞】愛情萬歲
 https://www.youtube.com/watch?v=Fr4LKKyMsSg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_3DxEijI7ds/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡臨時新聞-兒童新樂園呼應2027年
-https://www.youtube.com/watch?v=_3DxEijI7ds
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WxYbhSM3Z_c/maxresdefault.jpg" group-title="台灣",【鏡新聞】有話鏡來講
 https://www.youtube.com/watch?v=WxYbhSM3Z_c
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】鏡新聞
@@ -184,8 +192,6 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/64aU-C0vmCA/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-何橞瑢播報最熱門新聞
-https://www.youtube.com/watch?v=64aU-C0vmCA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GG6wsjq1ngs/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-淡江大橋首秀
 https://www.youtube.com/watch?v=GG6wsjq1ngs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/A35GZbKCuBE/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台北101跨年煙火現場
@@ -316,8 +322,6 @@ https://www.youtube.com/watch?v=WTojpv_4fjY
 https://www.youtube.com/watch?v=OxQQsIvJTTU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QBvDBKhKYkA/maxresdefault.jpg" group-title="綜藝",【真相觀察】央视名嘴访谈录走近陪伴我们那些年的央视主持人康辉杨澜欧阳夏丹朱迅尼格买提任鲁豫周涛水均益朱军敬一丹李思思
 https://www.youtube.com/watch?v=QBvDBKhKYkA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JQ_NsjAxuiM/maxresdefault.jpg" group-title="綜藝",【北京廣播電視台生活頻道】踏上新征程北京卫视跨年超创之夜
-https://www.youtube.com/watch?v=JQ_NsjAxuiM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/muzKo2VjSAY/maxresdefault.jpg" group-title="影劇",【台視台語台】天上聖母媽祖
 https://www.youtube.com/watch?v=muzKo2VjSAY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HEYnMz9zGhY/maxresdefault.jpg" group-title="影劇",【台視台語台】楊麗花歌仔戲
@@ -464,8 +468,6 @@ https://www.youtube.com/watch?v=sfoFFg4mvAg
 https://www.youtube.com/watch?v=Ae2ZafH7gHw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/96KFs0Nzu1U/maxresdefault.jpg" group-title="影劇",【GC影視】劉若英郭曉冬城裡姑娘嫁進農村這條路到底有多難走
 https://www.youtube.com/watch?v=96KFs0Nzu1U
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O6dzQNOOPv0/maxresdefault.jpg" group-title="影劇",【中国东方卫视官方频道】梦圆东方东方卫视跨年盛典
-https://www.youtube.com/watch?v=O6dzQNOOPv0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vZ5JAMeG4D8/maxresdefault.jpg" group-title="影劇",【China Zone 剧乐部】雍正王朝一口气看过瘾清朝最牛的皇帝老四雍正逆风翻盘的一生唐国强焦晃剧乐部
 https://www.youtube.com/watch?v=vZ5JAMeG4D8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s5UmGmMrdJ0/maxresdefault.jpg" group-title="影劇",【China Zone 剧乐部】琅琊榜全集陪伴看梅长苏搅弄京城风云主演胡歌王凯吴磊刘涛靳东剧乐部
@@ -590,6 +592,8 @@ https://www.youtube.com/watch?v=s1Ylmj87gXY
 https://www.youtube.com/watch?v=34fM2oQgyd4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
 https://www.youtube.com/watch?v=JS94ZmhYUHQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KOh3CpgusPE/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Greatest
+https://www.youtube.com/watch?v=KOh3CpgusPE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uLHoWzJemyk/maxresdefault.jpg" group-title="體育",【WWE】WWE’s Best Matc
 https://www.youtube.com/watch?v=uLHoWzJemyk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nXarldML7iw/maxresdefault.jpg" group-title="體育",【WWE Vault】Highflyers Week
@@ -686,6 +690,8 @@ https://www.youtube.com/watch?v=40GqAOnQGoA
 https://www.youtube.com/watch?v=3MOrgUjiigE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4xKQcLax56Y/maxresdefault.jpg" group-title="音樂",【Dark City Sounds】Best Hip Hop &
 https://www.youtube.com/watch?v=4xKQcLax56Y
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/I6x09gphp-s/maxresdefault.jpg" group-title="音樂",【MEET48 Global】一云跨年
+https://www.youtube.com/watch?v=I6x09gphp-s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m52PNepCPrU/maxresdefault.jpg" group-title="音樂",【MEET48 Global】喜气羊羊跨年联合特别公演
 https://www.youtube.com/watch?v=m52PNepCPrU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZI0zbHFqdsE/maxresdefault.jpg" group-title="音樂",【MEET48 Global】我们的舞台跨年联合特殊公演
