@@ -498,7 +498,12 @@ MANUAL_LINKS = {
         "【中天新聞】高雄雄嗨趴跨年晚會(1855),https://www.youtube.com/watch?v=CMztR95lxEc",
         "【中天新聞】台中最強跨年夜(1900),https://www.youtube.com/watch?v=TXgdYzpmcVE",
         "【東港好鎮】東港跨年晚會現場直播(1730),https://www.youtube.com/watch?v=57DGc0GqtHM",
-        "【TVBS選新聞】主播陪你一起跨年全球煙火接力(1600),https://www.youtube.com/watch?v=PACVZEhBxH8"
+        "【TVBS選新聞】主播陪你一起跨年全球煙火接力(1600),https://www.youtube.com/watch?v=PACVZEhBxH8",
+        "【湖南衛視】湖南衛視芒果TV跨年演唱會(1930),https://www.youtube.com/watch?v=qC8N0L1jGxM",
+        "【浙江衛視】浙江衛視跨年晚會(1930),https://www.youtube.com/watch?v=6vQZkXvgyuE",
+        "【央視】央視跨年晚會啟航2027(2000),https://www.youtube.com/watch?v=aiulafIyiOY",
+        "【三立娛樂】台中麗寶跨年演唱會(2100),https://www.youtube.com/watch?v=vgK_QGh9uAI",
+        "【捷斯文整合行銷】馬祖跨年晚會(1900),https://www.youtube.com/watch?v=W-c5hmpXRqE"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
