@@ -492,7 +492,9 @@ MANUAL_LINKS = {
         "【宜蘭新聞】宜蘭市跨年晚會(2050),https://www.youtube.com/watch?v=sPanxx0JRP8",
         "【西螺鎮公所】西螺跨年晚會(1700),https://www.youtube.com/watch?v=V0IxWPcEq5Y",
         "【中天新聞】高雄雄嗨趴跨年晚會(1855),https://www.youtube.com/watch?v=CMztR95lxEc",
-        "【中天新聞】台中最強跨年夜(1900),https://www.youtube.com/watch?v=TXgdYzpmcVE"
+        "【中天新聞】台中最強跨年夜(1900),https://www.youtube.com/watch?v=TXgdYzpmcVE",
+        "【東港好鎮】東港跨年晚會現場直播(1730),https://www.youtube.com/watch?v=57DGc0GqtHM",
+        "【TVBS選新聞】主播陪你一起跨年全球煙火接力(1600),https://www.youtube.com/watch?v=PACVZEhBxH8"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
