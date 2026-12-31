@@ -483,6 +483,7 @@ MANUAL_LINKS = {
         "【世界】全球跨年倒數即時影像(1200),https://www.youtube.com/watch?v=1cmBLPY--l4",
         "【紐西蘭】奧克蘭天空塔煙火(1900),https://www.youtube.com/watch?v=U4emoCVWCU8",
         "【非凡電視】紐西蘭奧克蘭跨年(1900),https://www.youtube.com/watch?v=qOtAA7nXe3g",
+        "【江蘇衛視】更好2027江蘇衛視跨年演唱會(1930),https://www.youtube.com/watch?v=9BKa_FgV80Q",
         "【雪梨】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=QM7_HD6wjrs",
         "【非凡電視】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=JtPrLuJ_0ic",
         "【新加坡】濱海灣跨年煙火(2215),https://www.youtube.com/watch?v=g092OWItdyI",
