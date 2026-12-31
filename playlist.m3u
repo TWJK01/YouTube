@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-31 09:20:07
+# Last Update: 2026-12-31 09:39:35
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_7i8vI_mVuI/maxresdefault.jpg" group-title="跨年特別活動",【民視新聞】全台跨年倒數煙火秀(1600)
 https://www.youtube.com/watch?v=_7i8vI_mVuI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o6DfLL0G7I0/maxresdefault.jpg" group-title="跨年特別活動",【TVBS新聞】全台跨年煙火接力(1700)
@@ -100,6 +100,14 @@ https://www.youtube.com/watch?v=dMBLmf7dYi4
 https://www.youtube.com/watch?v=iOvXH9UAv2M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8_aXLU4lXgI/maxresdefault.jpg" group-title="跨年特別活動",【非凡電視】紐約時報廣場跨年(1300)
 https://www.youtube.com/watch?v=8_aXLU4lXgI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sPanxx0JRP8/maxresdefault.jpg" group-title="跨年特別活動",【宜蘭新聞】宜蘭市跨年晚會(2050)
+https://www.youtube.com/watch?v=sPanxx0JRP8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V0IxWPcEq5Y/maxresdefault.jpg" group-title="跨年特別活動",【西螺鎮公所】西螺跨年晚會(1700)
+https://www.youtube.com/watch?v=V0IxWPcEq5Y
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CMztR95lxEc/maxresdefault.jpg" group-title="跨年特別活動",【中天新聞】高雄雄嗨趴跨年晚會(1855)
+https://www.youtube.com/watch?v=CMztR95lxEc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TXgdYzpmcVE/maxresdefault.jpg" group-title="跨年特別活動",【中天新聞】台中最強跨年夜(1900)
+https://www.youtube.com/watch?v=TXgdYzpmcVE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -146,19 +154,15 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CMztR95lxEc/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場
-https://www.youtube.com/watch?v=CMztR95lxEc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TXgdYzpmcVE/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台中最強跨年夜
-https://www.youtube.com/watch?v=TXgdYzpmcVE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/A35GZbKCuBE/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台北101跨年煙火現場
 https://www.youtube.com/watch?v=A35GZbKCuBE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9j0o_m75kYU/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-揮别2026最後夕陽
 https://www.youtube.com/watch?v=9j0o_m75kYU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5SPHuG6Bz4o/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-林宜瑾官司扯出賴醫師
 https://www.youtube.com/watch?v=5SPHuG6Bz4o
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QiPK0WeFZ2M/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QiPK0WeFZ2M/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場
 https://www.youtube.com/watch?v=QiPK0WeFZ2M
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3PGTzFr0AG8/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台中最強跨年夜2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3PGTzFr0AG8/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台中最強跨年夜
 https://www.youtube.com/watch?v=3PGTzFr0AG8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lqLq6QdX08Y/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台北101跨年煙火現場2
 https://www.youtube.com/watch?v=lqLq6QdX08Y
@@ -530,8 +534,6 @@ https://www.youtube.com/watch?v=plafD4-z-DE
 https://www.youtube.com/watch?v=dt6dEz1rDzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s1Ylmj87gXY/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴LIVE 24/7! Wiz
 https://www.youtube.com/watch?v=s1Ylmj87gXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hHHZy9x11NI/maxresdefault.jpg" group-title="體育",【憨三直播】2026中日會長盃國際青少棒邀請賽交叉循環賽G88嘉市民生vs日本東関東選拔
-https://www.youtube.com/watch?v=hHHZy9x11NI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
 https://www.youtube.com/watch?v=34fM2oQgyd4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
@@ -650,12 +652,12 @@ https://www.youtube.com/watch?v=PP0Af6WDWo8
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/i3ozAu-d_Bk/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
+https://www.youtube.com/watch?v=i3ozAu-d_Bk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bzRpzW4Kj_k/maxresdefault.jpg" group-title="國際",【日テレNEWS】訓練企画元自衛官死松本駐屯地衛生科隊員容疑者病院搬送勧社会日
 https://www.youtube.com/watch?v=bzRpzW4Kj_k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KF8PM1yYcdg/maxresdefault.jpg" group-title="國際",【日テレNEWS】大雪緊急発表気象庁国交省合同記者会見気象日
 https://www.youtube.com/watch?v=KF8PM1yYcdg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/R1ZECY7tWNs/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
-https://www.youtube.com/watch?v=R1ZECY7tWNs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9s0ykzNhW9A/maxresdefault.jpg" group-title="國際",【日テレNEWS】氏氏平和望米露首脳電話会談年末年始一時停戦入国際日
 https://www.youtube.com/watch?v=9s0ykzNhW9A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xya011yL2mI/maxresdefault.jpg" group-title="國際",【日テレNEWS】秘密丸木原視聴者質問答日
@@ -678,10 +680,10 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Afxz7lmNlz4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】夜最新情報月日
+https://www.youtube.com/watch?v=Afxz7lmNlz4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jeC9MVohemM/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】大統領降伏決国内反対声大大統領正当性再主張国連安保理緊急会合
 https://www.youtube.com/watch?v=jeC9MVohemM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zSS7KRaGWJw/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】昼最新情報月日
-https://www.youtube.com/watch?v=zSS7KRaGWJw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hiq8wvRSrec/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
 https://www.youtube.com/watch?v=hiq8wvRSrec
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u7kCTaCX_J4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】新宿駅前現在様子
@@ -712,10 +714,10 @@ https://www.youtube.com/watch?v=CiApReEo7Rk
 https://www.youtube.com/watch?v=ztyWC0AnD8M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vbWxSYHQcuc/maxresdefault.jpg" group-title="國際",【JTBC News】뉴스룸 – 함박눈 쏟아진 2
+https://www.youtube.com/watch?v=vbWxSYHQcuc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mr7SGnszJkA/maxresdefault.jpg" group-title="國際",【JTBC News】특검 '서강대교 회군' 조
 https://www.youtube.com/watch?v=mr7SGnszJkA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ipmzP7dcgzk/maxresdefault.jpg" group-title="國際",【JTBC News】이가혁 라이브 – 세밑까지
-https://www.youtube.com/watch?v=ipmzP7dcgzk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-r2z7ZTtgOE/maxresdefault.jpg" group-title="國際",【JTBC News】트럼프 "국익 위해 쿠바 공
 https://www.youtube.com/watch?v=-r2z7ZTtgOE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GkaJRtK1D0o/maxresdefault.jpg" group-title="國際",【JTBC News】국회 본회의...여야 일몰법

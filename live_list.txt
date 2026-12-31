@@ -49,6 +49,10 @@
 【倫敦】倫敦眼跨年煙火(0800),https://www.youtube.com/watch?v=dMBLmf7dYi4
 【紐約】時報廣場跨年落球(1300),https://www.youtube.com/watch?v=iOvXH9UAv2M
 【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI
+【宜蘭新聞】宜蘭市跨年晚會(2050),https://www.youtube.com/watch?v=sPanxx0JRP8
+【西螺鎮公所】西螺跨年晚會(1700),https://www.youtube.com/watch?v=V0IxWPcEq5Y
+【中天新聞】高雄雄嗨趴跨年晚會(1855),https://www.youtube.com/watch?v=CMztR95lxEc
+【中天新聞】台中最強跨年夜(1900),https://www.youtube.com/watch?v=TXgdYzpmcVE
 
 台灣,#genre#
 【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
@@ -74,13 +78,11 @@
 【三立新聞】三立臨時新聞-全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場,https://www.youtube.com/watch?v=CMztR95lxEc
-【中天新聞】中天臨時新聞-台中最強跨年夜,https://www.youtube.com/watch?v=TXgdYzpmcVE
 【中天新聞】中天臨時新聞-台北101跨年煙火現場,https://www.youtube.com/watch?v=A35GZbKCuBE
 【中天新聞】中天臨時新聞-揮别2026最後夕陽,https://www.youtube.com/watch?v=9j0o_m75kYU
 【中天新聞】中天臨時新聞-林宜瑾官司扯出賴醫師,https://www.youtube.com/watch?v=5SPHuG6Bz4o
-【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場2,https://www.youtube.com/watch?v=QiPK0WeFZ2M
-【中天新聞】中天臨時新聞-台中最強跨年夜2,https://www.youtube.com/watch?v=3PGTzFr0AG8
+【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場,https://www.youtube.com/watch?v=QiPK0WeFZ2M
+【中天新聞】中天臨時新聞-台中最強跨年夜,https://www.youtube.com/watch?v=3PGTzFr0AG8
 【中天新聞】中天臨時新聞-台北101跨年煙火現場2,https://www.youtube.com/watch?v=lqLq6QdX08Y
 【中天新聞】中天臨時新聞-揮别2026最後夕陽2,https://www.youtube.com/watch?v=I8piti5qmSc
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
@@ -274,7 +276,6 @@
 【Disney Channel】🔴LIVE 24/7! Wiz,https://www.youtube.com/watch?v=s1Ylmj87gXY
 
 體育,#genre#
-【憨三直播】2026中日會長盃國際青少棒邀請賽交叉循環賽G88嘉市民生vs日本東関東選拔,https://www.youtube.com/watch?v=hHHZy9x11NI
 【WCW】Starrcade Watch,https://www.youtube.com/watch?v=34fM2oQgyd4
 【BattleBots】🔴 LIVE Battlebo,https://www.youtube.com/watch?v=JS94ZmhYUHQ
 【WWE】WWE’s Best Matc,https://www.youtube.com/watch?v=uLHoWzJemyk
@@ -338,9 +339,9 @@
 【ANNnewsCH】年末年始渋滞状況高速道路様子時間配信東名中央道関越道東北道朝,https://www.youtube.com/watch?v=PP0Af6WDWo8
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=i3ozAu-d_Bk
 【日テレNEWS】訓練企画元自衛官死松本駐屯地衛生科隊員容疑者病院搬送勧社会日,https://www.youtube.com/watch?v=bzRpzW4Kj_k
 【日テレNEWS】大雪緊急発表気象庁国交省合同記者会見気象日,https://www.youtube.com/watch?v=KF8PM1yYcdg
-【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=R1ZECY7tWNs
 【日テレNEWS】氏氏平和望米露首脳電話会談年末年始一時停戦入国際日,https://www.youtube.com/watch?v=9s0ykzNhW9A
 【日テレNEWS】秘密丸木原視聴者質問答日,https://www.youtube.com/watch?v=xya011yL2mI
 【日テレNEWS】止物価高厳年金生活受給者暮実情年総集編日,https://www.youtube.com/watch?v=uVTVJBNzEOc
@@ -352,8 +353,8 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
+【TBS NEWS DIG Powered by JNN】夜最新情報月日,https://www.youtube.com/watch?v=Afxz7lmNlz4
 【TBS NEWS DIG Powered by JNN】大統領降伏決国内反対声大大統領正当性再主張国連安保理緊急会合,https://www.youtube.com/watch?v=jeC9MVohemM
-【TBS NEWS DIG Powered by JNN】昼最新情報月日,https://www.youtube.com/watch?v=zSS7KRaGWJw
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
@@ -369,8 +370,8 @@
 【연합뉴스TV】'소복소복' 눈 내리는 서울,https://www.youtube.com/watch?v=CiApReEo7Rk
 【연합뉴스TV】서울시 강설 대응 1단계,https://www.youtube.com/watch?v=ztyWC0AnD8M
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】뉴스룸 – 함박눈 쏟아진 2,https://www.youtube.com/watch?v=vbWxSYHQcuc
 【JTBC News】특검 '서강대교 회군' 조,https://www.youtube.com/watch?v=mr7SGnszJkA
-【JTBC News】이가혁 라이브 – 세밑까지,https://www.youtube.com/watch?v=ipmzP7dcgzk
 【JTBC News】트럼프 "국익 위해 쿠바 공,https://www.youtube.com/watch?v=-r2z7ZTtgOE
 【JTBC News】국회 본회의...여야 일몰법,https://www.youtube.com/watch?v=GkaJRtK1D0o
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
