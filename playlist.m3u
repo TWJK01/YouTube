@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-31 14:25:04
+# Last Update: 2026-12-31 14:34:58
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_7i8vI_mVuI/maxresdefault.jpg" group-title="跨年特別活動",【民視新聞】全台跨年倒數煙火秀(1600)
 https://www.youtube.com/watch?v=_7i8vI_mVuI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o6DfLL0G7I0/maxresdefault.jpg" group-title="跨年特別活動",【TVBS新聞】全台跨年煙火接力(1700)
@@ -188,11 +188,13 @@ https://www.youtube.com/watch?v=hGJkDZDchYI
 https://www.youtube.com/watch?v=mPAY6-jDr8k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/A35GZbKCuBE/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-台北101跨年煙火現場
 https://www.youtube.com/watch?v=A35GZbKCuBE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z-zoLbz1uBM/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-南韓樂天世界塔嗨迎2027
+https://www.youtube.com/watch?v=z-zoLbz1uBM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/53Up5IGoynk/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-不走狂歡路線!日本跨年2027敲鐘解憂
 https://www.youtube.com/watch?v=53Up5IGoynk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QiPK0WeFZ2M/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場
 https://www.youtube.com/watch?v=QiPK0WeFZ2M
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_5nTNII09fs/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_5nTNII09fs/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS臨時新聞-迎接2027！直擊跨年台北街頭
 https://www.youtube.com/watch?v=_5nTNII09fs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vgW2IUVcqSw/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS十點不一樣
 https://www.youtube.com/watch?v=vgW2IUVcqSw
@@ -200,10 +202,12 @@ https://www.youtube.com/watch?v=vgW2IUVcqSw
 https://www.youtube.com/watch?v=Rgy6RIufkCE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞網路獨家
 https://www.youtube.com/watch?v=m_dhMSvUCIc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS新聞】TVBS新聞
 https://www.youtube.com/watch?v=2mCSYvcfhtc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_1TwQ27Rc24/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-首爾普信閣敲鐘迎2027
+https://www.youtube.com/watch?v=_1TwQ27Rc24
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QPfLvgJzj4Q/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-跨年不間斷！全球各地慶祝倒數馬拉松
 https://www.youtube.com/watch?v=QPfLvgJzj4Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sQlZeU9zCfE/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-跨年夜變天連假冷氣團罩住
@@ -784,8 +788,6 @@ https://www.youtube.com/watch?v=S56uW_wQ4OU
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
 https://www.youtube.com/watch?v=-PWMxjBgr0k
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Zt9lAI5OOjM/maxresdefault.jpg" group-title="國際",【TVB Sitcom 處境喜劇】喜劇線上看愛回家之開心速遞劉丹拳戰哥師奶劉丹單立文呂慧儀滕麗名粵語中字
-https://www.youtube.com/watch?v=Zt9lAI5OOjM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JGFSgayLB48/maxresdefault.jpg" group-title="國際",【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛
 https://www.youtube.com/watch?v=JGFSgayLB48
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-Bk_tdwVDPQ/maxresdefault.jpg" group-title="政論",【中天深喉嚨】24小時不斷電直播
@@ -796,6 +798,8 @@ https://www.youtube.com/watch?v=X0BOVVeUKDw
 https://www.youtube.com/watch?v=6fZmmVk7U1o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
 https://www.youtube.com/watch?v=HiI-7_jeKxo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/P7uEPiS07Lg/maxresdefault.jpg" group-title="政論",【全球大視野】南韓樂天世界塔嗨迎萬枚煙火齊發
+https://www.youtube.com/watch?v=P7uEPiS07Lg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6N7FdM5nwqo/maxresdefault.jpg" group-title="政論",【全球大視野】不走狂歡路線日本跨年敲鐘解憂
 https://www.youtube.com/watch?v=6N7FdM5nwqo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3zE33oE4Jvg/maxresdefault.jpg" group-title="政論",【全球大視野】史上規模最大香港維港分鐘煙火秀創紀錄
@@ -814,8 +818,12 @@ https://www.youtube.com/watch?v=w_dqgeGTlpw
 https://www.youtube.com/watch?v=KUv6poLq4aM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZEMGY882CTY/maxresdefault.jpg" group-title="政論",【中時新聞網】🔴｜2026.12.31 @C
 https://www.youtube.com/watch?v=ZEMGY882CTY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YfCxnC3sipE/maxresdefault.jpg" group-title="政論",【新聞挖挖哇！】生病到最後誰能決定你生死病人自主權利法修法後重大差異身價上億老翁申請監護宣告嗎幫重病家人擅自拔管算謀殺左左吳佳璇顏冰心張凱評劉怡里陳品攸
+https://www.youtube.com/watch?v=YfCxnC3sipE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9rS8PhRMba0/maxresdefault.jpg" group-title="政論",【朱學恒的萬事通事務所】2027 Horoscope
 https://www.youtube.com/watch?v=9rS8PhRMba0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ykfjFU4m658/maxresdefault.jpg" group-title="政論",【頭條開講】南韓樂天世界塔嗨迎萬枚煙火齊發全球大視野
+https://www.youtube.com/watch?v=ykfjFU4m658
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LrZ1I_KdkuQ/maxresdefault.jpg" group-title="政論",【頭條開講】不走狂歡路線日本跨年敲鐘解憂全球大視野
 https://www.youtube.com/watch?v=LrZ1I_KdkuQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動豪豬法案川普簽了加速對台軍售審查期縮至天外媒揭習近平按兵不動大顧慮新聞大白話國民大會國民開小會
