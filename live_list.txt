@@ -25,6 +25,11 @@
 【鏡電視】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=H-DZpVeezrc
 【鏡新聞】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=a5EOgjN9kx4
 【鏡電視】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=STZbaBgULhU
+【非凡電視】紐西蘭奧克蘭跨年(1900),https://www.youtube.com/watch?v=qOtAA7nXe3g
+【非凡電視】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=JtPrLuJ_0ic
+【非凡電視】台北101跨年煙火(2350),https://www.youtube.com/watch?v=XiRMrpNm1R8
+【非凡電視】高雄義大999秒跨年煙火(2350),https://www.youtube.com/watch?v=KsLuZ2Z7bLE
+【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI
 
 台灣,#genre#
 【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
@@ -33,7 +38,6 @@
 【台灣颱風論壇】花蓮吉安即時天氣影像台湾花蓮県吉安駅付近,https://www.youtube.com/watch?v=fRkNAZwF4rU
 【台灣颱風論壇】台灣天氣即時監測,https://www.youtube.com/watch?v=SgRKSTXk5cc
 【台灣颱風論壇】花蓮萬里溪堰塞湖,https://www.youtube.com/watch?v=_-25RVVJANI
-【台視新聞】台視晨間新聞,https://www.youtube.com/watch?v=mflh6mcHDjo
 【台視新聞】台視新聞,https://www.youtube.com/watch?v=9iRAqBMakXY
 【中視新聞】中視新聞,https://www.youtube.com/watch?v=baDV1O5EBP0
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
@@ -56,14 +60,16 @@
 【TVBS新聞】TVBS臨時新聞-最後一天！迎接2027跨年倒數,https://www.youtube.com/watch?v=-cf3aKB6Nzk
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
+【TVBS財經】TVBS財經看盤不間斷,https://www.youtube.com/watch?v=DioNP6utcq4
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
 【寰宇新聞】寰宇臨時新聞-跨年夜變天連假冷氣團罩住,https://www.youtube.com/watch?v=sQlZeU9zCfE
-【寰宇新聞】寰宇臨時新聞-輝達霸權鬆動!客戶「變心」,https://www.youtube.com/watch?v=WvfWrzUPrpw
-【寰宇新聞】寰宇咻!國際傳真,https://www.youtube.com/watch?v=Y8eZYHy8BDc
+【寰宇新聞】寰宇臨時新聞-川普已簽署加速對台軍售的「豪豬法案」,https://www.youtube.com/watch?v=WvfWrzUPrpw
+【寰宇新聞】寰宇邁向2027新視角,https://www.youtube.com/watch?v=Y8eZYHy8BDc
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
 【寰宇新聞】寰宇新聞,https://www.youtube.com/watch?v=6IquAgfvYmc
 【寰宇全視界】寰宇全視界,https://www.youtube.com/watch?v=LqIMxdJiztU
 【新唐人亞太台】新唐人亞太台,https://www.youtube.com/watch?v=Bhp_V7H5QoY
+【飛碟聯播網】飛碟早餐 唐湘龍時間,https://www.youtube.com/watch?v=FB2Bc-z8YRk
 【三大一台】三大一台,https://www.youtube.com/watch?v=TZz5_-8CMoY
 【東森財經】東森財經,https://www.youtube.com/watch?v=1I2iq41Akmo
 【東森財經】東森財經看盤不中斷,https://www.youtube.com/watch?v=AEBeWMM1atA
@@ -73,7 +79,7 @@
 【運通財經台】運通財經台,https://www.youtube.com/watch?v=KB_unQmF_YI
 【AI主播倪珍】AI主播倪珍氣象,https://www.youtube.com/watch?v=2F4_dwMCPCM
 【AI主播倪珍】AI主播倪珍,https://www.youtube.com/watch?v=P5T3HuQ9Dz4
-【POP Radio】POP撞新聞,https://www.youtube.com/watch?v=g9AEDFYqxZU
+【POP Radio】POP撞新聞,https://www.youtube.com/watch?v=fCbOm0Owpz8
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
@@ -135,7 +141,6 @@
 【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0
 【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU
 【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU
-【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=lfLMg7H0rA0
 【戲說台灣】戲說回憶殺開播初期經典舊集數馬拉松小時不間斷,https://www.youtube.com/watch?v=ZYMhLF2JT9k
 【台視時光機】鬼月過了鬼故事還沒完膽小鬼先別走今晚繼續一起看鬼話連篇精彩繼續開播中一起回味經典看看那些鬼話到底有多毛澎恰恰曾慶瑜,https://www.youtube.com/watch?v=_4jgs75w2u0
 【台視時光機】從街頭到教授流氓教授真實改編熱血人生小時精彩,https://www.youtube.com/watch?v=I_wcGDojKlk
@@ -169,7 +174,6 @@
 【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场,https://www.youtube.com/watch?v=eDx3pq9cgkY
 【华录百納熱播劇場】马拉松品味红学致敬经典高清不卡一镜到底沉浸体验百纳热播剧场,https://www.youtube.com/watch?v=bSdNEtmTkDQ
 【中国达人秀】China's Got Tal,https://www.youtube.com/watch?v=sfoFFg4mvAg
-【GC影視】陳道明蔣雯麗這部劇告訴你婚姻裡最可怕的不是窮是猜忌,https://www.youtube.com/watch?v=mStFb8Z6Rsk
 【GC影視】劉若英郭曉冬城裡姑娘嫁進農村這條路到底有多難走,https://www.youtube.com/watch?v=96KFs0Nzu1U
 【乐视视频官方频道】甄嬛传小时可持续马拉松循环,https://www.youtube.com/watch?v=EYWCfX0lNiA
 【乐视视频官方频道】芈月传小时全集循环,https://www.youtube.com/watch?v=MInEZiFehrU
@@ -179,7 +183,6 @@
 【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE
 【Muse木棉花】家庭教師,https://www.youtube.com/watch?v=IOANZL3Srmg
 【Muse木棉花】葬送的芙莉蓮,https://www.youtube.com/watch?v=8bEMj5DOujQ
-【Muse木棉花】異世界流浪美食家,https://www.youtube.com/watch?v=VVbBKvZEBOI
 【Muse木棉花】膽大黨,https://www.youtube.com/watch?v=iph2WPcUuxg
 【Muse木棉花】新哆啦A夢,https://www.youtube.com/watch?v=xTYgMy0ZMuo
 【Muse木棉花】蠟筆小新劇場版,https://www.youtube.com/watch?v=jAX6TIKSPio
@@ -200,6 +203,7 @@
 【Muse木棉花】一拳超人,https://www.youtube.com/watch?v=nrL84p1rYTE
 【Muse木棉花】香格里拉・開拓異境,https://www.youtube.com/watch?v=k1tuiuWf25Q
 【Ani-Mi動漫迷】時光代理人,https://www.youtube.com/watch?v=8mGmWfzD5Ok
+【Muse木棉花】入間同學入魔了,https://www.youtube.com/watch?v=Q_1msWtfn3o
 【YOYOTV】馬不停蹄金曲熱門卡通不間斷唱跳金曲兒歌,https://www.youtube.com/watch?v=G1dTRxyQoiY
 【momokids親子台】家事小達人哥哥姐姐陪你做家事還家事小妙招整理清潔打掃秘訣大公開,https://www.youtube.com/watch?v=8s6WrYhHPKA
 【momokids親子台】歡樂谷首合輯歡樂歌曲不間斷帶小孩塞車神曲小朋友跳舞兒歌童兒童律動幼兒舞蹈愛唱歌,https://www.youtube.com/watch?v=xJ6ySzzvnno
@@ -310,16 +314,17 @@
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2,https://www.youtube.com/watch?v=2f9NOSw-FqM
+【YTN】아직 최악은 오지 않았나..,https://www.youtube.com/watch?v=QTtaq5VKuDQ
 【YTN】쿠바 때리고도 협상 난항…트,https://www.youtube.com/watch?v=_rR9fdXMWiU
 【YTN】궁지 몰리자 '폭주' 시작한,https://www.youtube.com/watch?v=MMHxDKKWeGk
 【YTN】"중국산" 트럼프 폭탄 발언,https://www.youtube.com/watch?v=-WI5EAoxqsw
-【YTN】쿠바 공습 지켜본 김정은 ",https://www.youtube.com/watch?v=ma6cGGXd1Qo
 【YTN】대한민국 24시간 뉴스채널,https://www.youtube.com/watch?v=aZyD6EPl6KU
+【연합뉴스TV】"새해 첫날부터 예사롭지 않,https://www.youtube.com/watch?v=acIxslCPto0
 【연합뉴스TV】'탄핵 규탄' 대학 80곳,https://www.youtube.com/watch?v=taTCU0mkudQ
 【연합뉴스TV】올해 마무리는 전국 눈·비…,https://www.youtube.com/watch?v=5_ZyFQIGwig
 【연합뉴스TV】美연방준비제도 추가 긴축 우,https://www.youtube.com/watch?v=EI1IX-aHGoU
-【연합뉴스TV】'영하 14도' 한파와 7㎝,https://www.youtube.com/watch?v=D301IM99uHE
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】국민의힘 청와대 사랑채 분수,https://www.youtube.com/watch?v=wuiKaezCPSQ
 【JTBC News】공습 후 쿠바에 미국인 최대,https://www.youtube.com/watch?v=a01IRzDmZh8
 【JTBC News】김정은 "트럼프에 좋은 감정,https://www.youtube.com/watch?v=ev7BMsxqWyA
 【JTBC News】국회 본회의 / JTBC N,https://www.youtube.com/watch?v=GkaJRtK1D0o
@@ -334,8 +339,6 @@
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
-【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
-【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
 【哏傳媒】小時不斷電為您呈現完整版網友問答賴清德執政賴不掉藍白撥亂反正必勝郭正亮頻道,https://www.youtube.com/watch?v=J_aieC1-Ygk
 【57爆新聞】東森早安新聞美專家川普談若中共攻台美國太遠無能為力跨年倒數小心病毒醫示警小心流感新冠首波冷氣團跨年夜報到低溫下探度,https://www.youtube.com/watch?v=NpGIXgYTU_s
 【少康戰情室】政經說政論小時互動停飛年國台辦今起恢復武漢台南直航美亞利桑那架戰機相撞起火為我國空軍所有新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
@@ -387,28 +390,6 @@
 【BBB Learning English】每天都能背的初级英文单词沉浸式背词天花板日常英语听力磨耳朵,https://www.youtube.com/watch?v=17yt6cuVeOU
 【ABC Learning English】24 Hours Englis,https://www.youtube.com/watch?v=KSOh9QQ3dS0
 【ABC Learning English】24 Hours Englis2,https://www.youtube.com/watch?v=vh235SPjfJw
-【學習粵語】Speak Cantonese,https://www.youtube.com/watch?v=RcCJ5_NIKsc
-【南非荷蘭語】Speak Afrikaans,https://www.youtube.com/watch?v=e8Gmpj7vx6E
-【學習印地語】Speak Hindi 24/,https://www.youtube.com/watch?v=qwHAz0HYDxs
-【學習菲律賓語】Speak Filipino,https://www.youtube.com/watch?v=Cch8uWjOBBQ
-【學習烏爾都語】Speak Urdu 24/7,https://www.youtube.com/watch?v=zF_ybgMNnMY
-【學習德語】Speak German 24,https://www.youtube.com/watch?v=BV1c4ahOnKI
-【學習土耳其語】Speak Turkish 2,https://www.youtube.com/watch?v=AEFEf5J2gBk
-【學習阿拉伯語】Speak Arabic 24,https://www.youtube.com/watch?v=ol3vHQuePrM
-【學習瑞典語】Speak Swedish 2,https://www.youtube.com/watch?v=QUtUNW9qJis
-【學習挪威語】Speak Norwegian,https://www.youtube.com/watch?v=E_4YAMsbxbU
-【學習希伯來語】Speak Hebrew 24,https://www.youtube.com/watch?v=odcWziCeZLU
-【學習希臘語】Speak Greek 24/,https://www.youtube.com/watch?v=i4k9ZTEV_BE
-【學習波蘭語】Speak Polish 24,https://www.youtube.com/watch?v=Grq8MVngth0
-【學習日文】Japanese Immers,https://www.youtube.com/watch?v=WWEJ4MXPh-A
-【學習日文】🔴 24/7 Japanese,https://www.youtube.com/watch?v=BHdOsxiNbSw
-【學習中文】Speak Chinese 2,https://www.youtube.com/watch?v=bK_pCbGkEBc
-【學習匈牙利語】Speak Hungarian,https://www.youtube.com/watch?v=y0X_RYb0m6w
-【學習芬蘭語】Speak Finnish 2,https://www.youtube.com/watch?v=3rBoWFKpEXc
-【學習荷蘭語】Speak Dutch 24/,https://www.youtube.com/watch?v=HGkhGHM7XQA
-【學習韓語】Speak Korean 24,https://www.youtube.com/watch?v=CXPAKQnZZtg
-【學習法語】Speak French 24,https://www.youtube.com/watch?v=xgL4vXEIPH4
-【學習波斯語】Speak Persian 2,https://www.youtube.com/watch?v=elcC7vmPQC0
 
 風景,#genre#
 【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk
@@ -436,6 +417,7 @@
 【新北】淡水漁人碼頭觀光,https://www.youtube.com/watch?v=xwAWSh35uuw
 【紅樹林有線電視】新北市淡水區景點淡水渡船頭淡水河夕陽觀音山台北港淡水老街河岸淡水渡船乗場,https://www.youtube.com/watch?v=4GCKjl4jDhg
 【紅樹林有線電視】新北市淡水區即時路況車流淡水竹圍雙向紅樹林往台北水源街二段與淡金路口,https://www.youtube.com/watch?v=yn_8QwCWsyI
+【necoast nsa】玩樂東北角鼻頭服務區,https://www.youtube.com/watch?v=0yHopKn2xXI
 【necoast nsa】玩樂東北角外澳沙灘,https://www.youtube.com/watch?v=I8riVOVEb-4
 【necoast nsa】玩樂東北角福隆海水浴場,https://www.youtube.com/watch?v=OX0wz27IDvY
 【necoast nsa】玩樂東北角龍洞灣觀景台,https://www.youtube.com/watch?v=zyeJK8ha4JY
@@ -555,4 +537,3 @@
 【樂遊金門】Jiangong Islet,https://www.youtube.com/watch?v=uh_yNAE01w8
 【馬祖國家風景區】東引遊客中心外平台,https://www.youtube.com/watch?v=d7DhKGBTvpI
 【馬祖國家風景區】南竿鐵堡,https://www.youtube.com/watch?v=IahOCGI3jBI
-【馬祖國家風景區】大漢據點遠景,https://www.youtube.com/watch?v=RZ5dD0E_fB8
