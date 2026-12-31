@@ -488,7 +488,11 @@ MANUAL_LINKS = {
         "【杜拜】哈里發塔跨年煙火(0100),https://www.youtube.com/watch?v=e9eUa-Ab06Q",
         "【倫敦】倫敦眼跨年煙火(0800),https://www.youtube.com/watch?v=dMBLmf7dYi4",
         "【紐約】時報廣場跨年落球(1300),https://www.youtube.com/watch?v=iOvXH9UAv2M",
-        "【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI"
+        "【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI",
+        "【宜蘭新聞】宜蘭市跨年晚會(2050),https://www.youtube.com/watch?v=sPanxx0JRP8",
+        "【西螺鎮公所】西螺跨年晚會(1700),https://www.youtube.com/watch?v=V0IxWPcEq5Y",
+        "【中天新聞】高雄雄嗨趴跨年晚會(1855),https://www.youtube.com/watch?v=CMztR95lxEc",
+        "【中天新聞】台中最強跨年夜(1900),https://www.youtube.com/watch?v=TXgdYzpmcVE"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
@@ -576,9 +580,7 @@ MANUAL_LINKS = {
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU",
         "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
     ],
-    "體育,#genre#": [
-        "【憨三直播】2026中日會長盃國際青少棒邀請賽交叉循環賽G88嘉市民生vs日本東関東選拔,https://www.youtube.com/watch?v=hHHZy9x11NI"
-    ],
+    "體育,#genre#": [],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
         "【遊桃園】永安漁港即時影像,https://www.youtube.com/watch?v=tD_a03trUvE"
