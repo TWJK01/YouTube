@@ -79,6 +79,7 @@
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
 【華視新聞】華視新聞地震,https://www.youtube.com/watch?v=KMMHw8rllic
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
+【民視新聞】台派青年聊天室,https://www.youtube.com/watch?v=U0OeTaEZrAY
 【民視新聞】愛情萬歲,https://www.youtube.com/watch?v=6LNJqheHa_Y
 【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
@@ -92,22 +93,18 @@
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
 【三立iNEWS】三立iNEWS財經,https://www.youtube.com/watch?v=pF507BLtbqU
 【三立新聞】三立臨時新聞-迎2027！雪梨跨年煙火打造「宇宙與銀河」,https://www.youtube.com/watch?v=Z0-mPC0pBpo
-【三立新聞】三立臨時新聞-淡江大橋首秀！2027閃耀新北131,https://www.youtube.com/watch?v=EdRvKEBQhHg
+【三立新聞】三立臨時新聞-淡江大橋首秀！2027閃耀新北1314,https://www.youtube.com/watch?v=EdRvKEBQhHg
 【三立新聞】三立臨時新聞-全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天臨時新聞-淡江大橋首秀,https://www.youtube.com/watch?v=GG6wsjq1ngs
 【中天新聞】中天臨時新聞-台北101跨年煙火現場,https://www.youtube.com/watch?v=A35GZbKCuBE
-【中天新聞】中天臨時新聞-雪梨2027跨年午夜主秀,https://www.youtube.com/watch?v=nijbt57gBkc
-【中天新聞】中天臨時新聞-淡江大橋首秀2,https://www.youtube.com/watch?v=a2PqqR1BwOM
-【中天新聞】中天臨時新聞-高雄跨年雄嗨趴登場,https://www.youtube.com/watch?v=QiPK0WeFZ2M
-【中天新聞】中天臨時新聞-台中最強跨年夜,https://www.youtube.com/watch?v=3PGTzFr0AG8
 【TVBS新聞】TVBS臨時新聞-跨年倒數前哨戰！全球煙火接力迎新,https://www.youtube.com/watch?v=xe2kzTz68c4
 【TVBS新聞】TVBS臨時新聞-主播陪你一起跨年,https://www.youtube.com/watch?v=Rgy6RIufkCE
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
-【寰宇新聞】寰宇臨時新聞-Live,https://www.youtube.com/watch?v=QPfLvgJzj4Q
+【寰宇新聞】寰宇臨時新聞-跨年不間斷！全球各地慶祝倒數馬拉松,https://www.youtube.com/watch?v=QPfLvgJzj4Q
 【寰宇新聞】寰宇臨時新聞-跨年夜變天連假冷氣團罩住,https://www.youtube.com/watch?v=sQlZeU9zCfE
 【寰宇新聞】寰宇臨時新聞-川普已簽署加速對台軍售的「豪豬法案」,https://www.youtube.com/watch?v=WvfWrzUPrpw
 【寰宇新聞】寰宇邁向2027新視角,https://www.youtube.com/watch?v=Y8eZYHy8BDc
@@ -399,10 +396,14 @@
 【연합뉴스TV】쿠바 공습 이틀 만에 이란,https://www.youtube.com/watch?v=HTkiUTDqP-g
 【연합뉴스TV】'소복소복' 눈 내린 서울,https://www.youtube.com/watch?v=CiApReEo7Rk
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
+【JTBC News】한성숙 국무총리 주재 국무회,https://www.youtube.com/watch?v=thzMAz_lYbw
+【JTBC News】정부 임시국무회의 열고 일,https://www.youtube.com/watch?v=mPvIV2xlU60
+【JTBC News】제야의 종 타종행사...이,https://www.youtube.com/watch?v=--tV7E-WoEs
+【JTBC News】2027 새해맞이 DDP 신,https://www.youtube.com/watch?v=S04rO5HN8Y4
+【JTBC News】2027 새해맞이 광화문 신,https://www.youtube.com/watch?v=uaTX2tn1KpY
 【JTBC News】"직무정지 당연"하다더니…',https://www.youtube.com/watch?v=C2Ga-mttBVU
 【JTBC News】"더는 두고보지 않겠다" 경,https://www.youtube.com/watch?v=XLzLfEIJk0g
 【JTBC News】"2026 잘가!" 보신각,https://www.youtube.com/watch?v=S56uW_wQ4OU
-【JTBC News】특검 '서강대교 회군' 조,https://www.youtube.com/watch?v=mr7SGnszJkA
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=JGFSgayLB48
@@ -414,7 +415,6 @@
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=6fZmmVk7U1o
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
 【全球大視野】史上規模最大香港維港分鐘煙火秀創紀錄,https://www.youtube.com/watch?v=3zE33oE4Jvg
-【全球大視野】雪梨跨年午夜主秀照亮大橋歌劇院,https://www.youtube.com/watch?v=PBJ8SG_SVPI
 【民視讚夯】接棒陳亭妃王義川跨年夜拜票網軍攻學歷藍酸劉方慈靠長相蔣李四川喊月票誰的政見綠營補選黑馬曾錦源超狂經歷沈吃葡萄挑戰同款被買爆,https://www.youtube.com/watch?v=DLxvqDA0Ts0
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
 【94要客訴】迎雪梨跨年煙火打造宇宙與銀河美景三立新聞網,https://www.youtube.com/watch?v=cwa8QSIpkVU
@@ -425,7 +425,6 @@
 【57爆新聞】東森世界日報美跨年兩樣情西岸暴雪淹水紐約湧百萬人迎接維港無人機飛天變臉川普簽了美豪豬法案加速對台軍售流程,https://www.youtube.com/watch?v=pxC2kHgqqUk
 【朱學恒的萬事通事務所】2027 Horoscope,https://www.youtube.com/watch?v=9rS8PhRMba0
 【新聞龍捲風】淡江大橋首秀新北跨河煙火完整公開,https://www.youtube.com/watch?v=Eg1Il3LFScA
-【頭條開講】雪梨跨年午夜主秀照亮大橋歌劇院全球大視野,https://www.youtube.com/watch?v=dY8QDXhmnFE
 【頭條開講】習近平新春賀詞新年到川普退群當老賴欠錢跑路皮尤史上首次中國輾壓美國打古巴真相川普想零元購完整版,https://www.youtube.com/watch?v=th4BCl1vv8U
 【少康戰情室】政經說政論小時互動豪豬法案川普簽了加速對台軍售審查期縮至天外媒揭習近平按兵不動大顧慮新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
