@@ -464,7 +464,12 @@ MANUAL_LINKS = {
         "【鏡新聞】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=Efvb7id87WU",
         "【鏡電視】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=H-DZpVeezrc",
         "【鏡新聞】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=a5EOgjN9kx4",
-        "【鏡電視】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=STZbaBgULhU"
+        "【鏡電視】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=STZbaBgULhU",
+        "【非凡電視】紐西蘭奧克蘭跨年(1900),https://www.youtube.com/watch?v=qOtAA7nXe3g",
+        "【非凡電視】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=JtPrLuJ_0ic",
+        "【非凡電視】台北101跨年煙火(2350),https://www.youtube.com/watch?v=XiRMrpNm1R8",
+        "【非凡電視】高雄義大999秒跨年煙火(2350),https://www.youtube.com/watch?v=KsLuZ2Z7bLE",
+        "【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI"
     ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
@@ -500,7 +505,6 @@ MANUAL_LINKS = {
         "【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE",
         "【Muse木棉花】家庭教師,https://www.youtube.com/watch?v=IOANZL3Srmg",
         "【Muse木棉花】葬送的芙莉蓮,https://www.youtube.com/watch?v=8bEMj5DOujQ",
-        "【Muse木棉花】異世界流浪美食家,https://www.youtube.com/watch?v=VVbBKvZEBOI",
         "【Muse木棉花】膽大黨,https://www.youtube.com/watch?v=iph2WPcUuxg",
         "【Muse木棉花】新哆啦A夢,https://www.youtube.com/watch?v=xTYgMy0ZMuo",
         "【Muse木棉花】蠟筆小新劇場版,https://www.youtube.com/watch?v=jAX6TIKSPio",
@@ -520,7 +524,8 @@ MANUAL_LINKS = {
         "【Ani-One】貓與龍,https://www.youtube.com/watch?v=dpO0bF8DSRI",
         "【Muse木棉花】一拳超人,https://www.youtube.com/watch?v=nrL84p1rYTE",
         "【Muse木棉花】香格里拉・開拓異境,https://www.youtube.com/watch?v=k1tuiuWf25Q",
-        "【Ani-Mi動漫迷】時光代理人,https://www.youtube.com/watch?v=8mGmWfzD5Ok"
+        "【Ani-Mi動漫迷】時光代理人,https://www.youtube.com/watch?v=8mGmWfzD5Ok",
+        "【Muse木棉花】入間同學入魔了,https://www.youtube.com/watch?v=Q_1msWtfn3o"
     ],
     "影劇,#genre#": [
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
@@ -550,8 +555,7 @@ MANUAL_LINKS = {
         "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI",
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU",
-        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU",
-        "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=lfLMg7H0rA0"
+        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
     ],
     "體育,#genre#": [
         "【TPBL】蝦皮購物TPBL例行賽G041新竹御嵿攻城獅vs臺北台新戰神,https://www.youtube.com/watch?v=Q_-eOAPLGT8"
