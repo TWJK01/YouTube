@@ -664,6 +664,10 @@ def clean_topic(topic):
             while end < len(full) and full[end].isdigit() and end - cap < 4:
                 end += 1
             t = full[:end]
+        # 截斷落在數字後、單位前時帶上單位,不要留懸空數字
+        # (如大笨鐘響!倫敦眼映照泰唔士河放煙火12分鐘切成…放煙火12)
+        if t[-1:].isdigit() and full[len(t):len(t)+2] in ("分鐘", "小時", "秒鐘", "公里", "公尺"):
+            t = full[:len(t)+2]
         # 截斷點落在英文單字中間就退到單字開頭,不要留半截
         if re.search(r"[A-Za-z]$", t):
             t = re.sub(r"[A-Za-z]+$", "", t)
