@@ -5,8 +5,6 @@ import re
 # 1. 頻道與手動連結配置區
 # ==========================================
 CATEGORIES = {
-    # 跨年特別活動：預告型直播（尚未開始）放手動保底，標題括號內為開始時間如(2000)=20:00，活動結束後移除整個分類
-    "跨年特別活動,#genre#": {},
     "台灣,#genre#": {
         "台灣地震監視": "https://www.youtube.com/@台灣地震監視/streams",
         "台灣颱風論壇": "https://www.youtube.com/@twtybbs2009/streams",		
@@ -438,80 +436,13 @@ CATEGORIES = {
 
 # 若某些頻道在美國伺服器 100% 報 404，請在此手動填入連結保底
 MANUAL_LINKS = {
-    "跨年特別活動,#genre#": [
-        "【民視新聞】全台跨年倒數煙火秀(1600),https://www.youtube.com/watch?v=_7i8vI_mVuI",
-        "【TVBS新聞】全台跨年煙火接力(1700),https://www.youtube.com/watch?v=o6DfLL0G7I0",
-        "【東森新聞】全台跨年倒數(2300),https://www.youtube.com/watch?v=nGiOWiAMjDk",
-        "【東森新聞】台北101劍湖山義大煙火(2350),https://www.youtube.com/watch?v=nn5PwwEYSwI",
-        "【中嘉新聞】基隆海洋廣場跨年即時影像(1700),https://www.youtube.com/watch?v=KWRYACSqp-k",
-        "【中視新聞】台北跨年晚會101煙火(1900),https://www.youtube.com/watch?v=u50KS2eRr2M",
-        "【中視新聞】桃園跨年晚會(1900),https://www.youtube.com/watch?v=zPhqwstPvJU",
-        "【東森新聞】2027閃耀新北1314跨河煙火(1900),https://www.youtube.com/watch?v=TpoWVegk_-Q",
-        "【新北市文化局】閃耀新北1314跨河煙火(1900),https://www.youtube.com/watch?v=X3hDHpAUyyc",
-        "【東森新聞】2027大新竹跨年晚會(1900),https://www.youtube.com/watch?v=qi_4frDdrHA",
-        "【宜蘭市公所】宜蘭市跨年晚會(1900),https://www.youtube.com/watch?v=ZedaDD-tmMY",
-        "【新竹縣政府】大新竹跨年晚會(1900),https://www.youtube.com/watch?v=0ha4RoP9cfY",
-        "【臺北市政府】台北跨年晚會(1900),https://www.youtube.com/watch?v=CxXm4gmvFmE",
-        "【東森新聞】2027花蓮太平洋觀光節跨年演唱會(1900),https://www.youtube.com/watch?v=nKZtpu-kq9U",
-        "【三立新聞】閃耀新北1314跨河煙火(2000),https://www.youtube.com/watch?v=FmJwDmItu2Y",
-        "【鏡新聞】閃耀新北1314跨河煙火(2027),https://www.youtube.com/watch?v=l5mabHqwmkk",
-        "【非凡電視】台北101跨年煙火(2350),https://www.youtube.com/watch?v=XiRMrpNm1R8",
-        "【民視新聞】台北101跨年煙火(2350),https://www.youtube.com/watch?v=yEp1J9SnHts",
-        "【民視新聞】總統府元旦升旗典禮(0500),https://www.youtube.com/watch?v=HtuPzxy2EpU",
-        "【鏡新聞】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=Efvb7id87WU",
-        "【鏡電視】總統府元旦升旗典禮(0600),https://www.youtube.com/watch?v=H-DZpVeezrc",
-        "【鏡新聞】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=a5EOgjN9kx4",
-        "【鏡電視】台北市政府元旦升旗典禮(0630),https://www.youtube.com/watch?v=STZbaBgULhU",
-        "【東森新聞】田中斑馬跨年晚會(1900),https://www.youtube.com/watch?v=gPkW6v9b_Uk",
-        "【雲林縣政府】雲林Holy High跨年晚會(1900),https://www.youtube.com/watch?v=rOB_dCrOqlY",
-        "【三立新聞】台中水湳跨年晚會(1900),https://www.youtube.com/watch?v=ARreFcj_WFk",
-        "【三立新聞】台中麗寶跨年演唱會(2100),https://www.youtube.com/watch?v=reytmFj6WWA",
-        "【Vidol TV】台中水湳跨年晚會(1900),https://www.youtube.com/watch?v=KY948-_AOmg",
-        "【Vidol TV】台中麗寶跨年演唱會(2100),https://www.youtube.com/watch?v=x421YPLPsWY",
-        "【民視新聞】劍湖山摩天輪煙火(2350),https://www.youtube.com/watch?v=PSFGwBnU3FQ",
-        "【台視新聞】劍湖山摩天輪跨年煙火(2350),https://www.youtube.com/watch?v=8_zJ-HQsgU0",
-        "【民視新聞】台中麗寶跨年煙火(2350),https://www.youtube.com/watch?v=R8mwSzwsb8M",
-        "【民視新聞】東港跨年煙火(1730),https://www.youtube.com/watch?v=WySKTYsz5RQ",
-        "【東港好鎮】東港跨年晚會東潮光年(1730),https://www.youtube.com/watch?v=ekDyQLcHpes",
-        "【臺東縣政府】台東跨年晚會(1730),https://www.youtube.com/watch?v=tE_Ggfhwon0",
-        "【TVBS新聞】台南好YOUNG跨年晚會(1800),https://www.youtube.com/watch?v=sKKEEsO1cRU",
-        "【嘉義+1】嘉義市跨年晚會(1800),https://www.youtube.com/watch?v=K40ILwr9-yk",
-        "【鳳凰國際公關】屏東High歌之夜跨年晚會(1900),https://www.youtube.com/watch?v=y04xATueGHs",
-        "【壹電視】高雄雄嗨趴跨年晚會(1855),https://www.youtube.com/watch?v=QpAJGpK2OU0",
-        "【民視新聞】高雄義大999秒煙火(2350),https://www.youtube.com/watch?v=RIeUDy29hOM",
-        "【非凡電視】高雄義大999秒跨年煙火(2350),https://www.youtube.com/watch?v=KsLuZ2Z7bLE",
-        "【世界】全球跨年倒數即時影像(1200),https://www.youtube.com/watch?v=1cmBLPY--l4",
-        "【紐西蘭】奧克蘭天空塔煙火(1900),https://www.youtube.com/watch?v=U4emoCVWCU8",
-        "【非凡電視】紐西蘭奧克蘭跨年(1900),https://www.youtube.com/watch?v=qOtAA7nXe3g",
-        "【江蘇衛視】更好2027江蘇衛視跨年演唱會(1930),https://www.youtube.com/watch?v=9BKa_FgV80Q",
-        "【雪梨】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=QM7_HD6wjrs",
-        "【非凡電視】雪梨跨年煙火(2100),https://www.youtube.com/watch?v=JtPrLuJ_0ic",
-        "【新加坡】濱海灣跨年煙火(2215),https://www.youtube.com/watch?v=g092OWItdyI",
-        "【東京】東京跨年倒數(2230),https://www.youtube.com/watch?v=FNeXvIAsqoM",
-        "【香港】維多利亞港跨年煙火(2350),https://www.youtube.com/watch?v=BLTf-uoX4OA",
-        "【杜拜】哈里發塔跨年煙火(0100),https://www.youtube.com/watch?v=e9eUa-Ab06Q",
-        "【倫敦】倫敦眼跨年煙火(0800),https://www.youtube.com/watch?v=dMBLmf7dYi4",
-        "【紐約】時報廣場跨年落球(1300),https://www.youtube.com/watch?v=iOvXH9UAv2M",
-        "【非凡電視】紐約時報廣場跨年(1300),https://www.youtube.com/watch?v=8_aXLU4lXgI",
-        "【宜蘭新聞】宜蘭市跨年晚會(2050),https://www.youtube.com/watch?v=sPanxx0JRP8",
-        "【西螺鎮公所】西螺跨年晚會(1700),https://www.youtube.com/watch?v=V0IxWPcEq5Y",
-        "【中天新聞】高雄雄嗨趴跨年晚會(1855),https://www.youtube.com/watch?v=CMztR95lxEc",
-        "【中天新聞】台中最強跨年夜(1900),https://www.youtube.com/watch?v=TXgdYzpmcVE",
-        "【東港好鎮】東港跨年晚會現場直播(1730),https://www.youtube.com/watch?v=57DGc0GqtHM",
-        "【TVBS選新聞】主播陪你一起跨年全球煙火接力(1600),https://www.youtube.com/watch?v=PACVZEhBxH8",
-        "【湖南衛視】湖南衛視芒果TV跨年演唱會(1930),https://www.youtube.com/watch?v=qC8N0L1jGxM",
-        "【浙江衛視】浙江衛視跨年晚會(1930),https://www.youtube.com/watch?v=6vQZkXvgyuE",
-        "【央視】央視跨年晚會啟航2027(2000),https://www.youtube.com/watch?v=aiulafIyiOY",
-        "【三立娛樂】台中麗寶跨年演唱會(2100),https://www.youtube.com/watch?v=vgK_QGh9uAI",
-        "【捷斯文整合行銷】馬祖跨年晚會(1900),https://www.youtube.com/watch?v=W-c5hmpXRqE"
-    ],
     "台灣,#genre#": [
         "【TTV LIVE 台視直播】台視,https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD",
         "【非凡電視】非凡電視直播,https://www.youtube.com/watch?v=wAUx3pywTt8"
     ],
     "綜藝,#genre#": [
         "【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4",
-        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=rCEnjhhgPXc"
+        "【公視主題之夜SHOW】24H線上聊天室,https://www.youtube.com/watch?v=s14jQBFoGCE"
     ],
     "政論,#genre#": [
         "【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ",
@@ -539,7 +470,6 @@ MANUAL_LINKS = {
         "【Muse木棉花】進擊的巨人,https://www.youtube.com/watch?v=57R1vLDl6TE",
         "【Muse木棉花】家庭教師,https://www.youtube.com/watch?v=IOANZL3Srmg",
         "【Muse木棉花】葬送的芙莉蓮,https://www.youtube.com/watch?v=8bEMj5DOujQ",
-        "【Muse木棉花】膽大黨,https://www.youtube.com/watch?v=iph2WPcUuxg",
         "【Muse木棉花】新哆啦A夢,https://www.youtube.com/watch?v=xTYgMy0ZMuo",
         "【Muse木棉花】蠟筆小新劇場版,https://www.youtube.com/watch?v=jAX6TIKSPio",
         "【Muse木棉花】蠟筆小新TV版,https://www.youtube.com/watch?v=kle4Kb3avS4",
@@ -548,7 +478,6 @@ MANUAL_LINKS = {
         "【Muse木棉花】鋼之鍊金術師 BROTHERHOOD,https://www.youtube.com/watch?v=BDd2Itz91kY",
         "【Ani-One】咒術迴戰,https://www.youtube.com/watch?v=oAJjkXkKwuo",
         "【Ani-One】我的英雄學院,https://www.youtube.com/watch?v=l619XLDtUJc",
-        "【Ani-One】遊戲人生,https://www.youtube.com/watch?v=102Krakp6Q8",
         "【Ani-One】機動戰士鋼彈00,https://www.youtube.com/watch?v=Bf81D93D9xc",
         "【Ani-Mi動漫迷】天官賜福,https://www.youtube.com/watch?v=w8ZxSg3Io2Q",
         "【回歸線娛樂】死亡筆記本,https://www.youtube.com/watch?v=nDJEMUUFZTo",
@@ -559,7 +488,8 @@ MANUAL_LINKS = {
         "【Muse木棉花】一拳超人,https://www.youtube.com/watch?v=nrL84p1rYTE",
         "【Muse木棉花】香格里拉・開拓異境,https://www.youtube.com/watch?v=k1tuiuWf25Q",
         "【Ani-Mi動漫迷】時光代理人,https://www.youtube.com/watch?v=8mGmWfzD5Ok",
-        "【Muse木棉花】入間同學入魔了,https://www.youtube.com/watch?v=Q_1msWtfn3o"
+        "【Muse木棉花】入間同學入魔了,https://www.youtube.com/watch?v=Q_1msWtfn3o",
+        "【Ani-One】遊戲王怪獸之決鬥,https://www.youtube.com/watch?v=fVWAmxD1r5k"
     ],
     "影劇,#genre#": [
         "【台視台語台】天上聖母媽祖,https://www.youtube.com/watch?v=muzKo2VjSAY",
@@ -589,7 +519,8 @@ MANUAL_LINKS = {
         "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI",
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU",
-        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=JxRTfApwEsU"
+        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=wlTXW1O6Z2o",
+        "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=hUkYUMWbk2U"
     ],
     "體育,#genre#": [],
     "風景,#genre#": [
