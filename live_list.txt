@@ -6,15 +6,16 @@
 【台灣颱風論壇】台灣天氣即時監測,https://www.youtube.com/watch?v=SgRKSTXk5cc
 【台灣颱風論壇】花蓮萬里溪堰塞湖,https://www.youtube.com/watch?v=_-25RVVJANI
 【台視新聞】台視新聞,https://www.youtube.com/watch?v=9iRAqBMakXY
-【中視新聞】新庶民大頭家,https://www.youtube.com/watch?v=t8Ws-OlcdB4
 【中視新聞】中視新聞,https://www.youtube.com/watch?v=baDV1O5EBP0
 【中視新聞HD】中視新聞HD,https://www.youtube.com/watch?v=TCnaIE_SAtM
 【華視新聞】華視新聞地震,https://www.youtube.com/watch?v=KMMHw8rllic
 【華視新聞】華視新聞,https://www.youtube.com/watch?v=wM0g8EoUZ_E
+【民視新聞】民視晚間新聞,https://www.youtube.com/watch?v=CL8CQ-yxUiA
 【民視新聞】民視新聞,https://www.youtube.com/watch?v=ylYJSBUgaMA
 【公視新聞】公視新聞,https://www.youtube.com/watch?v=hg4nYb3jE9A
 【大愛電視】大愛電視一臺,https://www.youtube.com/watch?v=pM-1ytfQhos
 【大愛電視】大愛電視二臺,https://www.youtube.com/watch?v=QDxRJP-wfeI
+【鏡新聞】鏡晚間新聞,https://www.youtube.com/watch?v=Tb52wzr-hhc
 【鏡新聞】鏡新聞,https://www.youtube.com/watch?v=5n0y6b0Q25o
 【東森新聞】東森新聞,https://www.youtube.com/watch?v=V1p33hqPrUk
 【東森新聞】EBC東森新聞,https://www.youtube.com/watch?v=E0zhe2gkXBs
@@ -22,8 +23,10 @@
 【三立新聞】三立臨時新聞-全台灣地震即時監測,https://www.youtube.com/watch?v=0pSsOaSxWhE
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
-【中天新聞】中天臨時新聞-總統有信心有能力護台灣主權賴提死刑存在,https://www.youtube.com/watch?v=lODVdjrkS6Q
+【中天新聞】中天辣晚報,https://www.youtube.com/watch?v=fT2dxBQpOuU
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
+【TVBS新聞】TVBS晚間整點新聞,https://www.youtube.com/watch?v=quMNtnvdAfs
+【TVBS新聞】TVBS18氣象站,https://www.youtube.com/watch?v=9_LPg45lo5Q
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
@@ -44,10 +47,11 @@
 【運通財經台】運通財經台,https://www.youtube.com/watch?v=KB_unQmF_YI
 【AI主播倪珍】AI主播倪珍氣象,https://www.youtube.com/watch?v=2F4_dwMCPCM
 【AI主播倪珍】AI主播倪珍,https://www.youtube.com/watch?v=P5T3HuQ9Dz4
-【POP Radio】POP大國民,https://www.youtube.com/watch?v=LgqA35DWDwg
+【POP Radio】POP大國民,https://www.youtube.com/watch?v=v4hXZl6kkLI
 【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=fMbq8IaIDxk
 【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等,https://www.youtube.com/watch?v=X-HTZdV960U
 【鳳凰衛視】鳳凰衛視,https://www.youtube.com/watch?v=Ry--eMIjYLQ
+【HOY資訊台】HOY資訊台臨時新聞-有線新聞六點新聞報道,https://www.youtube.com/watch?v=TPI0xe_dR5M
 
 綜藝,#genre#
 【台灣大搜索】社會Z檔案,https://www.youtube.com/watch?v=Q0jusAya5s4
@@ -269,18 +273,15 @@
 國際,#genre#
 【ANNnewsCH】夜最新情報厳選届朝,https://www.youtube.com/watch?v=6e5JZJBO9xQ
 【ANNnewsCH】列島各地嵐年越年始冬嵐新春寒波襲来大雪猛吹雪続恐朝,https://www.youtube.com/watch?v=3bPFz0f2hYs
-【ANNnewsCH】弁当個円日本一安共和国行列店朝,https://www.youtube.com/watch?v=T2zXeSWd3fY
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=YkQgyiBCH9k
 【ANNnewsCH】攻撃米国民守主張氏攻撃受施設一部組立工場大統領朝,https://www.youtube.com/watch?v=yBYTbd9v7BM
-【ANNnewsCH】年末年始渋滞状況高速道路様子時間配信東名中央道関越道東北道朝,https://www.youtube.com/watch?v=PP0Af6WDWo8
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=M_mSgmi6XuA
 【日テレNEWS】大統領一族出見通示国際日,https://www.youtube.com/watch?v=2QxVCw33uco
 【日テレNEWS】年日本世界魅了話題動物四谷駅前除草風太最高齢世界記録,https://www.youtube.com/watch?v=cTg9YKA-su0
 【日テレNEWS】訓練企画元自衛官死松本駐屯地衛生科隊員容疑者病院搬送勧社会日,https://www.youtube.com/watch?v=nrfg934D9Pg
 【日テレNEWS】全放送回普段関東放送人気存分日,https://www.youtube.com/watch?v=bxwuwqLYTCQ
-【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=65RrHWbIQGc
-【日テレNEWS】大統領大規模攻撃今後数日以内再開検討米報国際日,https://www.youtube.com/watch?v=BsqVpqDCsog
 【日テレNEWS】羽田空港日,https://www.youtube.com/watch?v=2PIdi3Xa7TY
 【日テレNEWS】最新配信中日,https://www.youtube.com/watch?v=t9kwjZBLI-A
 【メ〜テレニュース】Most Recent New,https://www.youtube.com/watch?v=-C6FE2m7kX8
@@ -289,8 +290,8 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
+【TBS NEWS DIG Powered by JNN】氏家離大統領降伏決国内反対声大,https://www.youtube.com/watch?v=3KKEYhDU7sI
 【TBS NEWS DIG Powered by JNN】夜最新情報月日,https://www.youtube.com/watch?v=9gAuCk78xR4
-【TBS NEWS DIG Powered by JNN】大統領降伏決国内反対声大大統領正当性再主張国連安保理緊急会合,https://www.youtube.com/watch?v=HMGxnPnsvwE
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
 【TBS NEWS DIG Powered by JNN】最新配信中,https://www.youtube.com/watch?v=Anr15FA9OCI
@@ -304,11 +305,10 @@
 【연합뉴스TV】"대만동포 통일참여 희망",https://www.youtube.com/watch?v=F7CPmrb0k3c
 【연합뉴스TV】체감온도 -20℃ '최강 한,https://www.youtube.com/watch?v=w-vNNh4K0tM
 【연합뉴스TV】24시간 현장을 전합니다｜대,https://www.youtube.com/watch?v=6QZ_qc75ihU
-【JTBC News】특집 이가혁 라이브 – 이,https://www.youtube.com/watch?v=4k6HlXPe5-c
+【JTBC News】뉴스룸 – 새해 첫날 최강,https://www.youtube.com/watch?v=j5XlNxVq4L4
 【JTBC News】문재인 만난 김민석 “최근,https://www.youtube.com/watch?v=5ze5TKSMe30
 【JTBC News】'여당 주도' 탄핵소추단 ",https://www.youtube.com/watch?v=yuoShbZC0P4
 【JTBC News】"직무정지 효력 멈춰달라"…,https://www.youtube.com/watch?v=xqDRay8VG10
-【JTBC News】결혼 앞두고 "흉기로 처참히,https://www.youtube.com/watch?v=oc8avlFIDVA
 【Arirang TV】Live from KOREA,https://www.youtube.com/watch?v=hvVlyZ5GiE8
 【CNA】CNA 24/7 LIVE:,https://www.youtube.com/watch?v=-PWMxjBgr0k
 【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛,https://www.youtube.com/watch?v=JGFSgayLB48
@@ -316,18 +316,21 @@
 政論,#genre#
 【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
-【庶民大頭家】新憲兵元旦升旗同手同腳比高中儀隊還爛戶籍個資外洩換身分證就免驚家人能換,https://www.youtube.com/watch?v=MUXMyc4AHGM
+【台灣ON AIR】晚間新聞每天花萬養兩蔣遺體張育萌喊話蔣家快接回去蔣萬安這也要蹭,https://www.youtube.com/watch?v=jZr6WqlpTdM
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=6fZmmVk7U1o
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
 【全球大視野】教宗良十四梵蒂岡主持元旦彌撒紀念天主之母節暨第屆世界和平日,https://www.youtube.com/watch?v=_IFkAePT_l8
-【全球大視野】習近平對台措辭變了古巴坦克上街美情報打臉川普伊朗全面備戰俄烏互控破停火巴鐵軍警遇襲,https://www.youtube.com/watch?v=XEFBmSVo3ig
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
+【新台派上線】晚間新聞元旦發錢了符合資格領萬人領雙倍加碼優惠一次看,https://www.youtube.com/watch?v=6UXU12DQhNw
 【94要客訴】元旦雪崩式降溫強烈冷氣團接力連凍天台北暴跌近度最冷時刻曝三立新聞網,https://www.youtube.com/watch?v=0wbVcRnHZJc
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
-【新聞大白話】🔴LIVE：2027.01.0,https://www.youtube.com/watch?v=I55yDz_V7Og
+【國民大會】蔣萬安跳舞跨年亮點林宜瑾請辭大戲演的與乃公吃高檔日料檢察官爽當斜槓大亨習近平新年賀詞放軟,https://www.youtube.com/watch?v=Rr0oaSoHoZo
+【國民大會】林宜瑾賴醫師關心我的官司我去總統府他關心我的官司黃國昌反問鄭麗文我公開做這個承諾國民黨主席可以做這個承諾嗎樊啓明陳智菡,https://www.youtube.com/watch?v=A8KaPkQEyPc
+【前進新台灣】晚間新聞台中立委補選藍白合林家興電話被打爆深耕地方年嘆忍辱負重,https://www.youtube.com/watch?v=aEudRUTXdeg
 【哏傳媒】小時不斷電為您呈現盧秀燕拋聯合執政別再拖快表態郭正亮頻道,https://www.youtube.com/watch?v=INjAgdNFcoE
+【少康戰情室】林宜瑾賴醫師關心我的官司我去總統府他關心我的官司黃國昌反問鄭麗文我公開做這個承諾國民黨主席可以做這個承諾嗎樊啓明陳智菡,https://www.youtube.com/watch?v=G0aixQvlM_w
 【少康戰情室】政經說政論小時互動豪豬法案川普簽了加速對台軍售審查期縮至天外媒揭習近平按兵不動大顧慮新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
 購物,#genre#
