@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2027-01-01 06:12:44
+# Last Update: 2027-01-01 06:39:29
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -12,8 +12,6 @@ https://www.youtube.com/watch?v=fRkNAZwF4rU
 https://www.youtube.com/watch?v=SgRKSTXk5cc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_-25RVVJANI/maxresdefault.jpg" group-title="台灣",【台灣颱風論壇】花蓮萬里溪堰塞湖
 https://www.youtube.com/watch?v=_-25RVVJANI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bL9MedNTE-o/maxresdefault.jpg" group-title="台灣",【台視新聞】台視臨時新聞-全球壓軸跨年秀
-https://www.youtube.com/watch?v=bL9MedNTE-o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台視新聞
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】中視新聞
@@ -42,14 +40,14 @@ https://www.youtube.com/watch?v=V1p33hqPrUk
 https://www.youtube.com/watch?v=E0zhe2gkXBs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立iNEWS財經
 https://www.youtube.com/watch?v=pF507BLtbqU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HqxL4N-5c5A/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-紐約迎2027！史上最大水晶球降臨
-https://www.youtube.com/watch?v=HqxL4N-5c5A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立新聞】三立臨時新聞-全台灣地震即時監測
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/R5EFHtLamxs/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-賴清德再提兩國互不隸屬
+https://www.youtube.com/watch?v=R5EFHtLamxs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O7yR1odWHrM/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-第9代水晶球降落
 https://www.youtube.com/watch?v=O7yR1odWHrM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天新聞】中天新聞
@@ -532,6 +530,8 @@ https://www.youtube.com/watch?v=PP0Af6WDWo8
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pputulTzqEU/maxresdefault.jpg" group-title="國際",【日テレNEWS】能登半島地震奥能登豪雨犠牲者追悼式社会日
+https://www.youtube.com/watch?v=pputulTzqEU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/65RrHWbIQGc/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
 https://www.youtube.com/watch?v=65RrHWbIQGc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZPTSDxVLQwU/maxresdefault.jpg" group-title="國際",【日テレNEWS】年日本世界魅了話題動物四谷駅前除草風太最高齢世界記録
@@ -558,6 +558,8 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/A09fgCAyvZ4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】能登半島地震奥能登豪雨被害年犠牲者追悼式典岸田文雄元総理細野豪志防災大臣出席予定年月日午後配信
+https://www.youtube.com/watch?v=A09fgCAyvZ4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FuHqhr1evaM/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】大統領降伏決国内反対声大大統領正当性再主張国連安保理緊急会合
 https://www.youtube.com/watch?v=FuHqhr1evaM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_xZwuX7AJTk/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】昼最新情報月日
@@ -588,6 +590,8 @@ https://www.youtube.com/watch?v=F7CPmrb0k3c
 https://www.youtube.com/watch?v=w-vNNh4K0tM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xqDRay8VG10/maxresdefault.jpg" group-title="國際",【JTBC News】"직무정지 효력 멈춰달라"…
+https://www.youtube.com/watch?v=xqDRay8VG10
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IkYrDz5u4TA/maxresdefault.jpg" group-title="國際",【JTBC News】신개념 경제토크쇼 '장르가
 https://www.youtube.com/watch?v=IkYrDz5u4TA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0lRs3N45gl4/maxresdefault.jpg" group-title="國際",【JTBC News】강신철 국방장관 KF-21
@@ -616,23 +620,21 @@ https://www.youtube.com/watch?v=2EQ7wEcox0Y
 https://www.youtube.com/watch?v=6fZmmVk7U1o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
 https://www.youtube.com/watch?v=HiI-7_jeKxo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/h_AWyYfc4II/maxresdefault.jpg" group-title="政論",【全球大視野】第代水晶球降落紐約時代廣場跨年嗨翻天
-https://www.youtube.com/watch?v=h_AWyYfc4II
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9TrOJ6erj1E/maxresdefault.jpg" group-title="政論",【94要客訴】紐約迎史上最大水晶球降臨時代廣場擠爆三立新聞網
-https://www.youtube.com/watch?v=9TrOJ6erj1E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tYEmJRUyTjo/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】賴清德再提兩國互不隸屬趙少康最新時事評論
+https://www.youtube.com/watch?v=tYEmJRUyTjo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XsO5KgR7dhA/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】現正中
 https://www.youtube.com/watch?v=XsO5KgR7dhA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/I55yDz_V7Og/maxresdefault.jpg" group-title="政論",【新聞大白話】🔴LIVE：2027.01.0
 https://www.youtube.com/watch?v=I55yDz_V7Og
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OfK-IKBPbrg/maxresdefault.jpg" group-title="政論",【前進新台灣】新年快樂賴清德總統元旦談話提大方向對川普中國社會議題直球對決鄭麗文喊跟賴見面黃國昌又要上街蹭王偊菁主持
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OfK-IKBPbrg/maxresdefault.jpg" group-title="政論",【前進新台灣】新年快樂賴總統元旦談話提大方向對各種議題直球對決鄭麗文喊跟賴見面黃國昌要上街蹭立委補選戰鼓打響藍白真能合王偊菁主持
 https://www.youtube.com/watch?v=OfK-IKBPbrg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/INjAgdNFcoE/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現盧秀燕拋聯合執政別再拖快表態郭正亮頻道
 https://www.youtube.com/watch?v=INjAgdNFcoE
