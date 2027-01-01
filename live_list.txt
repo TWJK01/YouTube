@@ -22,13 +22,10 @@
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
-【TVBS新聞】TVBS臨時新聞-羅馬新年遊行第20屆活動登場,https://www.youtube.com/watch?v=u_yMKjMAa5A
 【TVBS新聞】TVBS新聞網路獨家,https://www.youtube.com/watch?v=m_dhMSvUCIc
 【TVBS新聞】TVBS新聞,https://www.youtube.com/watch?v=2mCSYvcfhtc
 【TVBS財經】TVBS財經,https://www.youtube.com/watch?v=0an9taQ7OYM
-【Focus全球新聞】Focus全球臨時新聞-羅馬新年遊行第20屆活動登場,https://www.youtube.com/watch?v=NUQDD7Bw9aA
 【寰宇新聞】寰宇臨時新聞-新年歡樂不打烊！帶你環遊世界直擊各地,https://www.youtube.com/watch?v=6b2TGctKsP8
-【寰宇新聞】寰宇臨時新聞-英國倫敦迎接2027,https://www.youtube.com/watch?v=PXAz_Lblxss
 【寰宇新聞】寰宇臨時新聞-新年不間斷！全球各地慶祝新年馬拉松,https://www.youtube.com/watch?v=rSFIzcDz-Ms
 【寰宇新聞】寰宇2027開局,https://www.youtube.com/watch?v=Y8eZYHy8BDc
 【寰宇新聞】寰宇新聞台灣台,https://www.youtube.com/watch?v=w87VGpgd90U
@@ -263,14 +260,14 @@
 【KING AMUSEMENT CREATIVE】時間日,https://www.youtube.com/watch?v=-RogqxfnBdg
 
 國際,#genre#
-【ANNnewsCH】深夜最新情報厳選届朝,https://www.youtube.com/watch?v=bTGL9FiBMuw
+【ANNnewsCH】朝最新情報厳選届朝,https://www.youtube.com/watch?v=1y3uW7hU4nU
 【ANNnewsCH】列島各地嵐年越年始冬嵐新春寒波襲来大雪猛吹雪続恐朝,https://www.youtube.com/watch?v=3bPFz0f2hYs
 【ANNnewsCH】癒熱帯群夜川響昆虫声川朝,https://www.youtube.com/watch?v=YkQgyiBCH9k
 【ANNnewsCH】攻撃米国民守主張氏攻撃受施設一部組立工場大統領朝,https://www.youtube.com/watch?v=yBYTbd9v7BM
 【ANNnewsCH】羽田空港第時間配信中朝,https://www.youtube.com/watch?v=Pmdk2kHf-l8
 【ANNnewsCH】日本最新時間配信朝,https://www.youtube.com/watch?v=coYw-eVU0Ks
+【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=mTYxDcmIUW4
 【日テレNEWS】初詣客騒然工事現場倒壊寒波襲来強風被害気象日,https://www.youtube.com/watch?v=-VkuU5FB7us
-【日テレNEWS】最新生活情報月日日,https://www.youtube.com/watch?v=M_mSgmi6XuA
 【日テレNEWS】大統領一族出見通示国際日,https://www.youtube.com/watch?v=2QxVCw33uco
 【日テレNEWS】年日本世界魅了話題動物四谷駅前除草風太最高齢世界記録,https://www.youtube.com/watch?v=cTg9YKA-su0
 【日テレNEWS】全放送回普段関東放送人気存分日,https://www.youtube.com/watch?v=bxwuwqLYTCQ
@@ -282,7 +279,7 @@
 【HOME広島ニュース】広島本通交差点,https://www.youtube.com/watch?v=oW2Gb8YoGAg
 【HOME広島ニュース】広島広島最新時間配信中,https://www.youtube.com/watch?v=e2pgLUmaxGs
 【NHK WORLD-JAPAN】LIVE: NHK WORLD,https://www.youtube.com/watch?v=IimtbuqYIE8
-【TBS NEWS DIG Powered by JNN】最新月日,https://www.youtube.com/watch?v=MAYs6QbPE0k
+【TBS NEWS DIG Powered by JNN】朝最新情報月日,https://www.youtube.com/watch?v=i4KcnDLdI0E
 【TBS NEWS DIG Powered by JNN】氏家離大統領降伏決国内反対声大,https://www.youtube.com/watch?v=3KKEYhDU7sI
 【TBS NEWS DIG Powered by JNN】羽田空港第現在様子,https://www.youtube.com/watch?v=hiq8wvRSrec
 【TBS NEWS DIG Powered by JNN】新宿駅前現在様子,https://www.youtube.com/watch?v=u7kCTaCX_J4
@@ -304,16 +301,12 @@
 政論,#genre#
 【中天深喉嚨】24小時不斷電直播,https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 【94要客訴】政論24小時不斷電,https://www.youtube.com/watch?v=X0BOVVeUKDw
-【TVBS 優選頻道】羅馬新年遊行第屆活動登場原音呈現,https://www.youtube.com/watch?v=gwJP1Xw6cy0
 【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞,https://www.youtube.com/watch?v=6fZmmVk7U1o
 【TVBS 優選頻道】政論節目時間連続配信中新聞大白話,https://www.youtube.com/watch?v=HiI-7_jeKxo
-【全球大視野】萬難民壓境川普難吞古巴大使四度感謝中國天打不垮美國想開溜伊朗條底線歐盟禁運俄氣白宮這盤棋落空完整版,https://www.youtube.com/watch?v=5BowkmUGR-c
 【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯,https://www.youtube.com/watch?v=xvbDsoLcMIc
-【新台派上線】賴清德元旦拆彈直球回應死刑光電板川普涉台論備戰台東農路案偵結吳俊立遭起訴求處年以上重刑吳秀華未起訴李正皓主持,https://www.youtube.com/watch?v=dLcAYaxDdaI
 【94要客訴】三立新聞海外版三立新聞網,https://www.youtube.com/watch?v=XYSkOnlFads
 【94要客訴】時間地震速報監視網三立新聞網,https://www.youtube.com/watch?v=w_dqgeGTlpw
 【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網,https://www.youtube.com/watch?v=KUv6poLq4aM
-【新聞挖挖哇！】羊年運勢大預言丁未年台灣國運極罕見嚴峻考驗總統大選韓國瑜將競選賴清德流年星象股市未來一次算盡周映君廖美然艾菲爾詹惠珠陳敏鳳陳啟鵬,https://www.youtube.com/watch?v=G64CIB236gU
 【哏傳媒】小時不斷電為您呈現盧秀燕拋聯合執政別再拖快表態郭正亮頻道,https://www.youtube.com/watch?v=INjAgdNFcoE
 【少康戰情室】政經說政論小時互動豪豬法案川普簽了加速對台軍售審查期縮至天外媒揭習近平按兵不動大顧慮新聞大白話國民大會國民開小會,https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 
