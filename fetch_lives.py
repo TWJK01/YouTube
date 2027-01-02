@@ -108,6 +108,7 @@ CATEGORIES = {
         "下面一位": "https://www.youtube.com/@ytnextone_1/streams",		
         "公共電視-我們的島": "https://www.youtube.com/@ourislandTAIWAN/streams",
         "WeTV 綜藝經典": "https://www.youtube.com/@WeTV-ClassicVariety/videos",
+        "請世界吃桌": "https://www.youtube.com/@HaveASeat168/streams",		
         "爆梗TV": "https://www.youtube.com/@爆梗PunchlineTV/streams",
         "浙江衛視": "https://www.youtube.com/@KeepRunningChina/streams",		
         "STR Network": "https://www.youtube.com/@STRNetworkasia/streams",		
