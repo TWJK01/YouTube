@@ -519,10 +519,11 @@ MANUAL_LINKS = {
         "【MadHouse免費電影】聖誕跨年電影馬拉松,https://www.youtube.com/watch?v=MONizcS5dJI",
         "【愛爾達影劇台】去有風的地方,https://www.youtube.com/watch?v=eHe-Sf016R0",
         "【龍華電視】軍師聯盟,https://www.youtube.com/watch?v=qTzpAHtNGtU",
-        "【緯來育樂台】康熙帝國,https://www.youtube.com/watch?v=wlTXW1O6Z2o",
+        "【緯來育樂台】盛唐奇案,https://www.youtube.com/watch?v=vvA64l6k7hQ",
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=hUkYUMWbk2U"
     ],
     "體育,#genre#": [
+        "【緯來體育台】NBA Podcast馬刺VS巫師,https://www.youtube.com/watch?v=e-VIsLCXKLE"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
