@@ -115,7 +115,7 @@ CATEGORIES = {
 		"緯來新聞網": "https://www.youtube.com/@videolandnews/streams",
         "灿星官方频道": "https://www.youtube.com/@CanxingMediaOfficialChannel/streams",
         "陕西广播电视台官方频道": "https://www.youtube.com/@chinashaanxitvofficialchan2836/videos",
-        "KBS WORLD TV": "https://www.youtube.com/@kbsworldtv/streams",
+        "KBS世界台": "https://www.youtube.com/@kbsworldtv/streams",
         "真相觀察": "https://www.youtube.com/@%E7%9C%9F%E7%9B%B8%E8%A7%82%E5%AF%9F/streams",
         "综艺挖掘机": "https://www.youtube.com/@ChineseVarietyShow/streams",
         "下饭小剧场": "https://www.youtube.com/@Nom-Nom-Stories/streams",
@@ -299,20 +299,66 @@ CATEGORIES = {
 
 
     "國際,#genre#": {
-        "ANNnewsCH": "https://www.youtube.com/@ANNnewsCH/streams",
-        "日テレNEWS": "https://www.youtube.com/@ntv_news/streams",
-        "メ〜テレニュース": "https://www.youtube.com/@NagoyaTVnewsCH/streams",
-        "HOME広島ニュース": "https://www.youtube.com/@home-news/streams",		
-        "NHK WORLD-JAPAN": "https://www.youtube.com/@NHKWORLDJAPAN/streams",
-        "TBS NEWS DIG Powered by JNN": "https://www.youtube.com/@tbsnewsdig/streams",		
-        "KBS WORLD TV": "https://www.youtube.com/@kbsworldtv/streams",
-        "YTN": "https://www.youtube.com/@ytnnews24/streams",
-        "연합뉴스TV": "https://www.youtube.com/@yonhapnewstv23/streams",
-        "JTBC News": "https://www.youtube.com/@jtbc_news/streams",		
-        "Arirang TV": "https://www.youtube.com/@KOREAarirangTV/streams",
+        "日本朝日ANN新聞": "https://www.youtube.com/@ANNnewsCH/streams",
+        "日本電視台新聞": "https://www.youtube.com/@ntv_news/streams",
+        "名古屋電視台新聞": "https://www.youtube.com/@NagoyaTVnewsCH/streams",
+        "廣島HOME電視台新聞": "https://www.youtube.com/@home-news/streams",
+        "NHK世界台": "https://www.youtube.com/@NHKWORLDJAPAN/streams",
+        "TBS新聞": "https://www.youtube.com/@tbsnewsdig/streams",
+        "日本富士新聞": "https://www.youtube.com/@FNNnewsCH/streams",
+        "東京電視台財經": "https://www.youtube.com/@tvtokyobiz/streams",
+        "天氣新聞Weathernews": "https://www.youtube.com/@weathernews/streams",
+        "北海道電視台新聞": "https://www.youtube.com/@HTBnews/streams",
+        "札幌電視台新聞": "https://www.youtube.com/@stv9721/streams",
+        "朝日放送電視台新聞": "https://www.youtube.com/@abc6ch/streams",
+        "RKB每日放送新聞": "https://www.youtube.com/@RKBNEWS/streams",
+        "朝日新聞": "https://www.youtube.com/@asahicom/streams",
+        "讀賣新聞": "https://www.youtube.com/@YomiuriShimbun/streams",
+        "每日新聞": "https://www.youtube.com/@videomainichi/streams",
+        "共同通信": "https://www.youtube.com/@kyodonews/streams",
+        "產經新聞": "https://www.youtube.com/@SankeiNews/streams",
+        "日經CNBC": "https://www.youtube.com/@NikkeiCNBC/streams",
+        "ABEMA新聞討論": "https://www.youtube.com/@prime_abema/streams",
+        "hololive官方": "https://www.youtube.com/@hololive/streams",
+        "彩虹社": "https://www.youtube.com/@nijisanji/streams",
+        "東寶動畫": "https://www.youtube.com/@TOHOanimation/streams",
+        "Aniplex動畫": "https://www.youtube.com/@Aniplex/streams",
+        "萬代南夢宮娛樂": "https://www.youtube.com/@BandaiNamcoEntertainment/streams",
+        "Lantis動畫音樂": "https://www.youtube.com/@Lantis/streams",
+        "吉本興業": "https://www.youtube.com/@YoshimotoKogyo/streams",
+        "PONY CANYON音樂": "https://www.youtube.com/@ponycanyon/streams",
+        "avex音樂": "https://www.youtube.com/@avexofficial/streams",
+        "KING唱片": "https://www.youtube.com/@kingrecords/streams",
+        "環球音樂日本": "https://www.youtube.com/@UNIVERSALMUSICJAPAN/streams",
+        "華納音樂日本": "https://www.youtube.com/@WarnerMusicJapan/streams",
+        "東京MX電視台": "https://www.youtube.com/@TOKYOMX/streams",
+        "京都放送KBS": "https://www.youtube.com/@KBSKyoto/streams",
+        "中京電視台": "https://www.youtube.com/@ChukyoTV/streams",
+        "KBS世界台": "https://www.youtube.com/@kbsworldtv/streams",
+        "韓國YTN新聞": "https://www.youtube.com/@ytnnews24/streams",
+        "韓國聯合新聞台": "https://www.youtube.com/@yonhapnewstv23/streams",
+        "JTBC新聞": "https://www.youtube.com/@jtbc_news/streams",
+        "阿里郎電視台": "https://www.youtube.com/@KOREAarirangTV/streams",
+        "韓國KBS新聞": "https://www.youtube.com/@newskbs/streams",
+        "MBC新聞": "https://www.youtube.com/@MBCNEWS11/streams",
+        "SBS新聞": "https://www.youtube.com/@sbsnews8/streams",
+        "ChannelA新聞": "https://www.youtube.com/@channelA-news/streams",
+        "TV朝鮮新聞": "https://www.youtube.com/@tvchosunnews/streams",
+        "MBN新聞": "https://www.youtube.com/@mbn/streams",
+        "韓國國會電視": "https://www.youtube.com/@natv_korea/streams",
+        "KTV國民放送": "https://www.youtube.com/@KTV_korea/streams",
+        "OBS京仁電視": "https://www.youtube.com/@obskyungin/streams",
+        "首爾TBS市民放送": "https://www.youtube.com/@seoultbs/streams",
+        "韓國經濟電視": "https://www.youtube.com/@hkwowtv/streams",
+        "YTN廣播": "https://www.youtube.com/@ytnradio/streams",
+        "tvN綜藝": "https://www.youtube.com/@tvndent/streams",
+        "SBSRunningMan": "https://www.youtube.com/@sbsrunningman/streams",
+        "JTBC綜藝頻道": "https://www.youtube.com/@jtbcvoyage/streams",
+        "Diggle經典綜藝": "https://www.youtube.com/@DiggleClassic/streams",
+        "TV朝鮮綜藝": "https://www.youtube.com/@tvchosunjoy/streams",
         "CNA": "https://www.youtube.com/@channelnewsasia/streams",
-        "TVB Sitcom 處境喜劇": "https://www.youtube.com/@TVBSitcom/streams",		
-        "歡樂APM": "https://www.youtube.com/@Happy_APM/streams"		
+        "TVB Sitcom 處境喜劇": "https://www.youtube.com/@TVBSitcom/streams",
+        "歡樂APM": "https://www.youtube.com/@Happy_APM/streams"
     },
 	
     "政論,#genre#": {
@@ -688,7 +734,72 @@ def clean_topic(topic):
             t = t.replace(_close, '', t.count(_close) - t.count(_open))
     return t
 
+# 日韓頻道中文顯示(2027-01-02 使用者要求):標題直接用中文頻道名,不串日韓原文標題
+JPKR_DISPLAY = {
+    "日本朝日ANN新聞": "日本朝日ANN新聞",
+    "日本電視台新聞": "日本電視台新聞",
+    "名古屋電視台新聞": "名古屋電視台新聞",
+    "廣島HOME電視台新聞": "廣島HOME電視台新聞",
+    "NHK世界台": "NHK世界台",
+    "TBS新聞": "TBS新聞",
+    "日本富士新聞": "日本富士新聞",
+    "東京電視台財經": "東京電視台財經",
+    "天氣新聞Weathernews": "天氣新聞Weathernews",
+    "北海道電視台新聞": "北海道電視台新聞",
+    "札幌電視台新聞": "札幌電視台新聞",
+    "朝日放送電視台新聞": "朝日放送電視台新聞",
+    "RKB每日放送新聞": "RKB每日放送新聞",
+    "朝日新聞": "朝日新聞",
+    "讀賣新聞": "讀賣新聞",
+    "每日新聞": "每日新聞",
+    "共同通信": "共同通信",
+    "產經新聞": "產經新聞",
+    "日經CNBC": "日經CNBC",
+    "ABEMA新聞討論": "ABEMA新聞討論",
+    "hololive官方": "hololive官方",
+    "彩虹社": "彩虹社",
+    "東寶動畫": "東寶動畫",
+    "Aniplex動畫": "Aniplex動畫",
+    "萬代南夢宮娛樂": "萬代南夢宮娛樂",
+    "Lantis動畫音樂": "Lantis動畫音樂",
+    "吉本興業": "吉本興業",
+    "PONY CANYON音樂": "PONY CANYON音樂",
+    "avex音樂": "avex音樂",
+    "KING唱片": "KING唱片",
+    "環球音樂日本": "環球音樂日本",
+    "華納音樂日本": "華納音樂日本",
+    "東京MX電視台": "東京MX電視台",
+    "京都放送KBS": "京都放送KBS",
+    "中京電視台": "中京電視台",
+    "KBS世界台": "KBS世界台",
+    "韓國YTN新聞": "韓國YTN新聞",
+    "韓國聯合新聞台": "韓國聯合新聞台",
+    "JTBC新聞": "JTBC新聞",
+    "阿里郎電視台": "阿里郎電視台",
+    "韓國KBS新聞": "韓國KBS新聞",
+    "MBC新聞": "MBC新聞",
+    "SBS新聞": "SBS新聞",
+    "ChannelA新聞": "ChannelA新聞",
+    "TV朝鮮新聞": "TV朝鮮新聞",
+    "MBN新聞": "MBN新聞",
+    "韓國國會電視": "韓國國會電視",
+    "KTV國民放送": "KTV國民放送",
+    "OBS京仁電視": "OBS京仁電視",
+    "首爾TBS市民放送": "首爾TBS市民放送",
+    "韓國經濟電視": "韓國經濟電視",
+    "YTN廣播": "YTN廣播",
+    "tvN綜藝": "tvN綜藝",
+    "SBSRunningMan": "SBSRunningMan",
+    "JTBC綜藝頻道": "JTBC綜藝頻道",
+    "Diggle經典綜藝": "Diggle經典綜藝",
+    "TV朝鮮綜藝": "TV朝鮮綜藝",
+}
+
 def extract_best_title(v_title, nickname):
+    # 日韓頻道中文顯示:【中文名】中文名,同台多條由外層編號區別
+    if nickname in JPKR_DISPLAY:
+        display = JPKR_DISPLAY[nickname]
+        return f"【{display}】{display}"
     # 固定新聞台美化：【頻道名】區別字直播
     if nickname in FIXED_NEWS_DISPLAY:
         display = FIXED_NEWS_DISPLAY[nickname]
@@ -936,7 +1047,7 @@ def is_confirmed_live(entry, verify_ydl, verified_cache):
     if entry.get("availability") in ("subscriber_only", "premium_only", "needs_auth"):
         return False
     title = entry.get("title") or ""
-    if any(k in title for k in ("會員專屬", "會員限定", "Members only", "members only")):
+    if any(k in title for k in ("會員專屬", "會員限定", "Members only", "members only", "メン限", "メンバー限定", "멤버십 전용")):
         return False
     live_status = entry.get("live_status")
     if live_status == "is_live":
