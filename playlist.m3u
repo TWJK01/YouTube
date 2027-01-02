@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2027-01-01 23:12:01
+# Last Update: 2027-01-02 00:15:35
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -26,7 +26,7 @@ https://www.youtube.com/watch?v=wM0g8EoUZ_E
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞】公視新聞
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視早安新聞一臺
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視一臺
 https://www.youtube.com/watch?v=pM-1ytfQhos
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛電視二臺
 https://www.youtube.com/watch?v=QDxRJP-wfeI
@@ -202,8 +202,8 @@ https://www.youtube.com/watch?v=MONizcS5dJI
 https://www.youtube.com/watch?v=eHe-Sf016R0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qTzpAHtNGtU/maxresdefault.jpg" group-title="影劇",【龍華電視】軍師聯盟
 https://www.youtube.com/watch?v=qTzpAHtNGtU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wlTXW1O6Z2o/maxresdefault.jpg" group-title="影劇",【緯來育樂台】康熙帝國
-https://www.youtube.com/watch?v=wlTXW1O6Z2o
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vvA64l6k7hQ/maxresdefault.jpg" group-title="影劇",【緯來育樂台】盛唐奇案
+https://www.youtube.com/watch?v=vvA64l6k7hQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hUkYUMWbk2U/maxresdefault.jpg" group-title="影劇",【緯來戲劇台】錦繡未央
 https://www.youtube.com/watch?v=hUkYUMWbk2U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZYMhLF2JT9k/maxresdefault.jpg" group-title="影劇",【戲說台灣】戲說回憶殺開播初期經典舊集數馬拉松小時不間斷
@@ -268,8 +268,6 @@ https://www.youtube.com/watch?v=HKDuzWlyGts
 https://www.youtube.com/watch?v=1ErR9tMU9b8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZCDCoNN9134/maxresdefault.jpg" group-title="影劇",【Studio886】海派甜心楊丞琳羅志祥經典台劇
 https://www.youtube.com/watch?v=ZCDCoNN9134
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vvA64l6k7hQ/maxresdefault.jpg" group-title="影劇",【緯來育樂台】馬拉松盛世之下暗流湧動連環奇案雙胞胎身分互換跨時空書信一次追完集神反轉
-https://www.youtube.com/watch?v=vvA64l6k7hQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eDx3pq9cgkY/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场
 https://www.youtube.com/watch?v=eDx3pq9cgkY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ltRm3zNP0EQ/maxresdefault.jpg" group-title="影劇",【CCTV电视剧】马拉松康熙王朝千古一帝康熙帝的传奇一生
@@ -398,7 +396,7 @@ https://www.youtube.com/watch?v=plafD4-z-DE
 https://www.youtube.com/watch?v=dt6dEz1rDzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s1Ylmj87gXY/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴LIVE 24/7! Wiz
 https://www.youtube.com/watch?v=s1Ylmj87gXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/e-VIsLCXKLE/maxresdefault.jpg" group-title="體育",【緯來體育台】聖安東尼奧馬刺華盛頓巫師賽季鎖定緯來電視網沒有畫面只有聲音
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/e-VIsLCXKLE/maxresdefault.jpg" group-title="體育",【緯來體育台】NBA Podcast馬刺VS巫師
 https://www.youtube.com/watch?v=e-VIsLCXKLE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
 https://www.youtube.com/watch?v=34fM2oQgyd4
@@ -552,18 +550,24 @@ https://www.youtube.com/watch?v=u7kCTaCX_J4
 https://www.youtube.com/watch?v=Anr15FA9OCI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2f9NOSw-FqM/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子2
 https://www.youtube.com/watch?v=2f9NOSw-FqM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cER3laW2fgc/maxresdefault.jpg" group-title="國際",【YTN】"국제사회 엄청난 파장 예고
+https://www.youtube.com/watch?v=cER3laW2fgc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uXbk-BX-Qlw/maxresdefault.jpg" group-title="國際",【YTN】미국·이스라엘 새해 벽두
+https://www.youtube.com/watch?v=uXbk-BX-Qlw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8NQBhvO2DiE/maxresdefault.jpg" group-title="國際",【YTN】"한국까지 휘말릴 가능성"…
 https://www.youtube.com/watch?v=8NQBhvO2DiE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SzVwGMszLB0/maxresdefault.jpg" group-title="國際",【YTN】쿠바 공격 후 오히려 자멸
 https://www.youtube.com/watch?v=SzVwGMszLB0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6mM9W1iS5hs/maxresdefault.jpg" group-title="國際",【YTN】"미국 중재에 감사하다"…러
-https://www.youtube.com/watch?v=6mM9W1iS5hs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Esy_rCGVHls/maxresdefault.jpg" group-title="國際",【연합뉴스TV】이란 테헤란·'핵시설' 이스
+https://www.youtube.com/watch?v=Esy_rCGVHls
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2Ax-ICUsgTw/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 '이란 공습' 성명
+https://www.youtube.com/watch?v=2Ax-ICUsgTw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qAvhvtp2TlA/maxresdefault.jpg" group-title="國際",【연합뉴스TV】NYU "미군 트럼프 지시
+https://www.youtube.com/watch?v=qAvhvtp2TlA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rx6LogLyzuw/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'최대 30㎝' 하늘 뚫린
 https://www.youtube.com/watch?v=rx6LogLyzuw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MLVlR1T4StE/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 이란 또 때릴까 말
-https://www.youtube.com/watch?v=MLVlR1T4StE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다｜대
 https://www.youtube.com/watch?v=6QZ_qc75ihU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z0gX6rJlN4A/maxresdefault.jpg" group-title="國際",【JTBC News】"더는 안 참겠다"던 김민석
