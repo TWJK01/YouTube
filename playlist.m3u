@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2027-01-02 08:30:35
+# Last Update: 2027-01-02 09:14:09
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -48,8 +48,8 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立新聞】三立新聞海外版
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XHaZz_djE3w/maxresdefault.jpg" group-title="台灣",【中天新聞】中天全球大爆卦
-https://www.youtube.com/watch?v=XHaZz_djE3w
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0MYEFRGE6G4/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-美軍使用"炸彈之母"轟炸伊朗
+https://www.youtube.com/watch?v=0MYEFRGE6G4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gBDinc2kqL4/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-冷吱吱!2波冷空氣接力襲台
 https://www.youtube.com/watch?v=gBDinc2kqL4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xUW-UJHo7kU/maxresdefault.jpg" group-title="台灣",【中天新聞】中天臨時新聞-川普證實打擊伊朗
@@ -62,12 +62,12 @@ https://www.youtube.com/watch?v=m_dhMSvUCIc
 https://www.youtube.com/watch?v=2mCSYvcfhtc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】TVBS財經
 https://www.youtube.com/watch?v=0an9taQ7OYM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vaDKXQXCuoM/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-軍方記者會發布：行動主軸
+https://www.youtube.com/watch?v=vaDKXQXCuoM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/j_3LhlvIgQI/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-伊朗以色列領空全關閉
 https://www.youtube.com/watch?v=j_3LhlvIgQI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2lmSkePozUA/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-中東戰火再度全面重燃
 https://www.youtube.com/watch?v=2lmSkePozUA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bSg_ZKrbu8Y/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇臨時新聞-美以大規模轟炸伊朗
-https://www.youtube.com/watch?v=bSg_ZKrbu8Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y8eZYHy8BDc/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇美以轟伊
 https://www.youtube.com/watch?v=Y8eZYHy8BDc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w87VGpgd90U/maxresdefault.jpg" group-title="台灣",【寰宇新聞】寰宇新聞台灣台
@@ -104,8 +104,6 @@ https://www.youtube.com/watch?v=X-HTZdV960U
 https://www.youtube.com/watch?v=dXWh1htCN-U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視】鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OOkh2uOWXD0/maxresdefault.jpg" group-title="台灣",【HOY資訊台】HOY資訊台臨時新聞-有線新聞430新聞報道
-https://www.youtube.com/watch?v=OOkh2uOWXD0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s14jQBFoGCE/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -422,12 +420,18 @@ https://www.youtube.com/watch?v=dt6dEz1rDzo
 https://www.youtube.com/watch?v=s1Ylmj87gXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oJVsV88BPko/maxresdefault.jpg" group-title="體育",【HOP Sports】LLB挑戰者盃身障兒童公益棒球賽
 https://www.youtube.com/watch?v=oJVsV88BPko
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kJEfi34VR-Y/maxresdefault.jpg" group-title="體育",【TPBL】TPBL例行賽G043福爾摩沙夢想家vs新北中信特攻
+https://www.youtube.com/watch?v=kJEfi34VR-Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ljg9U1Q9_Bw/maxresdefault.jpg" group-title="體育",【HOP Sports】例行賽義力營造新北中纖企業年甲級男女排球聯賽
 https://www.youtube.com/watch?v=ljg9U1Q9_Bw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uR6K7Q1uSWs/maxresdefault.jpg" group-title="體育",【HOP Sports】數據雲一級棒跨年匹克球錦標賽四強賽決賽
 https://www.youtube.com/watch?v=uR6K7Q1uSWs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/J9mbrHEpNJo/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新北國王高雄全家海神
-https://www.youtube.com/watch?v=J9mbrHEpNJo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HsgVC5Of_z4/maxresdefault.jpg" group-title="體育",【P LEAGUE+】Taipei Fubon Br
+https://www.youtube.com/watch?v=HsgVC5Of_z4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5uO7KFBXH24/maxresdefault.jpg" group-title="體育",【P LEAGUE+】臺北富邦勇士洋基工程方舟
+https://www.youtube.com/watch?v=5uO7KFBXH24
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6l13uvDWXw8/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新北國王高雄全家海神
+https://www.youtube.com/watch?v=6l13uvDWXw8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34fM2oQgyd4/maxresdefault.jpg" group-title="體育",【WCW】Starrcade Watch
 https://www.youtube.com/watch?v=34fM2oQgyd4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo
@@ -530,27 +534,25 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/X4ptk9FfyLQ/maxresdefault.jpg" group-title="音樂",【MEET48 Global】万有引力队剧场首演第场
 https://www.youtube.com/watch?v=X4ptk9FfyLQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y_ODnOspRFI/maxresdefault.jpg" group-title="音樂",【MEET48 Global】前所未有第四场
-https://www.youtube.com/watch?v=Y_ODnOspRFI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/26r7afbXrqE/maxresdefault.jpg" group-title="音樂",【MEET48 Global】偶像进阶计划逐梦组第十七场
-https://www.youtube.com/watch?v=26r7afbXrqE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9C57F8Ho9JY/maxresdefault.jpg" group-title="音樂",【MEET48 Global】拾忆第四十五场
 https://www.youtube.com/watch?v=9C57F8Ho9JY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Si9jY6ledFc/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞
-https://www.youtube.com/watch?v=Si9jY6ledFc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NbOYD8HGaYU/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nZwjfNDsucw/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞
+https://www.youtube.com/watch?v=nZwjfNDsucw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IJr_p11IziY/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞2
+https://www.youtube.com/watch?v=IJr_p11IziY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NbOYD8HGaYU/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞3
 https://www.youtube.com/watch?v=NbOYD8HGaYU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5esc-PO2pVc/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞3
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5esc-PO2pVc/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞4
 https://www.youtube.com/watch?v=5esc-PO2pVc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rJ_VBmV4t3I/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rJ_VBmV4t3I/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞5
 https://www.youtube.com/watch?v=rJ_VBmV4t3I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zvUIvmdkGx0/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞5
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zvUIvmdkGx0/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞6
 https://www.youtube.com/watch?v=zvUIvmdkGx0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Pmdk2kHf-l8/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞6
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Pmdk2kHf-l8/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞7
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞7
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【日本朝日ANN新聞】日本朝日ANN新聞8
 https://www.youtube.com/watch?v=coYw-eVU0Ks
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YsTeVL57LIg/maxresdefault.jpg" group-title="國際",【日本電視台新聞】日本電視台新聞
 https://www.youtube.com/watch?v=YsTeVL57LIg
@@ -580,8 +582,8 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK世界台】NHK世界台
 https://www.youtube.com/watch?v=IimtbuqYIE8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CTKZbHM8lw8/maxresdefault.jpg" group-title="國際",【TBS新聞】TBS新聞
-https://www.youtube.com/watch?v=CTKZbHM8lw8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IjLrZyJ4QWM/maxresdefault.jpg" group-title="國際",【TBS新聞】TBS新聞
+https://www.youtube.com/watch?v=IjLrZyJ4QWM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hiq8wvRSrec/maxresdefault.jpg" group-title="國際",【TBS新聞】TBS新聞2
 https://www.youtube.com/watch?v=hiq8wvRSrec
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u7kCTaCX_J4/maxresdefault.jpg" group-title="國際",【TBS新聞】TBS新聞3
@@ -620,6 +622,8 @@ https://www.youtube.com/watch?v=IW7t-HPJt40
 https://www.youtube.com/watch?v=3SKn4LgGJk8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3Z7ZOgCT4SU/maxresdefault.jpg" group-title="國際",【朝日放送電視台新聞】朝日放送電視台新聞
 https://www.youtube.com/watch?v=3Z7ZOgCT4SU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TM1RIHDRfzk/maxresdefault.jpg" group-title="國際",【ABEMA新聞討論】ABEMA新聞討論
+https://www.youtube.com/watch?v=TM1RIHDRfzk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vtk9oQ-4LDM/maxresdefault.jpg" group-title="國際",【韓國YTN新聞】韓國YTN新聞
 https://www.youtube.com/watch?v=vtk9oQ-4LDM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WZOkQKpjOYw/maxresdefault.jpg" group-title="國際",【韓國YTN新聞】韓國YTN新聞2
@@ -644,30 +648,30 @@ https://www.youtube.com/watch?v=F7ZWLhbQj0U
 https://www.youtube.com/watch?v=2Ax-ICUsgTw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【韓國聯合新聞台】韓國聯合新聞台8
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ur3ez1mmcxY/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g1tc3MjRYzM/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞
+https://www.youtube.com/watch?v=g1tc3MjRYzM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ur3ez1mmcxY/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞2
 https://www.youtube.com/watch?v=Ur3ez1mmcxY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Hzmwdy9dSZw/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Hzmwdy9dSZw/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞3
 https://www.youtube.com/watch?v=Hzmwdy9dSZw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XsTMOZB--iw/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞3
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XsTMOZB--iw/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞4
 https://www.youtube.com/watch?v=XsTMOZB--iw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/R_sMvs1_baI/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/R_sMvs1_baI/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞5
 https://www.youtube.com/watch?v=R_sMvs1_baI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/duqXBaYqdps/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞5
-https://www.youtube.com/watch?v=duqXBaYqdps
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XInc1C3XjH8/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞6
 https://www.youtube.com/watch?v=XInc1C3XjH8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XLqedR1RgiA/maxresdefault.jpg" group-title="國際",【JTBC新聞】JTBC新聞7
 https://www.youtube.com/watch?v=XLqedR1RgiA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【阿里郎電視台】阿里郎電視台
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5eGFzm6xgw0/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hfl3XQ-7Oyc/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞
+https://www.youtube.com/watch?v=hfl3XQ-7Oyc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5eGFzm6xgw0/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞2
 https://www.youtube.com/watch?v=5eGFzm6xgw0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4C7jTbdPeEg/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4C7jTbdPeEg/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞3
 https://www.youtube.com/watch?v=4C7jTbdPeEg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iDJVpzkjAmU/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞3
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iDJVpzkjAmU/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞4
 https://www.youtube.com/watch?v=iDJVpzkjAmU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TXd-a4rVMqs/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞4
-https://www.youtube.com/watch?v=TXd-a4rVMqs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/x92vuyVe6eY/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞5
 https://www.youtube.com/watch?v=x92vuyVe6eY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GzepRGaqO9g/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞6
@@ -680,32 +684,36 @@ https://www.youtube.com/watch?v=h6C7-oPwDOU
 https://www.youtube.com/watch?v=HfrXKm3d6rs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BQGZwIIMxGY/maxresdefault.jpg" group-title="國際",【韓國KBS新聞】韓國KBS新聞10
 https://www.youtube.com/watch?v=BQGZwIIMxGY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uAqXc5f9-B0/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fXs-b2LsFOs/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞
+https://www.youtube.com/watch?v=fXs-b2LsFOs
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uAqXc5f9-B0/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞2
 https://www.youtube.com/watch?v=uAqXc5f9-B0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6lZHlmdHDDE/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6lZHlmdHDDE/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞3
 https://www.youtube.com/watch?v=6lZHlmdHDDE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QkGrPDBxIgE/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞3
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QkGrPDBxIgE/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞4
 https://www.youtube.com/watch?v=QkGrPDBxIgE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hI4yzp2vN_8/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hI4yzp2vN_8/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞5
 https://www.youtube.com/watch?v=hI4yzp2vN_8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z6Jlqyfdiyo/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞5
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z6Jlqyfdiyo/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞6
 https://www.youtube.com/watch?v=z6Jlqyfdiyo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/q9bM12ucTIY/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞6
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/q9bM12ucTIY/maxresdefault.jpg" group-title="國際",【MBC新聞】MBC新聞7
 https://www.youtube.com/watch?v=q9bM12ucTIY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7lsf2YB_PE0/maxresdefault.jpg" group-title="國際",【SBS新聞】SBS新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YXGbmL9I9rw/maxresdefault.jpg" group-title="國際",【SBS新聞】SBS新聞
+https://www.youtube.com/watch?v=YXGbmL9I9rw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7lsf2YB_PE0/maxresdefault.jpg" group-title="國際",【SBS新聞】SBS新聞2
 https://www.youtube.com/watch?v=7lsf2YB_PE0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/R4GxQIqyFbc/maxresdefault.jpg" group-title="國際",【SBS新聞】SBS新聞2
-https://www.youtube.com/watch?v=R4GxQIqyFbc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ibr2w6XD4QY/maxresdefault.jpg" group-title="國際",【SBS新聞】SBS新聞3
 https://www.youtube.com/watch?v=ibr2w6XD4QY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/51mkLEipSpA/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kGnubmanFDc/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞
+https://www.youtube.com/watch?v=kGnubmanFDc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WAomH8YDNxc/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞2
+https://www.youtube.com/watch?v=WAomH8YDNxc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/51mkLEipSpA/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞3
 https://www.youtube.com/watch?v=51mkLEipSpA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OJWnBF71a28/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞2
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OJWnBF71a28/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞4
 https://www.youtube.com/watch?v=OJWnBF71a28
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fCdD3mexKMI/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞3
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fCdD3mexKMI/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞5
 https://www.youtube.com/watch?v=fCdD3mexKMI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jbWrErbAXXk/maxresdefault.jpg" group-title="國際",【ChannelA新聞】ChannelA新聞4
-https://www.youtube.com/watch?v=jbWrErbAXXk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4ASDAhzYzKI/maxresdefault.jpg" group-title="國際",【TV朝鮮新聞】TV朝鮮新聞
 https://www.youtube.com/watch?v=4ASDAhzYzKI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zmG590EQbEk/maxresdefault.jpg" group-title="國際",【TV朝鮮新聞】TV朝鮮新聞2
