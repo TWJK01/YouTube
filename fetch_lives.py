@@ -528,6 +528,7 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【緯來體育台】NBA Podcast七六人VS公鹿,https://www.youtube.com/watch?v=T29K6NFYKiE",
+        "【緯來體育台】NBA Podcast獨行俠VS火箭,https://www.youtube.com/watch?v=lJgL17CRezg",
         "【智林體育台】高中棒球木棒組美和高中vs羅東高工,https://www.youtube.com/watch?v=bGDcmedP9aY",
         "【智林體育台】高中棒球木棒組中興商工vs東石高中,https://www.youtube.com/watch?v=r8Mwk-hNIeM"
     ],
