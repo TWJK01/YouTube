@@ -573,7 +573,6 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=hUkYUMWbk2U"
     ],
     "體育,#genre#": [
-        "【HOP Sports】LLB挑戰者盃身障兒童公益棒球賽,https://www.youtube.com/watch?v=oJVsV88BPko",
         "【TPBL】TPBL例行賽G043福爾摩沙夢想家vs新北中信特攻,https://www.youtube.com/watch?v=kJEfi34VR-Y"
     ],
     "風景,#genre#": [
