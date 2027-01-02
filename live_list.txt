@@ -26,6 +26,7 @@
 【三立新聞】三立新聞,https://www.youtube.com/watch?v=yeYC0mbSIOo
 【三立新聞】三立新聞海外版,https://www.youtube.com/watch?v=hGJkDZDchYI
 【中天新聞】中天辣晚報,https://www.youtube.com/watch?v=wk-FDMaALFs
+【中天新聞】高雄林小姐,https://www.youtube.com/watch?v=6in0fbMM9zQ
 【中天新聞】中天臨時新聞-冷吱吱!2波冷空氣接力襲台,https://www.youtube.com/watch?v=gBDinc2kqL4
 【中天新聞】中天臨時新聞-川普證實打擊伊朗,https://www.youtube.com/watch?v=xUW-UJHo7kU
 【中天新聞】中天新聞,https://www.youtube.com/watch?v=vr3XyVCR4T0
@@ -227,6 +228,7 @@
 【HOP Sports】數據雲一級棒跨年匹克球錦標賽四強賽決賽,https://www.youtube.com/watch?v=uR6K7Q1uSWs
 【P LEAGUE+】Taipei Fubon Br,https://www.youtube.com/watch?v=HsgVC5Of_z4
 【P LEAGUE+】臺北富邦勇士洋基工程方舟,https://www.youtube.com/watch?v=5uO7KFBXH24
+【TPBL】蝦皮購物例行賽福爾摩沙夢想家新北中信特攻,https://www.youtube.com/watch?v=FLk1SJGiMK0
 【籃海運動】週末籃球聯賽鬥牛士瞬輝精密,https://www.youtube.com/watch?v=DRGCaYiloi0
 【WCW】Starrcade Watch,https://www.youtube.com/watch?v=34fM2oQgyd4
 【BattleBots】🔴 LIVE Battlebo,https://www.youtube.com/watch?v=JS94ZmhYUHQ
@@ -352,12 +354,13 @@
 【韓國KBS新聞】韓國KBS新聞5,https://www.youtube.com/watch?v=fu1I_AVsBTQ
 【韓國KBS新聞】韓國KBS新聞6,https://www.youtube.com/watch?v=h6C7-oPwDOU
 【韓國KBS新聞】韓國KBS新聞7,https://www.youtube.com/watch?v=BQGZwIIMxGY
-【MBC新聞】MBC新聞,https://www.youtube.com/watch?v=Yp7XHtoXovw
-【MBC新聞】MBC新聞2,https://www.youtube.com/watch?v=6lZHlmdHDDE
-【MBC新聞】MBC新聞3,https://www.youtube.com/watch?v=QkGrPDBxIgE
-【MBC新聞】MBC新聞4,https://www.youtube.com/watch?v=hI4yzp2vN_8
-【MBC新聞】MBC新聞5,https://www.youtube.com/watch?v=z6Jlqyfdiyo
-【MBC新聞】MBC新聞6,https://www.youtube.com/watch?v=q9bM12ucTIY
+【MBC新聞】MBC新聞,https://www.youtube.com/watch?v=Tp6OxsVupYg
+【MBC新聞】MBC新聞2,https://www.youtube.com/watch?v=Yp7XHtoXovw
+【MBC新聞】MBC新聞3,https://www.youtube.com/watch?v=6lZHlmdHDDE
+【MBC新聞】MBC新聞4,https://www.youtube.com/watch?v=QkGrPDBxIgE
+【MBC新聞】MBC新聞5,https://www.youtube.com/watch?v=hI4yzp2vN_8
+【MBC新聞】MBC新聞6,https://www.youtube.com/watch?v=z6Jlqyfdiyo
+【MBC新聞】MBC新聞7,https://www.youtube.com/watch?v=q9bM12ucTIY
 【SBS新聞】SBS新聞,https://www.youtube.com/watch?v=PvjuISLYwb0
 【SBS新聞】SBS新聞2,https://www.youtube.com/watch?v=YXGbmL9I9rw
 【SBS新聞】SBS新聞3,https://www.youtube.com/watch?v=7lsf2YB_PE0
