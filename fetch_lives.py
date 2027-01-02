@@ -867,7 +867,9 @@ def extract_best_title(v_title, nickname):
         stripped = re.sub(r"^(🔴|🟢)?\s*#?\s*(LIVE|Live|直播)?\s*[／/]?\s*", "", v_title.strip())
         # 節目標籤前可能有日期（如 2026-12-24【POP撞新聞】...），先剝掉再認標籤
         stripped = re.sub(r"^\d{4}[-/]\d{1,2}[-/]\d{1,2}\s*", "", stripped)
-        m = re.match(r'^[【\[]([^】\]]{2,10})[】\]]', stripped)
+        # 標籤內是「LIVE‧節目名」型(如TVBS【LIVE‧世界翻轉中 】)也要認節目名,
+        # 不可因標籤超過10字認不到而佔本名、把24小時連播擠成編號
+        m = re.match(r'^[【\[]((?:LIVE|Live|live)[‧·・\s][^】\]]{2,12}|[^】\]]{2,10})[】\]]', stripped)
         if m:
             # 【#PLive】這類標籤只是直播標記、不是節目名，剝掉Live只剩單一字母(如P)不可當節目名，
             # 標臨時新聞-主題(如公視【#PLive】跨年夜冷氣團報到…曾顯示成「公視P」)
@@ -882,6 +884,7 @@ def extract_best_title(v_title, nickname):
                 topic = clean_topic(topic)
                 return f"【{display}】{base}臨時新聞-{topic}" if topic else f"【{display}】{base}臨時新聞"
             tag = re.sub(r"\s*#?\s*(LIVE|Live|live|直播)\s*$", "", m.group(1).strip().lstrip('#')).strip().strip('#').strip()  # 【全球大爆卦#LIVE】剝LIVE後不可留尾巴#
+            tag = re.sub(r"^(LIVE|Live|live)[‧·・\s]+", "", tag).strip()  # 【LIVE‧世界翻轉中】剝LIVE前綴留節目名
             # 標題自帶24小時的是新聞連播維持本名；但看盤不中斷/不間斷是財經節目品牌，即使自帶24小時也按節目命名，避免兩條24小時撞名編號。英文24h後綴不算連播標記（事件標題常帶）
             if "24小時" in v_title and tag not in ("看盤不中斷", "看盤不間斷"):
                 pass
