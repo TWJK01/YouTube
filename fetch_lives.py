@@ -527,7 +527,9 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=hUkYUMWbk2U"
     ],
     "體育,#genre#": [
-        "【緯來體育台】NBA Podcast馬刺VS巫師,https://www.youtube.com/watch?v=e-VIsLCXKLE"
+        "【緯來體育台】NBA Podcast七六人VS公鹿,https://www.youtube.com/watch?v=T29K6NFYKiE",
+        "【智林體育台】高中棒球木棒組美和高中vs羅東高工,https://www.youtube.com/watch?v=bGDcmedP9aY",
+        "【智林體育台】高中棒球木棒組中興商工vs東石高中,https://www.youtube.com/watch?v=r8Mwk-hNIeM"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
