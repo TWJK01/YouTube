@@ -529,8 +529,8 @@ MANUAL_LINKS = {
     "體育,#genre#": [
         "【緯來體育台】NBA Podcast七六人VS公鹿,https://www.youtube.com/watch?v=T29K6NFYKiE",
         "【緯來體育台】NBA Podcast獨行俠VS火箭,https://www.youtube.com/watch?v=lJgL17CRezg",
-        "【智林體育台】高中棒球木棒組美和高中vs羅東高工,https://www.youtube.com/watch?v=bGDcmedP9aY",
-        "【智林體育台】高中棒球木棒組中興商工vs東石高中,https://www.youtube.com/watch?v=r8Mwk-hNIeM"
+        "【智林體育台】高中棒球木棒組成功商水vs稻江商職,https://www.youtube.com/watch?v=ZGtzUvfntnY",
+        "【智林體育台】高中棒球木棒組玉里高中vs新社高中,https://www.youtube.com/watch?v=qYQii6QH6l0"
     ],
     "風景,#genre#": [
         "【遊桃園】桃園國際機場即時影像,https://www.youtube.com/watch?v=91PfFoqvuUk",
