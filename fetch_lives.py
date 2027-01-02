@@ -527,7 +527,6 @@ MANUAL_LINKS = {
         "【緯來戲劇台】錦繡未央,https://www.youtube.com/watch?v=hUkYUMWbk2U"
     ],
     "體育,#genre#": [
-        "【智林體育台】高中棒球木棒組成功商水vs稻江商職,https://www.youtube.com/watch?v=ZGtzUvfntnY",
         "【HOP Sports】LLB挑戰者盃身障兒童公益棒球賽,https://www.youtube.com/watch?v=oJVsV88BPko"
     ],
     "風景,#genre#": [
