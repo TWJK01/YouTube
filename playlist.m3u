@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2027-01-02 03:14:44
+# Last Update: 2027-01-02 03:22:53
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -542,6 +542,8 @@ https://www.youtube.com/watch?v=3bPFz0f2hYs
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wexjorvdehA/maxresdefault.jpg" group-title="國際",【日テレNEWS】全放送回普段関東放送人気存分日
+https://www.youtube.com/watch?v=wexjorvdehA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UGgRNqYPGEc/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
 https://www.youtube.com/watch?v=UGgRNqYPGEc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/slcOL1dnZpY/maxresdefault.jpg" group-title="國際",【日テレNEWS】大規模攻撃再開現在様子日
@@ -552,8 +554,6 @@ https://www.youtube.com/watch?v=_2VkgtPw8ew
 https://www.youtube.com/watch?v=-VkuU5FB7us
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2QxVCw33uco/maxresdefault.jpg" group-title="國際",【日テレNEWS】大統領一族出見通示国際日
 https://www.youtube.com/watch?v=2QxVCw33uco
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bxwuwqLYTCQ/maxresdefault.jpg" group-title="國際",【日テレNEWS】全放送回普段関東放送人気存分日
-https://www.youtube.com/watch?v=bxwuwqLYTCQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2PIdi3Xa7TY/maxresdefault.jpg" group-title="國際",【日テレNEWS】羽田空港日
 https://www.youtube.com/watch?v=2PIdi3Xa7TY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/t9kwjZBLI-A/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新配信中日
