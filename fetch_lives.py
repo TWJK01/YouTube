@@ -528,7 +528,6 @@ MANUAL_LINKS = {
     ],
     "體育,#genre#": [
         "【智林體育台】高中棒球木棒組成功商水vs稻江商職,https://www.youtube.com/watch?v=ZGtzUvfntnY",
-        "【智林體育台】高中棒球木棒組玉里高中vs新社高中,https://www.youtube.com/watch?v=qYQii6QH6l0",
         "【HOP Sports】LLB挑戰者盃身障兒童公益棒球賽,https://www.youtube.com/watch?v=oJVsV88BPko"
     ],
     "風景,#genre#": [
